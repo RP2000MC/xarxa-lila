@@ -138,8 +138,8 @@ DADES.recursos = [
     nom: "Adult websites",
     url: "https://stopncii.org/partners/industry-partners/",
     descripcio: "Several adult websites (for example OnlyFans, Pornhub, RedGIFs, xHamster or xVideos) take part in StopNCII, and some also in Take It Down: if you use these tools, the image can be blocked there too.",
-    notes: "If the website doesn't take part, look for its content removal link. [VERIFY: removal forms for each website]",
-    verificar: true
+    notes: "If the website isn't on the StopNCII list, look for a link called “Content removal”, “Report abuse” or “DMCA”, usually at the bottom of the page. Say that you didn't consent and, if it applies, that the image is fake or made with AI.",
+    verificar: false
   },
 
   /* ---------- 2. Search engines ---------- */
@@ -205,7 +205,7 @@ DADES.recursos = [
     nom: "AEPD: Canal Prioritario (urgent removal channel)",
     url: "https://www.aepd.es/canalprioritario",
     descripcio: "To ask the Agencia Española de Protección de Datos (AEPD, the Spanish Data Protection Agency) for the **urgent removal** of sexual or violent photos, videos or audio published online without consent. The person affected or **anyone who knows about it** can ask. You need to explain what happened and give the links (URLs) to the content or to the profile spreading it. It is submitted with this [form on the e-office](https://sedeaepd.gob.es/sede-electronica/procedures/claims/buzon-guiado/Q600) or on paper at a registry office.",
-    notes: "It doesn't work for content that only circulates on WhatsApp, Telegram, email or private messages on social networks. According to the AEPD, you cannot use it if you don't have Spanish nationality or are not in Spain [VERIFY: whether both conditions must be met or one is enough]. It is separate from a police report, and it has no fixed deadline.",
+    notes: "It doesn't work for content that only circulates on WhatsApp, Telegram, email or private messages on social networks, although the AEPD can still open proceedings against whoever spread it. The person in the content must be Spanish or be in Spain (one of the two is enough). It is separate from a police report, and it has no fixed deadline.",
     verificar: false
   },
   {
@@ -241,19 +241,19 @@ DADES.recursos = [
     id: "policia-nacional",
     categoria: "denuncia-policia",
     nom: "Policía Nacional (Spanish national police, outside Catalonia)",
-    url: "https://www.policia.es/_es/denuncias.php",
-    descripcio: "In Catalonia, the main police force is the Mossos. If you are in another autonomous community (region of Spain), you can report it at any Policía Nacional station. Sexual offences must be reported in person, not online. Emergencies: 091 or 112.",
+    url: "https://denuncias.policia.es/",
+    descripcio: "In Catalonia, the main police force is the Mossos. If you are in another autonomous community (region of Spain), you can report it at any Policía Nacional station. Their online report office doesn't accept sexual or gender-based violence, or reports from under-18s, so you need to go in person. Emergencies: 091 or 112.",
     notes: "",
-    verificar: true
+    verificar: false
   },
   {
     id: "guardia-civil",
     categoria: "denuncia-policia",
     nom: "Guardia Civil (Spanish police force, outside Catalonia)",
-    url: "[URL_PENDING]",
-    descripcio: "In places covered by the Guardia Civil, you need to go in person to report it. Their online reporting only works for some specific procedures (such as petty theft or lost documents). Emergencies: 062 or 112.",
-    notes: "",
-    verificar: true
+    url: "https://web.guardiacivil.es/es/tramites/denuncias/denuncia-electronica/",
+    descripcio: "In places covered by the Guardia Civil, you need to go in person to a Guardia Civil post or a police station: sexual offences, reports by under-18s and cases where you know who did it cannot be reported online. Emergencies: 062 or 112.",
+    notes: "If you have questions, call their citizen information office: 900 101 062.",
+    verificar: false
   },
 
   /* ---------- 5. Psychological support ---------- */
@@ -297,7 +297,7 @@ DADES.recursos = [
     id: "prevencio-suicidi-bcn-suport",
     categoria: "salut-mental",
     nom: "Telèfon de Prevenció del Suïcidi de Barcelona (Barcelona suicide prevention line)",
-    url: "https://www.barcelona.cat/infobarcelona/en/tema/health-and-safety/el-telefon-de-prevencio-del-suicidi-ha-ates-mes-de-24-000-trucades-en-els-darrers-5-anys_1549596.html",
+    url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
     descripcio: "900 925 555: free, 24 hours, every day. Answered by trained volunteers supervised by psychologists.",
     notes: "",
     verificar: false
@@ -314,11 +314,11 @@ DADES.recursos = [
   {
     id: "telefon-esperanca-suport",
     categoria: "salut-mental",
-    nom: "Telèfon de l'Esperança (Barcelona listening line)",
-    url: "[VERIFY: official website]",
+    nom: "Telèfon de l'Esperança (Fundació Ajuda i Esperança, Barcelona)",
+    url: "https://esperancaenlinia.org/que-fem/telefon/",
     descripcio: "An anonymous listening line for moments of emotional crisis, loneliness or anxiety: 93 414 48 48.",
-    notes: "[VERIFY: number and opening hours]",
-    verificar: true
+    notes: "Free, anonymous and confidential, 24 hours a day, 365 days a year. If you are 14 to 25, they also have a WhatsApp chat: 679 333 363.",
+    verificar: false
   },
   {
     id: "copc",
@@ -344,9 +344,9 @@ DADES.recursos = [
     id: "icab-soj",
     categoria: "ajuda-legal",
     nom: "Col·legi de l'Advocacia de Barcelona (ICAB, the Barcelona Bar Association): legal guidance and free legal aid",
-    url: "https://www.icab.es/ca/serveis-al-ciutada/justicia-gratuita/soj-on-line/index.html",
-    descripcio: "The Servei d'Orientació Jurídica (SOJ, legal guidance service) advises you in person or online. If you are a victim of gender-based or sexual violence, you have the right to **free legal aid** whatever your income, including from the moment you report it.",
-    notes: "Ask whether your specific case qualifies. ICAB phone: 934 961 880. [VERIFY: whether SOJ guidance is free, and its opening hours]",
+    url: "https://www.icab.cat/ca/serveis-al-ciutada/justicia-gratuita/servei-d-orientacio-juridica-punts-soj/index.html",
+    descripcio: "The Servei d'Orientació Jurídica (SOJ, legal guidance service) is free and in person: a lawyer gives you a first piece of advice and explains your options. In Barcelona: Ciutat de la Justícia (L'Hospitalet de Llobregat), 93 422 15 45, Monday to Friday from 9:00 to 14:00. If it was your partner or ex-partner, or if you are a woman or a minor and the facts are treated as a sexual offence, you have the right to **free legal aid** whatever your income; in other cases it depends on your income.",
+    notes: "Don't use the online SOJ form for gender-based violence: the Bar Association asks you to go to a SOJ point in person. There are other SOJ points around the province, each with its own hours. ICAB phone: 934 961 880.",
     verificar: false
   },
   {
@@ -362,9 +362,9 @@ DADES.recursos = [
     id: "noctambulas-legal",
     categoria: "ajuda-legal",
     nom: "Observatori Noctàmbul@s: legal advice on sexual violence",
-    url: "https://mossos.gencat.cat/ca/temes/dones/Violencia-sexual/directori-recursos-violencies-sexuals/index.html",
-    descripcio: "Free, anonymous and confidential legal advice on sexual violence, by phone and WhatsApp on 608 871 237 (every day, from 9:00 to 13:00 and from 16:00 to 20:00). The link goes to the Mossos directory where this service is listed.",
-    notes: "[VERIFY: that the service is still active, whether it handles cases of digital violence, and its own website, violenciessexuals.org]",
+    url: "https://www.violenciessexuals.org/",
+    descripcio: "Free, anonymous and confidential legal guidance on sexual violence, by phone or WhatsApp on 608 871 237 or by [email](mailto:violencies.sexuals@fsyc.org). They can explain your options, the steps to report it and what happens next. They count publishing or spreading intimate images without permission as sexual violence.",
+    notes: "Run by Fundació Salut i Comunitat. Check the current opening hours on their website before you call. [VERIFY: opening hours]",
     verificar: true
   },
 
@@ -392,9 +392,9 @@ DADES.recursos = [
     categoria: "organitzacions",
     nom: "SIE network · Serveis d'Intervenció Especialitzada, specialist services for gender-based violence",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/violencies-masclistes/serveis-dintervencio-especialitzada-en-violencia-masclista-SIE-/",
-    descripcio: "Public services that support you in your recovery after gender-based violence, with psychological, social and legal support, all over Catalonia.",
-    notes: "To start, call 900 900 120 or contact the SIAD in your town.",
-    verificar: true
+    descripcio: "Free public services all over Catalonia that support you in your recovery after gender-based violence, including violence online and at work: psychological, social and legal support. They can also support your children and people close to you.",
+    notes: "Use the directory of resources on the website to find your nearest SIE.",
+    verificar: false
   },
   {
     id: "sara-org",
@@ -428,9 +428,9 @@ DADES.recursos = [
     categoria: "organitzacions",
     nom: "Xarxa SAI LGBTI+, the Catalan network of LGBTI+ support services (Generalitat)",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/lgbti/xarxa-sai/",
-    descripcio: "Support points all over Catalonia (including at universities) for people experiencing LGBTI-phobic discrimination or violence: information, legal advice and psychological support.",
-    notes: "Find the nearest point on the map on the website. Barcelona information point: 93 516 64 24.",
-    verificar: true
+    descripcio: "A Catalan public network of support points for anyone experiencing discrimination or violence because of their sexual orientation, gender identity or gender expression. If you are at a university, it may have its own point for students and staff.",
+    notes: "Find the nearest point in the list on the website. Barcelona: 93 516 64 24 or [email](mailto:arealgbti.igualtat@gencat.cat) (you can ask for an appointment).",
+    verificar: false
   },
   {
     id: "mossos-directori",
@@ -456,19 +456,28 @@ DADES.recursos = [
     id: "pandoras-aquarium",
     categoria: "comunitat",
     nom: "Pandora's Aquarium",
-    url: "https://www.pandys.org/",
-    descripcio: "Free peer support forum and chat for survivors of sexual violence and the people supporting them. It is not specific to image-based abuse.",
-    notes: "It is run by Pandora's Project (US), with volunteer staff since 1999, and moderated by a diverse group of survivors (not professionals). Before joining, read its rules and never post images there.",
+    url: "https://pandys.org/community/",
+    descripcio: "Free peer support forum and chat for survivors of any kind of sexual violence and the people supporting them, in English. It's not specific to image-based abuse, but you'll be among people who get it.",
+    notes: "Run by Pandora's Project since 1999, and moderated by volunteer survivors. You need to be 16 or older (at 16 or 17, with permission from a parent or guardian). You sign up with a username (no real name needed) and an email address that you can make visible only to the moderators, and a moderator approves your account, usually within a day. The chat opens after a week and ten posts. The rules forbid sharing anything that identifies you or anyone else, so never post images, names or links to the content.",
     verificar: true
+  },
+  {
+    id: "malesurvivor",
+    categoria: "comunitat",
+    nom: "MaleSurvivor: support forum for men (in English)",
+    url: "https://forum.malesurvivor.org/",
+    descripcio: "A moderated peer support forum for men who have survived sexual abuse, with a separate space for family and friends. Basic access is free.",
+    notes: "Only for people aged 18 or over. You need to register, and new accounts are approved by the team. It's not specific to image-based abuse.",
+    verificar: false
   },
   {
     id: "comunitat-propera",
     categoria: "comunitat",
     nom: "Support groups near you",
-    url: "https://siedigital.gencat.cat/",
-    descripcio: "We haven't found any moderated online community, in Catalan or Spanish, specifically for victims of deepfakes. Ask SIE Digital or the SIAD in your town whether there are support groups near you.",
+    url: "https://siedigital.gencat.cat/contacte/",
+    descripcio: "We haven't found any moderated online community in Catalan or Spanish specifically for people who have suffered sexual deepfakes or other image-based abuse, nor any official list of support groups. If you'd like to share your experience with others, ask SIE Digital (670 70 70 90), your local SIE or the SIAD in your town whether they know of any group near you.",
     notes: "Avoid unmoderated groups: they can do you more harm than good.",
-    verificar: true
+    verificar: false
   },
 
   /* ---------- 9. School, university and work ---------- */
@@ -485,28 +494,28 @@ DADES.recursos = [
     id: "usav-educacio",
     categoria: "escola-feina",
     nom: "USAV · Unitat de Suport a l'Alumnat en situació de Violència, support unit for students facing violence (Catalan Department of Education)",
-    url: "[URL_PENDING]",
-    descripcio: "A Department of Education unit for students experiencing violence. Very useful if the images are circulating at secondary school.",
-    notes: "[VERIFY: phone 900 900 098 and email]",
-    verificar: true
+    url: "https://xtec.gencat.cat/ca/alumnat/violencies/usav/",
+    descripcio: "A Department of Education team (psychologists, educators and lawyers) for students experiencing violence, whether at school or outside it. They also contact the school so that it activates its protocols. Very useful if the images are circulating at secondary school.",
+    notes: "Phone 900 923 098 or [email](mailto:usav.educacio@gencat.cat). Monday to Friday from 8:00 to 18:00 during the school year (8:00 to 15:00 in August and on non-school days).",
+    verificar: false
   },
   {
     id: "anar-assetjament-escolar",
     categoria: "escola-feina",
     nom: "School bullying helpline (ANAR · Spanish Ministry of Education)",
-    url: "https://www.anar.org/",
+    url: "https://www.anar.org/telefono-chat-del-acoso-escolar/",
     descripcio: "Line 900 018 018, run by Fundación ANAR on behalf of the Ministry of Education. Useful if the images are circulating at school.",
-    notes: "[VERIFY: opening hours and conditions]",
-    verificar: true
+    notes: "Free, confidential and anonymous. 24 hours a day, every day of the year. For anyone experiencing or witnessing bullying or abuse at school.",
+    verificar: false
   },
   {
     id: "feina-pendent",
     categoria: "escola-feina",
-    nom: "At work [PENDING]",
-    url: "[URL_PENDING]",
-    descripcio: "[VERIFY: resource for the workplace (company protocol against sexual harassment, who to contact). We haven't checked it yet.]",
-    notes: "",
-    verificar: true
+    nom: "At work: sexual harassment at work (Generalitat, the Catalan Department of Labour)",
+    url: "https://treball.gencat.cat/ca/informacio/preguntes_i_respostes/discriminacio-assetjament-sexual/",
+    descripcio: "If it is circulating at work, you can tell the line manager of the person harassing you, report it to the Inspecció de Treball (Labour Inspectorate), which can fine a company that doesn't act, or take it to court; the SOJ gives you free initial legal guidance. The Inspectorate keeps your identity confidential from the company (complaints cannot be anonymous). SIE Digital and the SIE can also support you.",
+    notes: "To report it to the Inspectorate: [how to report](https://treball.gencat.cat/ca/ambits/inspeccio/atencio_ciutadana/denunciar/). If you are dismissed for reporting it, you have 20 working days to challenge it.",
+    verificar: false
   },
 
   /* ---------- 10. Educational material ---------- */
@@ -541,9 +550,9 @@ DADES.recursos = [
     id: "save-the-children",
     categoria: "educacio",
     nom: "Save the Children: report “Redes que atrapan” (Networks that trap, 2025)",
-    url: "https://www.savethechildren.es/",
+    url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
     descripcio: "Survey of 1,008 young people aged 18 to 21: **1 in 5** say that, when they were under 18, someone used AI to create fake nude images of them that were shared without consent. Useful for opening up the topic in class or at home.",
-    notes: "Search for the report by name on the Save the Children website.",
+    notes: "In Spanish (PDF).",
     verificar: false
   },
   {

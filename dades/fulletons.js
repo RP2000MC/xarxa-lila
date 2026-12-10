@@ -24,7 +24,7 @@ DADES.fulletons = {
       "If you are under 18: go with your father, mother, guardian or an adult you trust.",
       "If you want: a person you trust to come with you."
     ],
-    notaFinal: "Remember: you have the right to receive a copy of the police report, to be accompanied by a person of your choice and to be informed about victim support services. Victims of sexual violence have the right to free legal aid. [VERIFY AGAINST CURRENT LAW: Ley 4/2015, Victims’ Statute Act, and LO 10/2022.]"
+    notaFinal: "Remember: you have the right to receive a certified copy of your police report, to be accompanied by a person of your choice, and to be informed about support services and how to get legal advice. If it was your partner or ex-partner, or if you are a woman or a minor and the facts are a sexual offence, free legal aid is guaranteed whatever your income; in other cases, ask whether you qualify."
   },
 
   testimoni: {

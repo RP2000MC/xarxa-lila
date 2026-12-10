@@ -24,7 +24,7 @@ DADES.fulletons = {
       "Si ets menor d'edat: anar-hi amb el pare, la mare, la persona tutora o un adult de confiança.",
       "Si vols: una persona de confiança que t'acompanyi."
     ],
-    notaFinal: "Recorda: tens dret a rebre una còpia de la denúncia, a estar acompanyada d'una persona de la teva elecció i a ser informada dels serveis d'atenció a la víctima. Les víctimes de violència sexual tenen dret a assistència jurídica gratuïta. [VERIFICAR AMB LA LLEI VIGENT: Llei 4/2015 de l'Estatut de la víctima i LO 10/2022.]"
+    notaFinal: "Recorda: tens dret a rebre una còpia certificada de la denúncia, a estar acompanyada d'una persona de la teva elecció i a ser informada dels serveis de suport i de com obtenir assessorament jurídic. Si ho ha fet la teva parella o exparella, o si ets dona o menor i els fets són un delicte sexual, l'assistència jurídica gratuïta està garantida sigui quin sigui el teu sou; en els altres casos, pregunta si et correspon."
   },
 
   testimoni: {

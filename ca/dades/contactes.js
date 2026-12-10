@@ -90,7 +90,7 @@ DADES.contactes = [
     numero: "900 20 20 10",
     descripcio: "Si tens menys de 18 anys, aquí t'escolten i t'ajuden, a qualsevol hora i a tot l'Estat.",
     horari: "Gratuït i confidencial. 24 hores, tot l'any.",
-    altres: "Xat 24 h al web d'ANAR [VERIFICAR: enllaç directe del xat, chatanar.es o chat.anar.org]",
+    altres: "Xat 24 h: [chatanar.es](https://chatanar.es) (tria «Menor de edad»)",
     url: "https://www.anar.org/",
     etiquetes: ["emergencia", "victimes", "menors", "testimonis"],
     verificar: false
@@ -155,11 +155,11 @@ DADES.contactes = [
     nom: "Fundació ANAR · Línia per a persones adultes, famílies i escoles",
     numero: "600 50 51 52",
     descripcio: "Per a mares, pares, docents i altres persones adultes que volen ajudar un infant o un adolescent.",
-    horari: "[VERIFICAR: horari i cost]",
-    altres: "",
-    url: "https://www.anar.org/",
+    horari: "Gratuït, confidencial i anònim. 24 hores, cada dia. L'atenen psicòlegs i psicòlogues.",
+    altres: "També per xat a [chatanar.es](https://chatanar.es) (tria «Adulto/a»)",
+    url: "https://www.anar.org/telefono-anar-familia-y-centros-escolares/",
     etiquetes: ["menors", "testimonis"],
-    verificar: true
+    verificar: false
   },
   {
     id: "prevencio-suicidi-bcn",
@@ -168,29 +168,40 @@ DADES.contactes = [
     descripcio: "Per parlar si tens pensaments de suïcidi o passes un moment molt difícil. L'atén voluntariat format i supervisat per psicòlegs.",
     horari: "Gratuït. 24 hores, 365 dies.",
     altres: "",
-    url: "https://www.barcelona.cat/infobarcelona/en/tema/health-and-safety/el-telefon-de-prevencio-del-suicidi-ha-ates-mes-de-24-000-trucades-en-els-darrers-5-anys_1549596.html",
+    url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
     etiquetes: ["salut-mental", "victimes"],
     verificar: false
   },
   {
     id: "telefon-esperanca",
-    nom: "Telèfon de l'Esperança (Barcelona)",
+    nom: "Telèfon de l'Esperança (Fundació Ajuda i Esperança, Barcelona)",
     numero: "93 414 48 48",
     descripcio: "Línia d'escolta per quan et sents desbordada, sola o en crisi. L'atén voluntariat format, de manera anònima.",
-    horari: "Anònim i confidencial. [VERIFICAR: número i horari]",
+    horari: "Gratuït, anònim i confidencial. 24 hores, 365 dies.",
     altres: "",
-    url: "[VERIFICAR: web oficial]",
+    url: "https://esperancaenlinia.org/que-fem/telefon/",
     etiquetes: ["salut-mental"],
-    verificar: true
+    verificar: false
+  },
+  {
+    id: "esperanca-joves",
+    nom: "Xat de Suport Emocional per a Adolescents i Joves per WhatsApp (Esperança en línia)",
+    numero: "",
+    descripcio: "Si tens entre 14 i 25 anys i prefereixes escriure que trucar. Et respon voluntariat i, si cal, t'orienta cap a serveis públics. No cal registrar-se ni descarregar cap aplicació.",
+    horari: "Gratuït i confidencial. 24 hores, 365 dies.",
+    altres: "[WhatsApp 679 333 363](https://wa.me/34679333363)",
+    url: "https://esperancaenlinia.org/que-fem/xat-suport-emocional-joves/",
+    etiquetes: ["salut-mental", "menors"],
+    verificar: false
   },
   {
     id: "noctambulas",
     nom: "Observatori Noctàmbul@s · Assessorament jurídic en violències sexuals",
     numero: "608 871 237",
     descripcio: "Assessorament jurídic gratuït, anònim i confidencial sobre violències sexuals (Fundació Salut i Comunitat).",
-    horari: "Cada dia, de 9 a 13 h i de 16 a 20 h. [VERIFICAR: que el servei continua actiu i la web pròpia, violenciessexuals.org]",
-    altres: "També per WhatsApp al mateix número · 93 380 47 12 · [correu](mailto:noctambulas@fsyc.org)",
-    url: "https://mossos.gencat.cat/ca/temes/dones/Violencia-sexual/directori-recursos-violencies-sexuals/index.html",
+    horari: "Gratuït, anònim i confidencial. L'horari pot canviar: consulta'l al web abans de trucar. [VERIFICAR: horari actual]",
+    altres: "També per [WhatsApp](https://wa.me/34608871237) al mateix número · [correu](mailto:violencies.sexuals@fsyc.org) · oficina 93 380 47 12",
+    url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
     verificar: true
   }

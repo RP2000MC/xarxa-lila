@@ -50,26 +50,26 @@ DADES.faq = [
   {
     grup: "victimes",
     pregunta: "Si em fan xantatge, he de pagar?",
-    resposta: "**No.** Pagar o enviar el que et demanen no garanteix que s'aturi ni que s'esborri res.\n\n- No paguis, no enviïs res i no negociïs.\n- No esborris la conversa: fes captures on es vegi el perfil, la data i l'hora, i guarda els enllaços.\n- Deixa de respondre i denuncia el perfil a la plataforma.\n- Denuncia-ho als Mossos d'Esquadra, a qualsevol comissaria (les 24 hores). Si abans tens dubtes, pots escriure al seu WhatsApp per a violència masclista, **601 00 11 22**.\n\nAmenaçar algú amb difondre imatges íntimes, reals o falses, per obtenir diners o qualsevol altra cosa és un delicte d'amenaces. Per tenir suport, pots trucar al **017** d'INCIBE (gratuït i confidencial, cada dia de 8 a 23 h) o al **SIE Digital** (**670 70 70 90**), el servei públic català especialitzat en violència masclista digital, inclosa la sextorsió. Si estàs en perill ara mateix, truca al **112**.",
-    verificar: true
+    resposta: "**No.** Pagar o enviar el que et demanen no garanteix que s'aturi ni que s'esborri res.\n\n- No paguis, no enviïs res i no negociïs.\n- No esborris la conversa: fes captures on es vegi el perfil, la data i l'hora, i guarda els enllaços.\n- Deixa de respondre i denuncia el perfil a la plataforma.\n- Denuncia-ho als Mossos d'Esquadra, a qualsevol comissaria (les 24 hores). Si abans tens dubtes, pots escriure al seu WhatsApp per a violència masclista, **601 00 11 22**.\n\nAmenaçar algú amb difondre imatges íntimes, reals o falses, per obtenir diners o qualsevol altra cosa és delicte (normalment d'amenaces, i de vegades d'altres, segons els fets). Per tenir suport, pots trucar al **017** d'INCIBE (gratuït i confidencial, cada dia de 8 a 23 h) o al **SIE Digital** (**670 70 70 90**), el servei públic català especialitzat en violència masclista digital, inclosa la sextorsió. Si estàs en perill ara mateix, truca al **112**.",
+    verificar: false
   },
   {
     grup: "victimes",
     pregunta: "És delicte? Puc denunciar-ho encara que no sàpiga qui ho ha fet?",
     resposta: "Sí, pots denunciar-ho. **No cal saber qui ha estat**: explica tot el que sàpigues i porta les proves que hagis guardat. Investigar-ho és feina de la policia.\n\nA data de desembre de 2026, a Espanya encara no hi ha un delicte específic de deepfakes sexuals: la reforma que el creava va decaure quan es van dissoldre les Corts. Però això **no vol dir que sigui legal**. Aquests fets s'han perseguit com a delicte contra la integritat moral (tracte degradant) i, si la víctima és menor, com a material d'abús sexual infantil. Les amenaces, el xantatge i els perfils falsos amb la teva imatge també són delicte. A més, per la via civil pots demanar que s'aturi la difusió i una indemnització pels danys.\n\nMés informació a [la llei](informacio.html#llei) i a [com denunciar-ho](victimes.html#pas-4).",
-    verificar: true
+    verificar: false
   },
   {
     grup: "victimes",
     pregunta: "He d'anar a la policia perquè ho retirin?",
     resposta: "No. **Demanar la retirada i denunciar-ho a la policia són camins separats**, i tu decideixes què fas i quan.\n\nDenunciar-ho a les plataformes, demanar-ne la retirada a Google, fer servir StopNCII o Take It Down i el Canal prioritari de l'AEPD no necessiten cap denúncia policial. Ara bé, aquest canal de l'AEPD no cobreix el que circula només per missatgeria (WhatsApp, Telegram), pels missatges privats de les xarxes o per correu electrònic: en aquests casos, la via és la policia.\n\nDenunciar també pot ajudar a retirar-ho: en els delictes comesos per internet, un jutge pot ordenar la retirada provisional del contingut. Mira [els passos per demanar-ne la retirada](victimes.html#pas-3) i [com denunciar-ho](victimes.html#pas-4).",
-    verificar: true
+    verificar: false
   },
   {
     grup: "victimes",
     pregunta: "I si a la imatge soc menor, o ho era?",
     resposta: "No és culpa teva, i hi ha ajuda pensada per a tu.\n\n- Si tens menys de 18 anys, pots trucar gratis a la Fundació ANAR (**900 20 20 10**) o a Infància Respon (**116 111**), a qualsevol hora.\n- Si tens entre 14 i 17 anys, pots demanar tu la retirada al [Canal prioritari per a menors de l'AEPD](https://sedeaepd.gob.es/sede-electronica/canal-prioritario-menores), sense certificat digital. No cobreix el que circula per missatgeria (WhatsApp, Telegram) ni pels missatges privats de les xarxes.\n- Si la imatge és de quan tenies menys de 18 anys, encara que ara ja siguis major d'edat, pots fer servir [Take It Down](https://takeitdown.ncmec.org/) amb la imatge que ja tinguis al teu dispositiu.\n\nLa llei tracta les imatges sexuals realistes de menors com a material d'abús sexual infantil, encara que siguin falses o fetes amb IA. Per això, **no la descarreguis ni la reenviïs, ni tan sols com a prova**: guarda els enllaços i els noms dels perfils que la difonen, i explica-ho a un adult de confiança o a la policia.",
-    verificar: true
+    verificar: false
   },
   {
     grup: "victimes",
@@ -80,14 +80,14 @@ DADES.faq = [
   {
     grup: "victimes",
     pregunta: "Quant em costarà? Necessito advocat?",
-    resposta: "Hi ha moltes vies d'ajuda **gratuïtes**:\n\n- Les línies 016, 017, 900 900 120 i ANAR (900 20 20 10) són gratuïtes.\n- Les Oficines d'Atenció a la Víctima del Delicte t'informen i t'acompanyen gratis, fins i tot si no has denunciat: **900 12 18 84**, de dilluns a divendres de 8 a 22 h.\n- Si és violència masclista, tens dret a assistència jurídica gratuïta sigui quin sigui el teu sou, també a comissaria quan vas a denunciar.\n- StopNCII, Take It Down i els formularis de denúncia de les plataformes són gratuïts.\n\nA Barcelona, els PIAD ofereixen assessorament jurídic i psicològic gratuït a dones de més de 16 anys (cita prèvia al **900 922 357**).",
-    verificar: true
+    resposta: "Hi ha moltes vies d'ajuda **gratuïtes**:\n\n- Les línies 016, 017, 900 900 120 i ANAR (900 20 20 10) són gratuïtes.\n- Les Oficines d'Atenció a la Víctima del Delicte t'informen i t'acompanyen gratis, fins i tot si no has denunciat: **900 12 18 84**, de dilluns a divendres de 8 a 22 h.\n- Si ho ha fet la teva parella o exparella, o si ets dona o menor i els fets es tracten com un delicte sexual (per exemple, quan la imatge mostra una persona menor), tens dret a assistència jurídica gratuïta sigui quin sigui el teu sou, des del moment de la denúncia. En els altres casos pot dependre dels teus ingressos: a les Oficines d'Atenció a la Víctima del Delicte et diran si et correspon.\n- StopNCII, Take It Down i els formularis de denúncia de les plataformes són gratuïts.\n\nA Barcelona, els PIAD ofereixen assessorament jurídic i psicològic gratuït a dones de més de 16 anys (cita prèvia al **900 922 357**).",
+    verificar: false
   },
   {
     grup: "victimes",
     pregunta: "I si ho ha fet la meva parella o exparella?",
     resposta: "Això també és **violència masclista**, i no ho has de suportar. Fer servir imatges íntimes per humiliar-te, controlar-te o amenaçar-te és violència digital, i la llei catalana de violència masclista la reconeix expressament.\n\nSi la imatge és real i l'ha difosa la teva parella o exparella, la pena és més alta. L'assetjament i les amenaces cap a una parella o exparella també tenen penes específiques més dures. I tens dret a assistència jurídica gratuïta.\n\nPots trucar al **900 900 120** (24 hores, gratuït i confidencial) o al **016**, o contactar amb el **SIE Digital** (**670 70 70 90**). Si et sents en perill, truca al **112**. Més informació a [per què és violència de gènere](informacio.html#violencia-de-genere).",
-    verificar: true
+    verificar: false
   },
   {
     grup: "victimes",
@@ -103,13 +103,13 @@ DADES.faq = [
     grup: "testimonis",
     pregunta: "És delicte si només la tinc guardada al mòbil?",
     resposta: "Depèn, i val la pena anar amb compte.\n\n- **Si la persona de la imatge és menor**, només tenir-la ja pot ser delicte, encara que sigui falsa o feta amb IA: la llei inclou les imatges sexuals realistes de menors.\n- **Reenviar-la** és el que fa més mal. Des del 2022, el Codi Penal castiga explícitament qui rep imatges íntimes reals i les reenvia sense permís. Difondre'n de falses també es pot perseguir com a delicte contra la integritat moral.\n- Si és una persona adulta, el risc més gran és que aquesta còpia es torni a difondre.\n\nEl més segur és no guardar-la ni reenviar-la. Apunta on l'has vista (grup, perfil, qui l'ha enviada, data), denuncia el contingut i després esborra-la. Si és d'una persona menor, explica-ho a un adult de confiança o a la policia.",
-    verificar: true
+    verificar: false
   },
   {
     grup: "testimonis",
     pregunta: "Ja l'he reenviada. Què faig ara?",
     resposta: "Ara pots ajudar a aturar-ho, i això compta molt.\n\n- No la tornis a enviar a ningú.\n- Esborra els missatges que vas enviar, si encara pots.\n- Escriu a les persones a qui l'has enviada i demana'ls que l'esborrin i que no la passin.\n- Denuncia el contingut a la plataforma.\n- Si coneixes la víctima, pregunta-li com la pots ajudar.\n\nReenviar imatges íntimes sense permís pot tenir conseqüències legals, sobretot si la persona és menor. Si et preocupa, pots demanar consell gratuït i confidencial al **017**. I si ets menor, explica-ho a un adult de confiança.",
-    verificar: true
+    verificar: false
   },
   {
     grup: "testimonis",
@@ -120,8 +120,8 @@ DADES.faq = [
   {
     grup: "testimonis",
     pregunta: "I si és una companya de classe o una persona menor?",
-    resposta: "Llavors cal anar amb més cura encara.\n\n- **No la guardis ni la reenviïs**, ni tan sols per avisar: les imatges sexuals realistes de menors es consideren material d'abús sexual infantil, encara que siguin falses.\n- Explica-ho a un adult de confiança: la família, la tutora o el tutor, la direcció del centre.\n- Denuncia el contingut a la plataforma i, si cal, a la policia.\n\nPer demanar consell hi ha el **017** (també atén menors, famílies i docents), la Fundació ANAR (**900 20 20 10**) i Infància Respon (**116 111**). Si passa en un institut, el Departament d'Educació té la Unitat de Suport a l'Alumnat en situació de Violència (USAV): **900 900 098** [VERIFICAR: telèfon de l'USAV].\n\nAl cas d'Almendralejo (2023), 15 menors van ser declarats responsables de delictes de pornografia infantil i contra la integritat moral. Això ja és delicte avui.",
-    verificar: true
+    resposta: "Llavors cal anar amb més cura encara.\n\n- **No la guardis ni la reenviïs**, ni tan sols per avisar: les imatges sexuals realistes de menors es consideren material d'abús sexual infantil, encara que siguin falses.\n- Explica-ho a un adult de confiança: la família, la tutora o el tutor, la direcció del centre.\n- Denuncia el contingut a la plataforma i, si cal, a la policia.\n\nPer demanar consell hi ha el **017** (també atén menors, famílies i docents), la Fundació ANAR (**900 20 20 10**) i Infància Respon (**116 111**). Si passa en un institut, el Departament d'Educació té la Unitat de Suport a l'Alumnat en situació de Violència (USAV): **900 923 098** (de dilluns a divendres de 8 a 18 h durant el curs) o [correu](mailto:usav.educacio@gencat.cat).\n\nAl cas d'Almendralejo (2023), 15 menors van ser declarats responsables de delictes de pornografia infantil i contra la integritat moral. Això ja és delicte avui.",
+    verificar: false
   },
   {
     grup: "testimonis",
@@ -132,8 +132,8 @@ DADES.faq = [
   {
     grup: "testimonis",
     pregunta: "Puc denunciar-ho de manera anònima?",
-    resposta: "En part, sí.\n\n- **A les plataformes**: a WhatsApp, la persona o el grup que denuncies no se n'assabenta. A X, qualsevol persona pot denunciar contingut íntim no consentit, encara que no sigui la víctima.\n- **Al Canal prioritari de l'AEPD** pot avisar qualsevol persona que sàpiga que s'ha publicat el contingut. El formulari general demana identificar-te (amb certificat digital o en paper); al formulari per a menors de 14 a 17 anys, el nom i el DNI són opcionals.\n- **A la policia**, aquests fets s'han de denunciar en persona. Si tens dubtes abans de fer-ho, pots escriure al WhatsApp dels Mossos per a violència masclista (**601 00 11 22**).\n\nTambé pots demanar consell confidencial al **017**.",
-    verificar: true
+    resposta: "En part, sí.\n\n- **A les plataformes**: a WhatsApp, la persona o el grup que denuncies no se n'assabenta. A X, qualsevol persona pot denunciar contingut íntim no consentit, encara que no sigui la víctima.\n- **Al Canal prioritari de l'AEPD** pot avisar qualsevol persona que sàpiga que s'ha publicat el contingut. El formulari general demana identificar-te (amb certificat digital o en paper); el formulari per a menors de 14 a 17 anys no demana certificat digital.\n- **A la policia**, aquests fets s'han de denunciar en persona, a comissaria; si és violència sexual o masclista, no cal cita prèvia. Si tens dubtes abans de fer-ho, pots escriure al WhatsApp dels Mossos per a violència masclista (**601 00 11 22**).\n\nTambé pots demanar consell confidencial al **017**.",
+    verificar: false
   },
 
   /* ---------------------------------------------------------------------
@@ -142,8 +142,8 @@ DADES.faq = [
   {
     grup: "informacio",
     pregunta: "Els deepfakes són sempre il·legals?",
-    resposta: "No tots. Un deepfake és qualsevol imatge, vídeo o àudio manipulat amb IA, i n'hi pot haver d'usos artístics o satírics. Des del 2 d'agost de 2026, el Reglament europeu d'IA obliga qui fa servir aquests sistemes professionalment a avisar clarament que el contingut és un deepfake.\n\nEl que **no és legal** és crear i difondre imatges sexuals d'una persona real sense el seu consentiment. A Espanya encara no hi ha un delicte específic (la reforma que el creava va decaure l'octubre de 2026), però es persegueix com a delicte contra la integritat moral i, si la persona és menor, com a material d'abús sexual infantil. La Directiva europea 2024/1385 obliga els estats a castigar-ho com a delicte abans del 14 de juny de 2027.\n\nEtiquetar-lo com a fals **no el fa legal**. Més detalls a [la llei](informacio.html#llei).",
-    verificar: true
+    resposta: "No tots. Un deepfake és qualsevol imatge, vídeo o àudio manipulat amb IA, i n'hi pot haver d'usos artístics o satírics. Des del 2 d'agost de 2026, el Reglament europeu d'IA obliga qui fa servir aquests sistemes professionalment a avisar clarament que el contingut és un deepfake.\n\nEl que **no és legal** és crear i difondre imatges sexuals d'una persona real sense el seu consentiment. A Espanya encara no hi ha un delicte específic (la reforma que el creava va decaure l'octubre de 2026), però es persegueix com a delicte contra la integritat moral i, si la persona és menor, com a material d'abús sexual infantil. La Directiva europea 2024/1385 obliga els estats a castigar-ho com a delicte, com a molt tard, el 14 de juny de 2027.\n\nEtiquetar-lo com a fals **no el fa legal**. Més detalls a [la llei](informacio.html#llei).",
+    verificar: false
   },
   {
     grup: "informacio",
@@ -154,20 +154,20 @@ DADES.faq = [
   {
     grup: "informacio",
     pregunta: "Un detector d'IA pot dir si una imatge és falsa?",
-    resposta: "**No necessites cap detector per demanar ajuda.** Les vies de retirada accepten tant imatges reals com falses: Google té una opció específica per retirar dels resultats imatges sexuals falses fetes amb IA, i StopNCII també accepta imatges sintètiques. Sigui real o falsa, si s'ha difós sense consentiment, el dany és real.\n\nNo pugis la imatge a «detectors» o webs desconegudes per comprovar-ho: cada còpia pot multiplicar el mal.\n\nDes del 2026, el Reglament europeu d'IA obliga les empreses que ofereixen IA generativa a marcar el que generen de manera que una màquina ho pugui detectar. [VERIFICAR: afegir una font fiable sobre la precisió dels detectors d'IA abans de publicar-ne res més.]\n\nMira [com reconèixer-les](informacio.html#reconeixer).",
-    verificar: true
+    resposta: "**No necessites cap detector per demanar ajuda.** Les vies de retirada accepten tant imatges reals com falses: Google té una opció específica per retirar dels resultats imatges sexuals falses fetes amb IA, i StopNCII també accepta imatges sintètiques. Sigui real o falsa, si s'ha difós sense consentiment, el dany és real.\n\nNo pugis la imatge a «detectors» o webs desconegudes per comprovar-ho: cada còpia pot multiplicar el mal.\n\nDes del 2026, el Reglament europeu d'IA obliga les empreses que ofereixen IA generativa a marcar el que generen de manera que una màquina ho pugui detectar.\n\nMira [com reconèixer-les](informacio.html#reconeixer).",
+    verificar: false
   },
   {
     grup: "informacio",
     pregunta: "Què han de fer les plataformes per llei?",
-    resposta: "Des del 17 de febrer de 2024, la llei europea de serveis digitals (DSA) obliga les plataformes que allotgen contingut a:\n\n- tenir una manera fàcil i electrònica perquè qualsevol persona denunciï contingut il·legal;\n- decidir amb diligència i objectivitat, i dir a qui ho ha denunciat què han decidit;\n- oferir una via de reclamació interna si no hi estàs d'acord;\n- tramitar amb prioritat els avisos dels «alertadors de confiança» reconeguts.\n\nA més, el Reglament general de protecció de dades et dona dret a demanar que s'esborrin les imatges en què se't reconeix, també les manipulades, quan es fan servir sense base legal. Si la plataforma no et respon, pots reclamar a l'Agència Espanyola de Protecció de Dades (AEPD).",
-    verificar: true
+    resposta: "Des del 17 de febrer de 2024, la llei europea de serveis digitals (DSA) obliga les plataformes que allotgen contingut a:\n\n- tenir una manera fàcil i electrònica perquè qualsevol persona denunciï contingut il·legal;\n- decidir amb diligència i objectivitat, i dir a qui ho ha denunciat què han decidit;\n- oferir una via de reclamació interna si no hi estàs d'acord (això s'aplica a les plataformes en línia, com les xarxes socials);\n- tramitar amb prioritat els avisos dels «alertadors de confiança» reconeguts.\n\nA més, el Reglament general de protecció de dades et dona dret a demanar que s'esborrin les imatges en què se't reconeix, també les manipulades, quan es fan servir sense base legal. Si la plataforma no et respon, pots reclamar a l'Agència Espanyola de Protecció de Dades (AEPD).",
+    verificar: false
   },
   {
     grup: "informacio",
     pregunta: "El Reglament europeu d'IA prohibeix aquestes aplicacions?",
-    resposta: "Des del 2 de desembre de 2026, en bona part sí. Una modificació del Reglament europeu d'IA (l'anomenat «Òmnibus digital») prohibeix posar al mercat o fer servir sistemes d'IA que generin imatges, vídeos o àudios realistes de les parts íntimes o de l'activitat sexual d'una persona identificable sense el seu consentiment, si no tenen salvaguardes tècniques adequades. També prohibeix els sistemes que generen material d'abús sexual infantil.\n\nA més, des del 2 d'agost de 2026 el Reglament obliga a avisar quan un contingut és un deepfake. Però etiquetar-lo no el fa legal: crear i difondre nus falsos d'algú sense consentiment es continua perseguint penalment. Més a [la llei](informacio.html#llei).",
-    verificar: true
+    resposta: "Des del 2 de desembre de 2026, en bona part sí. Una modificació del Reglament europeu d'IA (l'anomenat «Òmnibus digital») prohibeix oferir sistemes d'IA que creïn imatges, vídeos o àudios realistes de les parts íntimes o de l'activitat sexual d'una persona identificable sense el seu consentiment explícit, quan estan fets per a això o no tenen salvaguardes adequades per evitar-ho. També prohibeix fer servir qualsevol sistema d'IA per crear aquest tipus de material, i prohibeix els sistemes que generen material d'abús sexual infantil.\n\nA més, des del 2 d'agost de 2026 el Reglament obliga a avisar quan un contingut és un deepfake. Però etiquetar-lo no el fa legal: crear i difondre nus falsos d'algú sense consentiment es continua perseguint penalment. Més a [la llei](informacio.html#llei).",
+    verificar: false
   },
   {
     grup: "informacio",

@@ -44,7 +44,7 @@ DADES.lleis = [
     ambit: "Espanya",
     norma: "Código Penal",
     article: "Art. 189 (material de abuso sexual infantil)",
-    resum: "La definición legal incluye las **imágenes realistas** de una persona menor en conductas sexuales explícitas o de sus órganos sexuales, y también el material en el que aparece alguien que parece menor. Por eso, las imágenes sexuales realistas de menores, aunque sean falsas o estén hechas con IA, también son material de abuso sexual infantil.\n\nProducirlo, difundirlo u ofrecerlo: de 1 a 5 años de prisión, y de 5 a 9 en casos agravados (por ejemplo, si la víctima tiene menos de 16 años o el material es especialmente degradante). Tenerlo para uso propio: de 3 meses a 1 año de prisión o multa. El juez tiene que ordenar que se retiren o se bloqueen las webs que lo contengan. Si te llega, **no lo guardes ni lo reenvíes**: avisa directamente a la policía.",
+    resum: "La definición legal incluye las **imágenes realistas** de una persona menor en conductas sexuales explícitas o de sus órganos sexuales, y también el material en el que aparece alguien que parece menor. Por eso, las imágenes sexuales realistas de menores, aunque sean falsas o estén hechas con IA, también son material de abuso sexual infantil.\n\nProducirlo, difundirlo u ofrecerlo: de 1 a 5 años de prisión, y de 5 a 9 en casos agravados (por ejemplo, si la víctima tiene menos de 16 años o el material es especialmente degradante). Tenerlo para uso propio, o acceder a él a sabiendas por internet: de 3 meses a 1 año de prisión o multa de 6 meses a 2 años. El juez tiene que ordenar que se retiren o se bloqueen las webs que lo contengan. Si te llega, **no lo guardes ni lo reenvíes**: avisa directamente a la policía.",
     estat: "En vigor (última modificación por la LO 8/2021, vigente desde el 25 de junio de 2021).",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a189"
   },
@@ -92,8 +92,8 @@ DADES.lleis = [
     ambit: "Espanya",
     norma: "Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad y a la propia imagen",
     article: "Arts. 7 y 9",
-    resum: "Además de la vía penal, puedes reclamar por la **vía civil** contra las intromisiones ilegítimas en tu honor, tu intimidad o tu imagen. El juez puede ordenar que se detenga la intromisión y que se eviten otras nuevas, y concederte una **indemnización**, también por el daño moral, que se presume una vez queda probada la intromisión. Tienes 4 años para presentar la demanda, contados desde que la podías presentar.\n\nLa ley no tiene ninguna norma específica sobre IA. Una reforma de 2026 (expediente 121/000103) habría considerado intromisión ilegítima usar o difundir la imagen o la voz de una persona creada, simulada o manipulada tecnológicamente para que parezca extremadamente real, pero no se aprobó.",
-    estat: "En vigor. La reforma sobre imágenes y voces manipuladas tecnológicamente caducó el 6 de octubre de 2026 sin aprobarse.",
+    resum: "Además de la vía penal, puedes reclamar por la **vía civil** contra las intromisiones ilegítimas en tu honor, tu intimidad o tu imagen. El juez puede ordenar que se detenga la intromisión y que se eviten otras nuevas, y concederte una **indemnización**, también por el daño moral, que se presume una vez queda probada la intromisión. Tienes 4 años para presentar la demanda, contados desde que la podías presentar.\n\nLa ley no tiene ninguna norma específica sobre IA. Una nueva ley presentada en julio de 2026 para sustituirla (expediente 121/000103) habría considerado intromisión ilegítima usar o difundir la imagen o la voz de una persona creada, simulada o manipulada tecnológicamente para que parezca extremadamente real, pero no se aprobó.",
+    estat: "En vigor. La nueva ley presentada en julio de 2026 para sustituirla (expediente 121/000103), que incluía las imágenes y voces manipuladas tecnológicamente, caducó el 6 de octubre de 2026 sin aprobarse.",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196"
   },
 
@@ -143,10 +143,10 @@ DADES.lleis = [
   {
     ambit: "UE",
     norma: "Reglamento (UE) 2026/1744 (Ómnibus digital sobre IA), que modifica el Reglamento de IA",
-    article: "Art. 5 del Reglamento de IA: nuevas prácticas prohibidas [VERIFICAR: apartado exacto en el DOUE]",
-    resum: "Prohíbe comercializar o usar sistemas de IA que generen o manipulen imágenes, vídeos o audios realistas de las **partes íntimas o de actividad sexual explícita de una persona identificable sin su consentimiento**, salvo que el sistema tenga salvaguardas técnicas adecuadas. También prohíbe los sistemas de IA que generan material de abuso sexual infantil. A diferencia del artículo 50, aquí no basta con etiquetar: estos sistemas están prohibidos.",
-    estat: "Aplicable desde el 2 de diciembre de 2026 [VERIFICAR: fecha y texto en el DOUE].",
+    article: "Art. 5(1), letras ba) y bb), y art. 5(1a) y (1b) del Reglamento de IA (nuevas prácticas prohibidas)",
+    resum: "Prohíbe a las empresas vender u ofrecer sistemas de IA que creen o manipulen imágenes, vídeos o audios realistas de las **partes íntimas de una persona identificable o de esa persona en actividades sexuales sin su consentimiento explícito**. Incluye los sistemas hechos para eso y los que se pueden usar fácilmente para eso porque no tienen salvaguardas adecuadas. También prohíbe usar cualquier sistema de IA para crear ese tipo de material, y prohíbe los sistemas de IA que generan material de abuso sexual infantil. A diferencia del artículo 50, aquí no basta con etiquetar: estas prácticas están prohibidas. Las multas pueden llegar a 35 millones de euros o al 7 % de la facturación mundial.",
+    estat: "En vigor desde el 27 de julio de 2026 (publicado en el Diario Oficial de la UE, DO L 2026/1744, el 24 de julio de 2026). Las nuevas prohibiciones se aplican desde el 2 de diciembre de 2026.",
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
-    verificar: true
+    verificar: false
   }
 ];

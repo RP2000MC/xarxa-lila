@@ -60,15 +60,15 @@ DADES.infografies = [
     aprovada: true
   },
   {
-    titol: "[INFOGRAFÍA CON DATOS VERIFICADOS]",
-    imatge: "img/infografies/es/dada-pendent.svg",
-    alt: "Espacio reservado: aquí irá una infografía con datos estadísticos verificados.",
-    descripcio: "[Sustituidla por una infografía real con fuente y fecha.]",
+    titol: "1 de cada 5 jóvenes en España",
+    imatge: "img/infografies/es/un-de-cada-cinc.svg",
+    alt: "Infografía lila que muestra que 1 de cada 5 jóvenes de 18 a 21 años de España dice que alguien difundió sin su consentimiento imágenes suyas desnudas falsas hechas con IA cuando era menor (Save the Children España, 2025).",
+    descripcio: "Uno de cada cinco jóvenes de 18 a 21 años de España dice que, cuando era menor, alguien difundió sin su consentimiento imágenes suyas desnudas falsas hechas con IA. Nunca es culpa de la víctima.",
     categoria: "dades",
-    font: "[FUENTE]",
-    fontUrl: "",
-    data: "[FECHA]",
+    font: "Save the Children España, «Redes que atrapan» (encuesta a 1.008 jóvenes; la muestra no es estadísticamente representativa)",
+    fontUrl: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
+    data: "2025",
     aprovada: true,
-    verificar: true
+    verificar: false
   }
 ];

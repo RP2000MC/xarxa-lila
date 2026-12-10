@@ -35,19 +35,19 @@ DADES.xifres = [
   },
   {
     xifra: "1 de cada 8",
-    text: "joves de 13 a 20 anys dels Estats Units (13 %) coneix personalment algú a qui han fet nus falsos amb IA, i **1 de cada 17** (6 %) diu que n'ha estat víctima. El 84 % creu que fan mal a la persona que hi surt. Enquesta a 1.200 joves.",
+    text: "joves de 13 a 20 anys dels Estats Units (13 %) coneix personalment algú a qui han fet nus falsos amb IA, i **1 de cada 17** (6 %) diu que li ha passat. El 84 % creu que aquestes imatges fan mal a la persona que hi surt. Enquesta en línia a 1.200 joves, feta la tardor del 2024.",
     font: "Thorn, «Deepfake Nudes & Young People»",
     any: "2025",
     url: "https://info.thorn.org/hubfs/Research/Thorn_DeepfakeNudes&YoungPeople_Mar2025.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "1 de cada 5",
-    text: "joves de 18 a 21 anys d'Espanya diu que, quan era menor, algú va difondre sense el seu consentiment imatges seves de nu falses fetes amb IA. Enquesta a més de 1.000 joves feta el març i l'abril del 2025 sobre la seva adolescència.",
+    text: "joves de 18 a 21 anys d'Espanya (20 %) diu que, quan era menor, algú va difondre sense el seu consentiment imatges seves de nu falses fetes amb IA (prop del 21 % de les noies i el 18 % dels nois). Enquesta en línia a 1.008 joves feta la primavera del 2025 sobre la seva adolescència; la mostra no és estadísticament representativa.",
     font: "Save the Children Espanya, «Redes que atrapan»",
     any: "2025",
     url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "70 %",
@@ -67,11 +67,11 @@ DADES.xifres = [
   },
   {
     xifra: "1 de cada 12",
-    text: "dones de la UE ha patit ciberassetjament insistent (cyberstalking) des dels 15 anys, segons dades recollides a vuit estats membres. Entre les dones de 18 a 24 anys, el percentatge puja fins al 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
+    text: "dones de la UE ha patit ciberassetjament (cyberstalking: actes abusius repetits a internet per part de la mateixa persona que causen por o angoixa) des dels 15 anys, segons dades recollides a vuit estats membres. Entre les dones de 18 a 24 anys, el percentatge puja fins al 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
     font: "Institut Europeu de la Igualtat de Gènere (EIGE), «Digital violence shadows through every part of a woman's life»",
     any: "2025",
     url: "https://eige.europa.eu/newsroom/director-corner/digital-violence-shadows-through-every-part-womans-life",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "Més de 24 milions",

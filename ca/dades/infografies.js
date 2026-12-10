@@ -59,15 +59,15 @@ DADES.infografies = [
     aprovada: true
   },
   {
-    titol: "[INFOGRAFIA AMB DADES VERIFICADES]",
-    imatge: "img/infografies/dada-pendent.svg",
-    alt: "Espai reservat: aquí hi anirà una infografia amb dades estadístiques verificades.",
-    descripcio: "[Substituïu-la per una infografia real amb font i data.]",
+    titol: "1 de cada 5 joves a Espanya",
+    imatge: "img/infografies/un-de-cada-cinc.svg",
+    alt: "Infografia lila que mostra que 1 de cada 5 joves de 18 a 21 anys d'Espanya diu que algú va difondre sense el seu consentiment imatges seves de nu falses fetes amb IA quan era menor (Save the Children Espanya, 2025).",
+    descripcio: "Un de cada cinc joves de 18 a 21 anys d'Espanya diu que, quan era menor, algú va difondre sense el seu consentiment imatges seves de nu falses fetes amb IA. Mai és culpa de la víctima.",
     categoria: "dades",
-    font: "[FONT]",
-    fontUrl: "",
-    data: "[DATA]",
+    font: "Save the Children Espanya, «Redes que atrapan» (enquesta a 1.008 joves; la mostra no és estadísticament representativa)",
+    fontUrl: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
+    data: "2025",
     aprovada: true,
-    verificar: true
+    verificar: false
   }
 ];

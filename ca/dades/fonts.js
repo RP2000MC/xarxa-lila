@@ -35,6 +35,14 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "aepd-faq-canal-prioritari",
+    autor: "Agència Espanyola de Protecció de Dades (AEPD)",
+    titol: "Preguntas frecuentes 1502 y 1503: ¿En qué casos puedo acudir a este canal? ¿En qué casos no puedo acudir a este canal? (preguntes freqüents sobre qui pot fer servir el Canal prioritari)",
+    any: "",
+    url: "https://www.aepd.es/preguntas-frecuentes/15-canal-prioritario-para-contenidos-sensibles-en-internet/FAQ-1502-en-que-casos-puedo-acudir-a-este-canal",
+    consultat: "2026-12-10"
+  },
+  {
     id: "boe-lo-1-1982",
     autor: "Butlletí Oficial de l'Estat (BOE)",
     titol: "Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen (text consolidat)",
@@ -72,6 +80,30 @@ DADES.fonts = [
     titol: "Reial decret 806/2026 (dissolució de les Corts Generals i convocatòria d'eleccions)",
     any: "2026",
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-llei-1-1996",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley 1/1996, de 10 de enero, de asistencia jurídica gratuita (llei d'assistència jurídica gratuïta; text consolidat)",
+    any: "1996",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-llei-4-2015",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito (Estatut de la víctima del delicte; text consolidat)",
+    any: "2015",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4606",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-lo-1-2004",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género (protecció integral contra la violència de gènere; text consolidat)",
+    any: "2004",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760",
     consultat: "2026-12-10"
   },
   {
@@ -123,6 +155,86 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "esperanca-telefon",
+    autor: "Fundació Ajuda i Esperança (Esperança en línia)",
+    titol: "Telèfon de l'Esperança",
+    any: "",
+    url: "https://esperancaenlinia.org/que-fem/telefon/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "esperanca-prevencio-suicidi",
+    autor: "Fundació Ajuda i Esperança (Esperança en línia)",
+    titol: "Telèfon de Prevenció del Suïcidi",
+    any: "",
+    url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "esperanca-xat-joves",
+    autor: "Fundació Ajuda i Esperança (Esperança en línia)",
+    titol: "Xat de Suport Emocional per a Adolescents i Joves",
+    any: "",
+    url: "https://esperancaenlinia.org/que-fem/xat-suport-emocional-joves/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "anar-memoria-2024",
+    autor: "Fundació ANAR",
+    titol: "Memoria ANAR 2024 (memòria anual)",
+    any: "2025",
+    url: "https://www.anar.org/wp-content/uploads/dlm_uploads/2025/11/MEMORIA_ANAR_2024.pdf",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "anar-familia",
+    autor: "Fundació ANAR",
+    titol: "Teléfono/Chat ANAR de la Familia y los Centros Escolares (línia per a famílies i escoles)",
+    any: "",
+    url: "https://www.anar.org/telefono-anar-familia-y-centros-escolares/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "anar-acoso-escolar",
+    autor: "Fundació ANAR",
+    titol: "Teléfono/Chat del Acoso Escolar (telèfon contra l'assetjament escolar)",
+    any: "",
+    url: "https://www.anar.org/telefono-chat-del-acoso-escolar/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "fsyc-violencies-sexuals",
+    autor: "Fundació Salut i Comunitat",
+    titol: "Violències sexuals contra les dones: contacte",
+    any: "",
+    url: "https://www.violenciessexuals.org/contacte/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-usav",
+    autor: "Generalitat de Catalunya, Departament d'Educació i Formació Professional",
+    titol: "Unitat de Suport a l'Alumnat en situació de Violència (USAV)",
+    any: "2026",
+    url: "https://xtec.gencat.cat/ca/alumnat/violencies/usav/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-treball-assetjament",
+    autor: "Generalitat de Catalunya, Departament d'Empresa i Treball",
+    titol: "Discriminació, assetjament sexual i assetjament moral a la feina",
+    any: "",
+    url: "https://treball.gencat.cat/ca/informacio/preguntes_i_respostes/discriminacio-assetjament-sexual/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-inspeccio-denunciar",
+    autor: "Generalitat de Catalunya, Departament d'Empresa i Treball",
+    titol: "Inspecció de Treball: com denunciar",
+    any: "",
+    url: "https://treball.gencat.cat/ca/ambits/inspeccio/atencio_ciutadana/denunciar/",
+    consultat: "2026-12-10"
+  },
+  {
     id: "gencat-900-900-120",
     autor: "Generalitat de Catalunya, Departament d'Igualtat i Feminisme",
     titol: "Línia d'atenció contra la violència masclista 900 900 120",
@@ -136,6 +248,22 @@ DADES.fonts = [
     titol: "SIE Digital: Servei d'Intervenció Especialitzada en Violències Masclistes Digitals",
     any: "",
     url: "https://siedigital.gencat.cat/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-sie",
+    autor: "Generalitat de Catalunya, Departament d'Igualtat i Feminisme",
+    titol: "Serveis d'intervenció especialitzada (SIE)",
+    any: "",
+    url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/violencies-masclistes/serveis-dintervencio-especialitzada-en-violencia-masclista-SIE-/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-xarxa-sai",
+    autor: "Generalitat de Catalunya, Departament d'Igualtat i Feminisme",
+    titol: "Xarxa SAI LGBTI",
+    any: "2026",
+    url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/lgbti/xarxa-sai/",
     consultat: "2026-12-10"
   },
   {
@@ -171,6 +299,22 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "guardia-civil-denuncia",
+    autor: "Guardia Civil",
+    titol: "De forma telemática: denuncia electrónica (denúncia per internet)",
+    any: "",
+    url: "https://web.guardiacivil.es/es/tramites/denuncias/denuncia-electronica/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "icab-soj",
+    autor: "Il·lustre Col·legi de l'Advocacia de Barcelona (ICAB)",
+    titol: "Servei d'Orientació Jurídica: punts SOJ",
+    any: "",
+    url: "https://www.icab.cat/ca/serveis-al-ciutada/justicia-gratuita/servei-d-orientacio-juridica-punts-soj/index.html",
+    consultat: "2026-12-10"
+  },
+  {
     id: "eige-2025-violencia-digital",
     autor: "Institut Europeu de la Igualtat de Gènere (EIGE)",
     titol: "Digital violence shadows through every part of a woman's life",
@@ -203,6 +347,14 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "malesurvivor-forum",
+    autor: "MaleSurvivor",
+    titol: "MaleSurvivor support forum: terms (normes del fòrum)",
+    any: "",
+    url: "https://forum.malesurvivor.org/help/terms/",
+    consultat: "2026-12-10"
+  },
+  {
     id: "igualdad-016",
     autor: "Ministeri d'Igualtat (Govern d'Espanya)",
     titol: "016: servei d'atenció a les víctimes de totes les formes de violència contra les dones",
@@ -219,13 +371,21 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "pandoras-project",
+    autor: "Pandora's Project (Pandora's Aquarium, Inc.)",
+    titol: "Pandora's Aquarium: Community, How to join and Terms of Service (comunitat, com unir-s'hi i normes)",
+    any: "",
+    url: "https://pandys.org/community/",
+    consultat: "2026-12-10"
+  },
+  {
     id: "pe-omnibus-ia",
     autor: "Parlament Europeu",
-    titol: "Nota de premsa sobre l'aprovació de l'Òmnibus d'IA i la prohibició de les aplicacions de «despullar»",
+    titol: "AI Act: EP approves simplification measures and “nudifier” app ban (nota de premsa del 16 de juny de 2026 sobre l'aprovació de l'Òmnibus d'IA i la prohibició de les aplicacions de «despullar»)",
     any: "2026",
     url: "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
     consultat: "2026-12-10",
-    verificar: true
+    verificar: false
   },
   {
     id: "eprs-2025-children-deepfakes",
@@ -236,13 +396,21 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "policia-ovd",
+    autor: "Policía Nacional",
+    titol: "Oficina Virtual de Denuncias (oficina de denúncies per internet)",
+    any: "",
+    url: "https://denuncias.policia.es/",
+    consultat: "2026-12-10"
+  },
+  {
     id: "save-the-children-2025",
     autor: "Save the Children Espanya",
-    titol: "Redes que atrapan",
+    titol: "Redes que atrapan. La explotación sexual de la infancia y la adolescencia en entornos digitales",
     any: "2025",
     url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
     consultat: "2026-12-10",
-    verificar: true
+    verificar: false
   },
   {
     id: "security-hero-2023",
@@ -303,10 +471,10 @@ DADES.fonts = [
   {
     id: "eurlex-omnibus-ia",
     autor: "Unió Europea (EUR-Lex)",
-    titol: "Reglament (UE) 2026/1744 (Òmnibus digital sobre IA), que modifica el Reglament d'IA",
+    titol: "Reglament (UE) 2026/1744, de 8 de juliol de 2026 (Òmnibus digital sobre IA), que modifica el Reglament d'IA (DO L, 24 de juliol de 2026)",
     any: "2026",
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
     consultat: "2026-12-10",
-    verificar: true
+    verificar: false
   }
 ];

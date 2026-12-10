@@ -35,9 +35,9 @@ DADES.lloc = {
 
   // Fòrum o comunitat de suport moderada (existent, no és nostra)
   forum: {
-    nom: "[NOM DE LA COMUNITAT DE SUPORT MODERADA]",
-    url: "[URL_FORUM_MODERAT]",
-    descripcio: "[Qui la gestiona i qui la modera. Verifiqueu-ho abans de publicar.]"
+    nom: "Pandora's Aquarium (Pandora's Project, en anglès)",
+    url: "https://pandys.org/community/",
+    descripcio: "Un fòrum i un xat en línia gratuïts on supervivents de qualsevol tipus de violència sexual, i les persones que les acompanyen, parlen entre elles. El gestionen del tot persones voluntàries que també són supervivents, és en anglès i és per a persones de 16 anys o més."
   },
 
   // Servei de suport de la universitat

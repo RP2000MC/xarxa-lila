@@ -44,7 +44,7 @@ DADES.lleis = [
     ambit: "Espanya",
     norma: "Código Penal (Spanish Criminal Code)",
     article: "Art. 189 (child sexual abuse material)",
-    resum: "The legal definition includes **realistic images** of a minor engaged in explicit sexual conduct or of their sexual organs, as well as material showing someone who appears to be a minor. This means that realistic sexual images of minors, even if they are fake or made with AI, are also child sexual abuse material.\n\nProducing, sharing or offering it: 1 to 5 years in prison, and 5 to 9 years in aggravated cases (for example, if the victim is under 16 or the material is especially degrading). Possessing it for your own use: 3 months to 1 year in prison or a fine. The judge must order the removal or blocking of websites that contain it. If it reaches you, **don’t save it or forward it**: tell the police directly.",
+    resum: "The legal definition includes **realistic images** of a minor engaged in explicit sexual conduct or of their sexual organs, as well as material showing someone who appears to be a minor. This means that realistic sexual images of minors, even if they are fake or made with AI, are also child sexual abuse material.\n\nProducing, sharing or offering it: 1 to 5 years in prison, and 5 to 9 years in aggravated cases (for example, if the victim is under 16 or the material is especially degrading). Possessing it for your own use, or knowingly accessing it online: 3 months to 1 year in prison or a fine of 6 months to 2 years. The judge must order the removal or blocking of websites that contain it. If it reaches you, **don’t save it or forward it**: tell the police directly.",
     estat: "In force (last amended by LO 8/2021, in force since 25 June 2021).",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a189"
   },
@@ -92,8 +92,8 @@ DADES.lleis = [
     ambit: "Espanya",
     norma: "Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad y a la propia imagen (Organic Law on the civil protection of the right to honour, privacy and one’s own image)",
     article: "Arts. 7 and 9",
-    resum: "Besides the criminal route, you can take **civil action** against unlawful intrusions into your honour, your privacy or your image. The judge can order the intrusion to stop and new ones to be prevented, and award you **compensation**, including for non-material harm (moral damage), which is presumed once the intrusion has been proven. You have 4 years to file the claim, counted from when you could first have filed it.\n\nThe law has no specific rule on AI. A 2026 reform (file 121/000103) would have made it an unlawful intrusion to use or share a person’s image or voice created, simulated or technologically manipulated to look extremely real, but it was not passed.",
-    estat: "In force. The reform on technologically manipulated images and voices lapsed on 6 October 2026 without being passed.",
+    resum: "Besides the criminal route, you can take **civil action** against unlawful intrusions into your honour, your privacy or your image. The judge can order the intrusion to stop and new ones to be prevented, and award you **compensation**, including for non-material harm (moral damage), which is presumed once the intrusion has been proven. You have 4 years to file the claim, counted from when you could first have filed it.\n\nThe law has no specific rule on AI. A new law presented in July 2026 to replace it (file 121/000103) would have made it an unlawful intrusion to use or share a person’s image or voice created, simulated or technologically manipulated to look extremely real, but it was not passed.",
+    estat: "In force. The new law presented in July 2026 to replace it (file 121/000103), which covered technologically manipulated images and voices, lapsed on 6 October 2026 without being passed.",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196"
   },
 
@@ -143,10 +143,10 @@ DADES.lleis = [
   {
     ambit: "UE",
     norma: "Regulation (EU) 2026/1744 (Digital Omnibus on AI), amending the AI Act",
-    article: "Art. 5 of the AI Act: new prohibited practices [VERIFY: exact paragraph in the OJEU]",
-    resum: "It bans placing on the market or using AI systems that generate or manipulate realistic images, video or audio of the **intimate parts or explicit sexual activity of an identifiable person without their consent**, unless the system has adequate technical safeguards. It also bans AI systems that generate child sexual abuse material. Unlike article 50, labelling is not enough here: these systems are prohibited.",
-    estat: "Applicable since 2 December 2026 [VERIFY: date and text in the OJEU].",
+    article: "Art. 5(1), points (ba) and (bb), and Art. 5(1a) and (1b) of the AI Act (new prohibited practices)",
+    resum: "It bans companies from selling or offering AI systems that create or manipulate realistic images, video or audio of an **identifiable person’s intimate parts or of them in sexual activity without their explicit consent**. This covers systems built for that purpose and systems that can easily be used for it without adequate safeguards. It also bans using any AI system to make that kind of material, and it bans AI systems that generate child sexual abuse material. Unlike article 50, labelling is not enough here: these practices are prohibited. Fines can reach 35 million euros or 7 % of worldwide turnover.",
+    estat: "In force since 27 July 2026 (published in the Official Journal of the EU, OJ L 2026/1744, on 24 July 2026). The new bans have applied since 2 December 2026.",
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
-    verificar: true
+    verificar: false
   }
 ];

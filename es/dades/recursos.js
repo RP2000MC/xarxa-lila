@@ -138,8 +138,8 @@ DADES.recursos = [
     nom: "Webs para personas adultas",
     url: "https://stopncii.org/partners/industry-partners/",
     descripcio: "Varias webs para adultos (por ejemplo OnlyFans, Pornhub, RedGIFs, xHamster o xVideos) participan en StopNCII, y algunas también en Take It Down: si usas estas herramientas, la imagen también se puede bloquear allí.",
-    notes: "Si la web no participa, busca en ella el enlace de retirada de contenido. [VERIFICAR: formularios de retirada de cada web]",
-    verificar: true
+    notes: "Si la web no está en la lista de StopNCII, busca un enlace llamado «Content removal», «Report abuse» o «DMCA», normalmente al final de la página. Explica que no diste tu consentimiento y, si es el caso, que la imagen es falsa o está hecha con IA.",
+    verificar: false
   },
 
   /* ---------- 2. Buscadores ---------- */
@@ -205,7 +205,7 @@ DADES.recursos = [
     nom: "AEPD: Canal Prioritario",
     url: "https://www.aepd.es/canalprioritario",
     descripcio: "Para pedir a la Agencia Española de Protección de Datos la **retirada urgente** de fotos, vídeos o audios sexuales o violentos publicados en internet sin consentimiento. Puede pedirlo la persona afectada o **cualquier persona que lo sepa**. Hay que explicar qué ha pasado y dar los enlaces (URL) del contenido o del perfil que lo difunde. Se presenta con este [formulario de la sede electrónica](https://sedeaepd.gob.es/sede-electronica/procedures/claims/buzon-guiado/Q600) o en papel en una oficina de registro.",
-    notes: "No sirve para contenido que solo circula por WhatsApp, Telegram, correo o mensajes privados de redes sociales. Según la AEPD, no se puede recurrir a él si no tienes la nacionalidad española o no estás en España [VERIFICAR: si hay que cumplir las dos condiciones o basta con una]. Es independiente de la denuncia a la policía, y no tiene un plazo fijo.",
+    notes: "No sirve para contenido que solo circula por WhatsApp, Telegram, correo o mensajes privados de redes sociales, aunque la AEPD puede abrir igualmente un procedimiento contra quien lo ha difundido. La persona que aparece tiene que tener la nacionalidad española o estar en España (basta con una de las dos). Es independiente de la denuncia a la policía, y no tiene un plazo fijo.",
     verificar: false
   },
   {
@@ -241,19 +241,19 @@ DADES.recursos = [
     id: "policia-nacional",
     categoria: "denuncia-policia",
     nom: "Policía Nacional (fuera de Cataluña)",
-    url: "https://www.policia.es/_es/denuncias.php",
-    descripcio: "En Cataluña, la policía de referencia son los Mossos. Si estás en otra comunidad autónoma, puedes denunciarlo en cualquier comisaría de la Policía Nacional. Los hechos de carácter sexual se tienen que denunciar en persona, no por internet. Emergencias: 091 o 112.",
+    url: "https://denuncias.policia.es/",
+    descripcio: "En Cataluña, la policía de referencia son los Mossos. Si estás en otra comunidad autónoma, puedes denunciarlo en cualquier comisaría de la Policía Nacional. Su oficina de denuncias por internet no acepta hechos de violencia sexual o de género ni denuncias de menores de 18 años, así que tienes que ir en persona. Emergencias: 091 o 112.",
     notes: "",
-    verificar: true
+    verificar: false
   },
   {
     id: "guardia-civil",
     categoria: "denuncia-policia",
     nom: "Guardia Civil (fuera de Cataluña)",
-    url: "[URL_PENDIENTE]",
-    descripcio: "En lugares donde actúa la Guardia Civil, para denunciarlo hay que ir en persona. Su denuncia por internet solo sirve para algunos trámites concretos (como hurtos o pérdida de documentos). Emergencias: 062 o 112.",
-    notes: "",
-    verificar: true
+    url: "https://web.guardiacivil.es/es/tramites/denuncias/denuncia-electronica/",
+    descripcio: "En lugares donde actúa la Guardia Civil, para denunciarlo tienes que ir en persona a un puesto de la Guardia Civil o a una comisaría: los delitos de carácter sexual, las denuncias de menores de 18 años y los casos en que se sabe quién lo ha hecho no se pueden denunciar por internet. Emergencias: 062 o 112.",
+    notes: "Si tienes dudas, llama a su Oficina de Información y Atención al Ciudadano: 900 101 062.",
+    verificar: false
   },
 
   /* ---------- 5. Apoyo psicológico ---------- */
@@ -297,7 +297,7 @@ DADES.recursos = [
     id: "prevencio-suicidi-bcn-suport",
     categoria: "salut-mental",
     nom: "Teléfono de Prevención del Suicidio de Barcelona",
-    url: "https://www.barcelona.cat/infobarcelona/en/tema/health-and-safety/el-telefon-de-prevencio-del-suicidi-ha-ates-mes-de-24-000-trucades-en-els-darrers-5-anys_1549596.html",
+    url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
     descripcio: "900 925 555: gratuito, 24 horas, todos los días. Lo atiende voluntariado formado y supervisado por psicólogos.",
     notes: "",
     verificar: false
@@ -314,11 +314,11 @@ DADES.recursos = [
   {
     id: "telefon-esperanca-suport",
     categoria: "salut-mental",
-    nom: "Teléfono de la Esperanza (Barcelona)",
-    url: "[VERIFICAR: web oficial]",
+    nom: "Teléfono de la Esperanza de Barcelona (Fundació Ajuda i Esperança)",
+    url: "https://esperancaenlinia.org/que-fem/telefon/",
     descripcio: "Línea de escucha anónima para momentos de crisis emocional, soledad o angustia: 93 414 48 48.",
-    notes: "[VERIFICAR: número y horario]",
-    verificar: true
+    notes: "Gratuito, anónimo y confidencial, 24 horas, 365 días. Si tienes entre 14 y 25 años, también tienen un chat por WhatsApp: 679 333 363.",
+    verificar: false
   },
   {
     id: "copc",
@@ -344,9 +344,9 @@ DADES.recursos = [
     id: "icab-soj",
     categoria: "ajuda-legal",
     nom: "Colegio de la Abogacía de Barcelona (ICAB): orientación jurídica y justicia gratuita",
-    url: "https://www.icab.es/ca/serveis-al-ciutada/justicia-gratuita/soj-on-line/index.html",
-    descripcio: "El Servicio de Orientación Jurídica (SOJ) te orienta, presencialmente o en línea. Si eres víctima de violencia machista o sexual, tienes derecho a **asistencia jurídica gratuita** sea cual sea tu sueldo, también desde el momento de la denuncia.",
-    notes: "Pregunta si tu caso concreto entra. Teléfono del ICAB: 934 961 880. [VERIFICAR: si la orientación del SOJ es gratuita y el horario]",
+    url: "https://www.icab.cat/ca/serveis-al-ciutada/justicia-gratuita/servei-d-orientacio-juridica-punts-soj/index.html",
+    descripcio: "El Servicio de Orientación Jurídica (SOJ) es gratuito y presencial: un abogado o una abogada te da una primera orientación y te explica tus opciones. En Barcelona: Ciutat de la Justícia (L'Hospitalet de Llobregat), 93 422 15 45, de lunes a viernes de 9 a 14 h. Si lo ha hecho tu pareja o expareja, o si eres mujer o menor y los hechos se tratan como un delito sexual, tienes derecho a **asistencia jurídica gratuita** sea cual sea tu sueldo; en los demás casos depende de tus ingresos.",
+    notes: "No uses el formulario del SOJ en línea si es violencia machista: el Colegio pide que vayas en persona a un punto SOJ. Hay otros puntos SOJ en la provincia, cada uno con su horario. Teléfono del ICAB: 934 961 880.",
     verificar: false
   },
   {
@@ -362,9 +362,9 @@ DADES.recursos = [
     id: "noctambulas-legal",
     categoria: "ajuda-legal",
     nom: "Observatorio Noctámbul@s: asesoramiento jurídico en violencias sexuales",
-    url: "https://mossos.gencat.cat/ca/temes/dones/Violencia-sexual/directori-recursos-violencies-sexuals/index.html",
-    descripcio: "Asesoramiento jurídico gratuito, anónimo y confidencial sobre violencias sexuales, por teléfono y WhatsApp en el 608 871 237 (todos los días, de 9 a 13 h y de 16 a 20 h). El enlace lleva al directorio de los Mossos donde aparece este servicio.",
-    notes: "[VERIFICAR: que el servicio sigue activo, si atiende casos de violencia digital y la web propia, violenciessexuals.org]",
+    url: "https://www.violenciessexuals.org/",
+    descripcio: "Asesoramiento jurídico gratuito, anónimo y confidencial sobre violencias sexuales, por teléfono o WhatsApp en el 608 871 237 o por [correo](mailto:violencies.sexuals@fsyc.org). Te pueden explicar tus opciones, los pasos para denunciar y qué pasa después. Consideran violencia sexual publicar o difundir imágenes íntimas sin permiso.",
+    notes: "Lo gestiona la Fundación Salud y Comunidad. Consulta el horario actual en su web antes de llamar. [VERIFICAR: horario]",
     verificar: true
   },
 
@@ -392,9 +392,9 @@ DADES.recursos = [
     categoria: "organitzacions",
     nom: "Red de SIE · Servicios de Intervención Especializada en violencia machista",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/violencies-masclistes/serveis-dintervencio-especialitzada-en-violencia-masclista-SIE-/",
-    descripcio: "Servicios públicos que te acompañan en la recuperación después de la violencia machista, con apoyo psicológico, social y jurídico, en toda Cataluña.",
-    notes: "Para empezar, llama al 900 900 120 o dirígete al SIAD de tu municipio.",
-    verificar: true
+    descripcio: "Servicios públicos y gratuitos en toda Cataluña que te acompañan en la recuperación después de la violencia machista, también la que se da en internet o en el trabajo: apoyo psicológico, social y jurídico. También pueden atender a tus hijos e hijas y a las personas de tu entorno.",
+    notes: "Usa el directorio de recursos de la web para encontrar el SIE más cercano.",
+    verificar: false
   },
   {
     id: "sara-org",
@@ -428,9 +428,9 @@ DADES.recursos = [
     categoria: "organitzacions",
     nom: "Red SAI LGBTI+ (Generalitat)",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/lgbti/xarxa-sai/",
-    descripcio: "Puntos de atención en toda Cataluña (también en las universidades) para personas que sufren discriminación o violencia LGBTI-fóbica: información, asesoramiento jurídico y apoyo psicológico.",
-    notes: "Busca el punto más cercano en el mapa de la web. Punto de información de Barcelona: 93 516 64 24.",
-    verificar: true
+    descripcio: "Red pública catalana de puntos de atención para cualquier persona que sufra discriminación o violencia por su orientación sexual, identidad de género o expresión de género. Si estudias o trabajas en una universidad, puede que tenga su propio punto para su comunidad.",
+    notes: "Busca el punto más cercano en la lista de la web. Barcelona: 93 516 64 24 o [correo](mailto:arealgbti.igualtat@gencat.cat) (puedes pedir cita previa).",
+    verificar: false
   },
   {
     id: "mossos-directori",
@@ -456,19 +456,28 @@ DADES.recursos = [
     id: "pandoras-aquarium",
     categoria: "comunitat",
     nom: "Pandora's Aquarium (en inglés)",
-    url: "https://www.pandys.org/",
-    descripcio: "Foro y chat gratuitos de apoyo entre iguales para supervivientes de violencia sexual y las personas que las acompañan. No es específico del abuso con imágenes.",
-    notes: "La gestiona Pandora's Project (EE. UU.), con personal voluntario desde 1999, y la modera un grupo diverso de supervivientes (no profesionales). Antes de entrar, lee sus normas y no publiques nunca imágenes.",
+    url: "https://pandys.org/community/",
+    descripcio: "Foro y chat gratuitos de apoyo entre iguales para supervivientes de cualquier tipo de violencia sexual y las personas que las acompañan, en inglés. No es específico del abuso con imágenes, pero estarás entre gente que lo entiende.",
+    notes: "Lo gestiona Pandora's Project desde 1999, y lo modera un grupo de supervivientes voluntarias. Tienes que tener 16 años o más (con 16 o 17, con permiso de tu madre, padre o tutor). Te registras con un nombre de usuario (no hace falta tu nombre real) y un correo que puedes hacer visible solo para el equipo de moderación, y una persona moderadora aprueba tu cuenta, normalmente en un día. El chat se abre después de una semana y diez mensajes. Las normas prohíben compartir nada que te identifique a ti o a otra persona: no publiques nunca imágenes, nombres ni enlaces al contenido.",
     verificar: true
+  },
+  {
+    id: "malesurvivor",
+    categoria: "comunitat",
+    nom: "MaleSurvivor: foro de apoyo para hombres (en inglés)",
+    url: "https://forum.malesurvivor.org/",
+    descripcio: "Foro moderado de apoyo entre iguales para hombres que han sobrevivido a abusos sexuales, con un espacio aparte para familiares y amistades. El acceso básico es gratuito.",
+    notes: "Solo para mayores de 18 años. Hay que registrarse, y el equipo aprueba las cuentas nuevas. No es específico del abuso con imágenes.",
+    verificar: false
   },
   {
     id: "comunitat-propera",
     categoria: "comunitat",
     nom: "Grupos de apoyo cerca de ti",
-    url: "https://siedigital.gencat.cat/",
-    descripcio: "No hemos encontrado ninguna comunidad en línea moderada, en catalán o castellano, específica para víctimas de deepfakes. Pregunta en el SIE Digital o en el SIAD de tu municipio si hay grupos de apoyo cerca de ti.",
+    url: "https://siedigital.gencat.cat/contacte/",
+    descripcio: "No hemos encontrado ninguna comunidad en línea moderada, en catalán o castellano, específica para personas que han sufrido deepfakes sexuales u otros abusos con imágenes, ni ninguna lista oficial de grupos de apoyo. Si quieres compartir tu experiencia con otras personas, pregunta en el SIE Digital (670 70 70 90), en el SIE de tu zona o en el SIAD de tu municipio si conocen algún grupo cerca de ti.",
     notes: "Evita los grupos sin moderación: pueden hacerte más daño que bien.",
-    verificar: true
+    verificar: false
   },
 
   /* ---------- 9. Colegio, universidad y trabajo ---------- */
@@ -485,28 +494,28 @@ DADES.recursos = [
     id: "usav-educacio",
     categoria: "escola-feina",
     nom: "USAV · Unidad de Apoyo al Alumnado en situación de Violencia (Departament d'Educació)",
-    url: "[URL_PENDIENTE]",
-    descripcio: "Unidad del Departament d'Educació (Departamento de Educación de la Generalitat) para alumnos que sufren violencia. Muy útil si las imágenes circulan por el instituto.",
-    notes: "[VERIFICAR: teléfono 900 900 098 y correo]",
-    verificar: true
+    url: "https://xtec.gencat.cat/ca/alumnat/violencies/usav/",
+    descripcio: "Equipo del Departament d'Educació (Departamento de Educación de la Generalitat), con profesionales de psicología, pedagogía y derecho, para alumnos que sufren violencia, dentro o fuera del centro. También contacta con el centro para que active los protocolos. Muy útil si las imágenes circulan por el instituto.",
+    notes: "Teléfono 900 923 098 o [correo](mailto:usav.educacio@gencat.cat). De lunes a viernes de 8 a 18 h durante el curso (de 8 a 15 h en agosto y en días no lectivos).",
+    verificar: false
   },
   {
     id: "anar-assetjament-escolar",
     categoria: "escola-feina",
     nom: "Teléfono contra el acoso escolar (ANAR · Ministerio de Educación)",
-    url: "https://www.anar.org/",
+    url: "https://www.anar.org/telefono-chat-del-acoso-escolar/",
     descripcio: "Línea 900 018 018, que la Fundación ANAR gestiona por encargo del Ministerio de Educación. Útil si las imágenes circulan en el colegio o el instituto.",
-    notes: "[VERIFICAR: horario y condiciones]",
-    verificar: true
+    notes: "Gratuito, confidencial y anónimo. 24 horas, todos los días del año. Para cualquier persona que sufra o vea acoso o maltrato en el centro educativo.",
+    verificar: false
   },
   {
     id: "feina-pendent",
     categoria: "escola-feina",
-    nom: "En el trabajo [PENDIENTE]",
-    url: "[URL_PENDIENTE]",
-    descripcio: "[VERIFICAR: recurso para el ámbito laboral (protocolo contra el acoso sexual en la empresa, a quién dirigirse). Todavía no lo hemos comprobado.]",
-    notes: "",
-    verificar: true
+    nom: "En el trabajo: acoso sexual laboral (Generalitat, Departament d'Empresa i Treball)",
+    url: "https://treball.gencat.cat/ca/informacio/preguntes_i_respostes/discriminacio-assetjament-sexual/",
+    descripcio: "Si circula en el trabajo, puedes comunicarlo al superior jerárquico de quien te acosa, denunciarlo a la Inspecció de Treball (Inspección de Trabajo), que puede sancionar a la empresa si no actúa, o ir a los tribunales; el SOJ te da una primera orientación jurídica gratuita. La Inspección no revela tu identidad a la empresa (la denuncia no puede ser anónima). El SIE Digital y los SIE también te pueden acompañar.",
+    notes: "Para denunciarlo a la Inspección: [cómo presentar la denuncia](https://treball.gencat.cat/ca/ambits/inspeccio/atencio_ciutadana/denunciar/). Si te despiden por denunciarlo, tienes 20 días hábiles para impugnar el despido.",
+    verificar: false
   },
 
   /* ---------- 10. Material educativo ---------- */
@@ -541,9 +550,9 @@ DADES.recursos = [
     id: "save-the-children",
     categoria: "educacio",
     nom: "Save the Children: informe «Redes que atrapan» (2025)",
-    url: "https://www.savethechildren.es/",
+    url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
     descripcio: "Encuesta a 1.008 jóvenes de 18 a 21 años: **1 de cada 5** dice que, cuando era menor, le crearon con IA imágenes de desnudo falsas que se difundieron sin consentimiento. Útil para sacar el tema en clase o en casa.",
-    notes: "Busca el informe por su nombre en la web de Save the Children.",
+    notes: "En castellano (PDF).",
     verificar: false
   },
   {

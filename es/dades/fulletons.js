@@ -24,7 +24,7 @@ DADES.fulletons = {
       "Si eres menor de edad: ir con tu padre, tu madre, la persona tutora o un adulto de confianza.",
       "Si quieres: una persona de confianza que te acompañe."
     ],
-    notaFinal: "Recuerda: tienes derecho a recibir una copia de la denuncia, a estar acompañada de una persona de tu elección y a ser informada de los servicios de atención a la víctima. Las víctimas de violencia sexual tienen derecho a asistencia jurídica gratuita. [VERIFICAR CON LA LEY VIGENTE: Ley 4/2015 del Estatuto de la víctima del delito y LO 10/2022.]"
+    notaFinal: "Recuerda: tienes derecho a recibir una copia certificada de la denuncia, a estar acompañada de una persona de tu elección y a ser informada de los servicios de apoyo y de cómo obtener asesoramiento jurídico. Si lo ha hecho tu pareja o expareja, o si eres mujer o menor y los hechos son un delito sexual, la asistencia jurídica gratuita está garantizada sea cual sea tu sueldo; en los demás casos, pregunta si te corresponde."
   },
 
   testimoni: {

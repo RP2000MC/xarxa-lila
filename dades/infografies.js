@@ -59,15 +59,15 @@ DADES.infografies = [
     aprovada: true
   },
   {
-    titol: "[INFOGRAPHIC WITH VERIFIED DATA]",
-    imatge: "img/infografies/en/dada-pendent.svg",
-    alt: "Placeholder: an infographic with verified statistics will go here.",
-    descripcio: "[Replace it with a real infographic with its source and date.]",
+    titol: "1 in 5 young people in Spain",
+    imatge: "img/infografies/en/un-de-cada-cinc.svg",
+    alt: "Purple infographic showing that 1 in 5 young people aged 18 to 21 in Spain say someone shared AI-made fake nude images of them without consent when they were minors (Save the Children España, 2025).",
+    descripcio: "One in five young people aged 18 to 21 in Spain say that, when they were under 18, someone shared fake nude images of them made with AI without their consent. It is never the victim’s fault.",
     categoria: "dades",
-    font: "[SOURCE]",
-    fontUrl: "",
-    data: "[DATE]",
+    font: "Save the Children España, “Redes que atrapan” (survey of 1,008 young people; the sample is not statistically representative)",
+    fontUrl: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
+    data: "2025",
     aprovada: true,
-    verificar: true
+    verificar: false
   }
 ];

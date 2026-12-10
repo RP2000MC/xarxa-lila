@@ -35,19 +35,19 @@ DADES.xifres = [
   },
   {
     xifra: "1 in 8",
-    text: "young people aged 13 to 20 in the United States (13 %) personally know someone who has had fake nudes made of them with AI, and **1 in 17** (6 %) say they have been a victim themselves. 84 % believe these images harm the person shown. Survey of 1,200 young people.",
+    text: "young people aged 13 to 20 in the United States (13 %) personally know someone who has had fake nudes made of them with AI, and **1 in 17** (6 %) say it has happened to them. 84 % believe these images harm the person shown. Online survey of 1,200 young people, carried out in autumn 2024.",
     font: "Thorn, “Deepfake Nudes & Young People”",
     any: "2025",
     url: "https://info.thorn.org/hubfs/Research/Thorn_DeepfakeNudes&YoungPeople_Mar2025.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "1 in 5",
-    text: "young people aged 18 to 21 in Spain say that, when they were under 18, someone shared fake nude images of them made with AI without their consent. Survey of more than 1,000 young people carried out in March and April 2025 about their adolescence.",
+    text: "young people aged 18 to 21 in Spain (20 %) say that, when they were under 18, someone shared fake nude images of them made with AI without their consent (around 21 % of girls and 18 % of boys). Online survey of 1,008 young people in spring 2025 about their adolescence; the sample is not statistically representative.",
     font: "Save the Children España, “Redes que atrapan” (Networks that trap)",
     any: "2025",
     url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "70 %",
@@ -67,11 +67,11 @@ DADES.xifres = [
   },
   {
     xifra: "1 in 12",
-    text: "women in the EU have experienced persistent cyberstalking since the age of 15, according to data collected in eight member states. Among women aged 18 to 24, the percentage rises to 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
+    text: "women in the EU have experienced cyberstalking (repeated online abuse by the same person that causes fear or distress) since the age of 15, according to data collected in eight member states. Among women aged 18 to 24, the figure rises to 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
     font: "European Institute for Gender Equality (EIGE), “Digital violence shadows through every part of a woman’s life”",
     any: "2025",
     url: "https://eige.europa.eu/newsroom/director-corner/digital-violence-shadows-through-every-part-womans-life",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "More than 24 million",

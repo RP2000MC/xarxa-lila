@@ -35,19 +35,19 @@ DADES.xifres = [
   },
   {
     xifra: "1 de cada 8",
-    text: "jóvenes de 13 a 20 años de Estados Unidos (13 %) conoce personalmente a alguien a quien le han hecho desnudos falsos con IA, y **1 de cada 17** (6 %) dice que ha sido víctima. El 84 % cree que hacen daño a la persona que aparece. Encuesta a 1.200 jóvenes.",
+    text: "jóvenes de 13 a 20 años de Estados Unidos (13 %) conoce personalmente a alguien a quien le han hecho desnudos falsos con IA, y **1 de cada 17** (6 %) dice que le ha pasado a él o a ella. El 84 % cree que estas imágenes hacen daño a la persona que aparece. Encuesta en línea a 1.200 jóvenes, hecha en otoño de 2024.",
     font: "Thorn, «Deepfake Nudes & Young People»",
     any: "2025",
     url: "https://info.thorn.org/hubfs/Research/Thorn_DeepfakeNudes&YoungPeople_Mar2025.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "1 de cada 5",
-    text: "jóvenes de 18 a 21 años de España dice que, cuando era menor, alguien difundió sin su consentimiento imágenes suyas desnudas falsas hechas con IA. Encuesta a más de 1.000 jóvenes hecha en marzo y abril de 2025 sobre su adolescencia.",
+    text: "jóvenes de 18 a 21 años de España (20 %) dice que, cuando era menor, alguien difundió sin su consentimiento imágenes suyas desnudas falsas hechas con IA (cerca del 21 % de las chicas y el 18 % de los chicos). Encuesta en línea a 1.008 jóvenes hecha en primavera de 2025 sobre su adolescencia; la muestra no es estadísticamente representativa.",
     font: "Save the Children España, «Redes que atrapan»",
     any: "2025",
     url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "70 %",
@@ -67,11 +67,11 @@ DADES.xifres = [
   },
   {
     xifra: "1 de cada 12",
-    text: "mujeres de la UE ha sufrido ciberacoso insistente (cyberstalking) desde los 15 años, según datos recogidos en ocho Estados miembros. Entre las mujeres de 18 a 24 años, el porcentaje sube hasta el 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
+    text: "mujeres de la UE ha sufrido ciberacoso (cyberstalking: actos abusivos repetidos en internet por parte de la misma persona que causan miedo o angustia) desde los 15 años, según datos recogidos en ocho Estados miembros. Entre las mujeres de 18 a 24 años, el porcentaje sube hasta el 23 % ([EIGE, 2026](https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence)).",
     font: "Instituto Europeo de la Igualdad de Género (EIGE), «Digital violence shadows through every part of a woman's life»",
     any: "2025",
     url: "https://eige.europa.eu/newsroom/director-corner/digital-violence-shadows-through-every-part-womans-life",
-    verificar: true
+    verificar: false
   },
   {
     xifra: "Más de 24 millones",

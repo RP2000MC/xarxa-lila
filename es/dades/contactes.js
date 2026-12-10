@@ -90,7 +90,7 @@ DADES.contactes = [
     numero: "900 20 20 10",
     descripcio: "Si tienes menos de 18 años, aquí te escuchan y te ayudan, a cualquier hora y en toda España.",
     horari: "Gratuito y confidencial. 24 horas, todo el año.",
-    altres: "Chat 24 h en la web de ANAR [VERIFICAR: enlace directo del chat, chatanar.es o chat.anar.org]",
+    altres: "Chat 24 h: [chatanar.es](https://chatanar.es) (elige «Menor de edad»)",
     url: "https://www.anar.org/",
     etiquetes: ["emergencia", "victimes", "menors", "testimonis"],
     verificar: false
@@ -155,11 +155,11 @@ DADES.contactes = [
     nom: "Fundación ANAR · Línea para personas adultas, familias y centros educativos",
     numero: "600 50 51 52",
     descripcio: "Para madres, padres, docentes y otras personas adultas que quieren ayudar a un niño, una niña o un adolescente.",
-    horari: "[VERIFICAR: horario y coste]",
-    altres: "",
-    url: "https://www.anar.org/",
+    horari: "Gratuito, confidencial y anónimo. 24 horas, todos los días. Lo atienden psicólogos y psicólogas.",
+    altres: "También por chat en [chatanar.es](https://chatanar.es) (elige «Adulto/a»)",
+    url: "https://www.anar.org/telefono-anar-familia-y-centros-escolares/",
     etiquetes: ["menors", "testimonis"],
-    verificar: true
+    verificar: false
   },
   {
     id: "prevencio-suicidi-bcn",
@@ -168,29 +168,40 @@ DADES.contactes = [
     descripcio: "Para hablar si tienes pensamientos de suicidio o pasas por un momento muy difícil. Lo atiende voluntariado formado y supervisado por psicólogos.",
     horari: "Gratuito. 24 horas, 365 días.",
     altres: "",
-    url: "https://www.barcelona.cat/infobarcelona/en/tema/health-and-safety/el-telefon-de-prevencio-del-suicidi-ha-ates-mes-de-24-000-trucades-en-els-darrers-5-anys_1549596.html",
+    url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
     etiquetes: ["salut-mental", "victimes"],
     verificar: false
   },
   {
     id: "telefon-esperanca",
-    nom: "Teléfono de la Esperanza (Barcelona)",
+    nom: "Teléfono de la Esperanza de Barcelona (Fundació Ajuda i Esperança)",
     numero: "93 414 48 48",
     descripcio: "Línea de escucha para cuando te sientes desbordada, sola o en crisis. La atiende voluntariado formado, de forma anónima.",
-    horari: "Anónimo y confidencial. [VERIFICAR: número y horario]",
+    horari: "Gratuito, anónimo y confidencial. 24 horas, 365 días.",
     altres: "",
-    url: "[VERIFICAR: web oficial]",
+    url: "https://esperancaenlinia.org/que-fem/telefon/",
     etiquetes: ["salut-mental"],
-    verificar: true
+    verificar: false
+  },
+  {
+    id: "esperanca-joves",
+    nom: "Chat de apoyo emocional para jóvenes por WhatsApp (Esperança en línia)",
+    numero: "",
+    descripcio: "Si tienes entre 14 y 25 años y prefieres escribir que llamar. Te responde voluntariado y, si hace falta, te orienta hacia servicios públicos. No hace falta registrarse ni descargar ninguna app.",
+    horari: "Gratuito y confidencial. 24 horas, 365 días.",
+    altres: "[WhatsApp 679 333 363](https://wa.me/34679333363)",
+    url: "https://esperancaenlinia.org/que-fem/xat-suport-emocional-joves/",
+    etiquetes: ["salut-mental", "menors"],
+    verificar: false
   },
   {
     id: "noctambulas",
     nom: "Observatorio Noctámbul@s · Asesoramiento jurídico en violencias sexuales",
     numero: "608 871 237",
     descripcio: "Asesoramiento jurídico gratuito, anónimo y confidencial sobre violencias sexuales (Fundación Salud y Comunidad).",
-    horari: "Todos los días, de 9 a 13 h y de 16 a 20 h. [VERIFICAR: que el servicio sigue activo y la web propia, violenciessexuals.org]",
-    altres: "También por WhatsApp en el mismo número · 93 380 47 12 · [correo](mailto:noctambulas@fsyc.org)",
-    url: "https://mossos.gencat.cat/ca/temes/dones/Violencia-sexual/directori-recursos-violencies-sexuals/index.html",
+    horari: "Gratuito, anónimo y confidencial. El horario puede cambiar: consúltalo en la web antes de llamar. [VERIFICAR: horario actual]",
+    altres: "También por [WhatsApp](https://wa.me/34608871237) en el mismo número · [correo](mailto:violencies.sexuals@fsyc.org) · oficina 93 380 47 12",
+    url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
     verificar: true
   }
