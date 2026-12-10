@@ -6,7 +6,7 @@
   <title>Comparteix un recurs · Xarxa Lila</title>
   <meta name="description" content="Proposa enllaços, documents, infografies o organitzacions útils. L'equip els revisa abans de publicar-los.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -15,6 +15,15 @@
   <script src="../js/comparteix.js" defer></script>
 </head>
 <body data-pagina="comparteix">
+  <a class="sortida-rapida" href="https://www.meteo.cat/" data-sortida-rapida aria-label="Sortida ràpida: surt d'aquesta web ara mateix (també amb la tecla Esc)"><span>Sortida ràpida</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Aquesta web funciona millor amb JavaScript activat. Telèfons: <strong>112</strong> (emergències),
+      <strong>016</strong> (violència masclista), <strong>017</strong> (ajuda en ciberseguretat).
+      Seccions: <a href="victimes.html">Si t'ha passat a tu</a> · <a href="testimonis.html">Si l'has rebut</a> ·
+      <a href="informacio.html">Entendre-ho</a> · <a href="comparteix.html">Comparteix un recurs</a>
+    </p>
+  </noscript>
   <main id="contingut" tabindex="-1">
     <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
       <div class="contenidor">
@@ -36,7 +45,7 @@
           <h2 id="titol-form">Envia un recurs</h2>
           <p class="petit">Els camps amb «opcional» els pots deixar en blanc. Cal un enllaç o un fitxer.</p>
 
-          <form id="form-recurs" class="formulari" novalidate autocomplete="off">
+          <form method="post" onsubmit="return false" id="form-recurs" class="formulari" novalidate autocomplete="off">
             <div class="camp">
               <label for="tipus">Tipus de recurs</label>
               <select id="tipus" name="tipus">
@@ -70,7 +79,7 @@
             </div>
 
             <div class="camp">
-              <label for="fitxer">Fitxer <span class="opcional">(opcional; PDF, PNG o JPG, màxim 10 MB)</span></label>
+              <label for="fitxer">Fitxer <span class="opcional">(opcional; PDF, PNG o JPG, màxim 10&nbsp;MB)</span></label>
               <p class="ajuda" id="ajuda-fitxer">Només documents i infografies. Les imatges (PNG/JPG) només s'accepten si són infografies.</p>
               <input type="file" id="fitxer" name="fitxer" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="ajuda-fitxer">
             </div>
@@ -89,8 +98,8 @@
 
             <!-- Camp parany anti-spam: invisible per a les persones; si s'omple, no s'envia res. -->
             <div class="mel" aria-hidden="true">
-              <label for="web">No omplis aquest camp</label>
-              <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+              <label for="xl-trampa">No omplis aquest camp</label>
+              <input type="text" id="xl-trampa" name="xl-trampa" tabindex="-1" autocomplete="off">
             </div>
 
             <div class="camp">

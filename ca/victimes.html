@@ -6,7 +6,7 @@
   <title>Si t'ha passat a tu · Xarxa Lila</title>
   <meta name="description" content="Què fer si algú ha creat o difós una imatge íntima falsa teva: guardar proves, demanar-ne la retirada, denunciar-ho i trobar suport. Pas a pas i al teu ritme.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -20,6 +20,7 @@
   <script src="../js/fulleto-pdf.js" defer></script>
 </head>
 <body data-pagina="victimes" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.meteo.cat/" data-sortida-rapida aria-label="Sortida ràpida: surt d'aquesta web ara mateix (també amb la tecla Esc)"><span>Sortida ràpida</span></a>
   <noscript>
     <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
       Aquesta pàgina funciona millor amb JavaScript activat. Telèfons: <strong>112</strong> (emergències),
@@ -225,14 +226,14 @@
           </div>
           <p class="petit marge-dalt">Totes les preguntes són opcionals. Deixa en blanc el que no sàpigues o no vulguis explicar.</p>
 
-          <form data-fulleto data-fulleto-llista="victima" data-fulleto-fitxer="resum-denuncia.pdf" autocomplete="off" class="formulari" novalidate aria-labelledby="titol-fulleto">
+          <form method="post" onsubmit="return false" data-fulleto data-fulleto-llista="victima" data-fulleto-fitxer="resum-denuncia.pdf" autocomplete="off" class="formulari" novalidate aria-labelledby="titol-fulleto">
 
             <fieldset>
               <legend>Què ha passat</legend>
               <div class="camp">
                 <label for="f-descripcio">Explica-ho amb les teves paraules</label>
                 <p class="ajuda" id="ajuda-descripcio">Què has trobat, com te n'has assabentat i qualsevol cosa que creguis important. No cal que sigui perfecte.</p>
-                <textarea id="f-descripcio" name="descripcio" aria-describedby="ajuda-descripcio"></textarea>
+                <textarea id="f-descripcio" name="descripcio" maxlength="5000" aria-describedby="ajuda-descripcio"></textarea>
               </div>
               <div class="camp marge-dalt">
                 <label for="f-tipus">Tipus de contingut</label>
@@ -270,8 +271,8 @@
 
             <fieldset>
               <legend>On s'ha difós</legend>
-              <fieldset data-grup>
-                <legend>Llocs on l'has vist o on t'han dit que circula</legend>
+              <div class="grup-opcions" data-grup>
+                <p class="etiqueta-camp" data-llegenda>Llocs on l'has vist o on t'han dit que circula</p>
                 <div class="opcions-graella">
                   <label class="opcio" for="lloc-instagram"><input type="checkbox" id="lloc-instagram" name="lloc" value="instagram"><span>Instagram</span></label>
                   <label class="opcio" for="lloc-tiktok"><input type="checkbox" id="lloc-tiktok" name="lloc" value="tiktok"><span>TikTok</span></label>
@@ -288,7 +289,7 @@
                   <label for="f-altres-llocs">Altres llocs</label>
                   <input type="text" id="f-altres-llocs" name="altres-llocs" maxlength="300">
                 </div>
-              </fieldset>
+              </div>
             </fieldset>
 
             <fieldset>
@@ -296,7 +297,7 @@
               <div class="camp">
                 <label for="f-enllacos">Adreces web on es pot trobar</label>
                 <p class="ajuda" id="ajuda-enllacos">Una adreça per línia, completa (comença per https://). No cal que les tornis a obrir: copia-les del document on les vas desar al pas 2.</p>
-                <textarea id="f-enllacos" name="enllacos" aria-describedby="ajuda-enllacos" spellcheck="false"></textarea>
+                <textarea id="f-enllacos" autocapitalize="off" autocorrect="off" name="enllacos" aria-describedby="ajuda-enllacos" spellcheck="false"></textarea>
               </div>
             </fieldset>
 
@@ -305,7 +306,7 @@
               <div class="camp">
                 <label for="f-perfils">Noms d'usuari o perfils que ho han publicat o enviat</label>
                 <p class="ajuda" id="ajuda-perfils">Escriu-los tal com surten (per exemple, @nom_usuari), un per línia.</p>
-                <textarea id="f-perfils" name="perfils" aria-describedby="ajuda-perfils" spellcheck="false"></textarea>
+                <textarea id="f-perfils" autocapitalize="off" autocorrect="off" name="perfils" aria-describedby="ajuda-perfils" spellcheck="false"></textarea>
               </div>
               <div class="camp marge-dalt">
                 <label for="f-coneixes">Saps qui ho ha fet?</label>
@@ -353,8 +354,8 @@
 
             <fieldset>
               <legend>Proves que tinc</legend>
-              <fieldset data-grup>
-                <legend>Marca el que tens guardat</legend>
+              <div class="grup-opcions" data-grup>
+                <p class="etiqueta-camp" data-llegenda>Marca el que tens guardat</p>
                 <div class="opcions-graella">
                   <label class="opcio" for="prova-captures"><input type="checkbox" id="prova-captures" name="prova" value="captures"><span>Captures amb l'URL i la data</span></label>
                   <label class="opcio" for="prova-enllacos"><input type="checkbox" id="prova-enllacos" name="prova" value="enllacos"><span>Enllaços desats</span></label>
@@ -363,7 +364,7 @@
                   <label class="opcio" for="prova-reports"><input type="checkbox" id="prova-reports" name="prova" value="reports"><span>Reports a plataformes amb número de cas</span></label>
                   <label class="opcio" for="prova-altres"><input type="checkbox" id="prova-altres" name="prova" value="altres"><span>Altres proves</span></label>
                 </div>
-              </fieldset>
+              </div>
             </fieldset>
 
             <fieldset>

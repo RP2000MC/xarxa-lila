@@ -139,7 +139,9 @@
       if (!ll.length) return senseDades(el, "plantilles");
       el.innerHTML = '<div class="graella graella--2">' + ll.map(function (p, i) {
         var id = "plantilla-" + (el.getAttribute("data-grup") || "x") + "-" + i;
-        return '<div class="plantilla"><h3>' + X.text(p.titol) + "</h3>" +
+        // Templates sit inside a step that already has an <h3>: their titles are one level below.
+        var nivell = el.closest(".pas") ? "h4" : "h3";
+        return '<div class="plantilla"><' + nivell + ">" + X.text(p.titol) + "</" + nivell + ">" +
           (p.quan ? '<p class="petit">' + enLinia(p.quan) + "</p>" : "") +
           '<blockquote id="' + id + '">' + X.esc(p.text) + "</blockquote>" +
           '<button type="button" class="boto boto--secundari" data-copia="' + id + '">' + X.esc(T.copy) + '</button>' +
@@ -190,13 +192,24 @@
         }).join("");
         compte.textContent = ll.length + " " + (ll.length === 1 ? T.infographic : T.infographics);
       }
+      // The chosen filter goes in the address (?categoria=…), so a shared or reloaded link keeps it.
+      function tria(cat, desa) {
+        if (cats.indexOf(cat) < 0) cat = "";
+        X.$$("[data-cat]", el).forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute("data-cat") === cat ? "true" : "false"); });
+        mostra(cat);
+        if (desa && window.history && history.replaceState && window.URL) {
+          var u = new URL(location.href);
+          if (cat) u.searchParams.set("categoria", cat); else u.searchParams.delete("categoria");
+          history.replaceState(null, "", u.pathname + u.search + u.hash);
+        }
+      }
       el.addEventListener("click", function (ev) {
         var b = ev.target.closest("[data-cat]");
-        if (!b) return;
-        X.$$("[data-cat]", el).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-        mostra(b.getAttribute("data-cat"));
+        if (b) tria(b.getAttribute("data-cat"), true);
       });
-      mostra("");
+      var inicial = "";
+      try { inicial = new URLSearchParams(location.search).get("categoria") || ""; } catch (e) { /* old browser */ }
+      tria(inicial, false);
     },
 
     forum: function (el) {
@@ -226,7 +239,13 @@
     var origen = document.getElementById(b.getAttribute("data-copia"));
     var avis = b.nextElementSibling;
     var txt = origen ? origen.textContent : "";
-    function fet(ok) { if (avis) avis.textContent = ok ? T.copied : T.copyFail; }
+    // The message is cleared after a few seconds, so copying again is announced again.
+    function fet(ok) {
+      if (!avis) return;
+      avis.textContent = ok ? T.copied : T.copyFail;
+      clearTimeout(avis._neteja);
+      avis._neteja = setTimeout(function () { avis.textContent = ""; }, 4000);
+    }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { fet(true); }, function () { fet(false); });
     else fet(false);
   });
@@ -249,12 +268,50 @@
     actualitza();
   }
 
+  /* ---------- Plegable steps ----------
+     Each step shows its title, its first paragraph and the "Done" tick; the rest folds into
+     "How to do it". The first step stays open. Without JS everything is visible, as before. */
+  function plegaPassos(ol) {
+    X.$$(":scope > li.pas", ol).forEach(function (pas, i) {
+      // Visible part: the title and its first paragraph (or only the title if it opens with a list).
+      var intro = pas.querySelector(":scope > h3 + p") || pas.querySelector(":scope > h3");
+      var marca = pas.querySelector(":scope > .marca-fet");
+      if (!intro) return;
+      var resta = [];
+      for (var n = intro.nextElementSibling; n; n = n.nextElementSibling) if (n !== marca) resta.push(n);
+      if (!resta.length) return;
+      var d = document.createElement("details");
+      d.className = "pas-detall";
+      if (i === 0) d.open = true;
+      var s = document.createElement("summary");
+      s.innerHTML = '<span class="mes">' + X.esc(T.stepMore || "How to do it") + '</span><span class="menys">' + X.esc(T.stepLess || "Hide the details") + "</span>";
+      d.appendChild(s);
+      var cos = document.createElement("div");
+      cos.className = "pas-detall-cos";
+      resta.forEach(function (r) { cos.appendChild(r); });
+      d.appendChild(cos);
+      pas.insertBefore(d, marca || null);
+    });
+  }
+  // A link to something inside a folded step (#…) opens that step first.
+  function obreDesti() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    var desti = id && document.getElementById(id);
+    if (!desti) return;
+    var d = desti.closest("details");
+    if (d && !d.open) { d.open = true; desti.scrollIntoView(); }
+  }
+
   function inicia() {
     X.$$("[data-pinta]").forEach(function (el) {
       var p = pintors[el.getAttribute("data-pinta")];
-      if (p) { try { p(el); } catch (e) { el.innerHTML = '<p class="petit">[' + X.esc(T.dataError) + ' ' + X.esc(e.message) + ']</p>'; } }
+      // A technical error message means nothing to visitors: it goes to the console, they see a plain notice.
+      if (p) { try { p(el); } catch (e) { if (window.console) console.error(e); el.innerHTML = '<p class="petit">' + X.esc(T.dataError) + "</p>"; } }
     });
     X.$$("ol.passos[data-progres]").forEach(connectaProgres);
+    X.$$("ol.passos").forEach(plegaPassos);
+    obreDesti();
+    window.addEventListener("hashchange", obreDesti);
   }
   window.XLPinta = { md: md, enLinia: enLinia };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", inicia); else inicia();

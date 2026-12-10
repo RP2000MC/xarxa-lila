@@ -7,7 +7,7 @@
   <meta name="description" content="Have you received a sexual deepfake of someone else? Don't forward it. How to report it, stop it in group chats, let the person know with care and prepare a summary for the police, the school or the platform.">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -23,6 +23,7 @@
   <script src="js/fulleto-pdf.js" defer></script>
 </head>
 <body data-pagina="testimonis" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.bbc.com/weather" data-sortida-rapida aria-label="Quick exit: leave this website right now (also with the Esc key)"><span>Quick exit</span></a>
   <noscript>
     <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
       This website works better with JavaScript turned on. If you have received a deepfake of someone else: <strong>don't forward it</strong>, report it in the app and delete it.
@@ -215,7 +216,7 @@
           <p class="sense-marge">Only answer what you know. Don't attach the image or describe it in detail.</p>
         </div>
 
-        <form data-fulleto data-fulleto-llista="testimoni" data-fulleto-fitxer="witness-summary.pdf" autocomplete="off" class="formulari" novalidate>
+        <form method="post" onsubmit="return false" data-fulleto data-fulleto-llista="testimoni" aria-labelledby="titol-fulleto" data-fulleto-fitxer="witness-summary.pdf" autocomplete="off" class="formulari" novalidate>
 
           <fieldset>
             <legend>How it reached me</legend>
@@ -240,7 +241,7 @@
             </div>
             <div class="camp marge-dalt">
               <label for="t-grup">Name of the group, channel or account <span class="opcional">(optional)</span></label>
-              <input type="text" id="t-grup" name="grup" maxlength="200" spellcheck="false">
+              <input type="text" id="t-grup" autocapitalize="off" autocorrect="off" name="grup" maxlength="200" spellcheck="false">
             </div>
             <div class="camp marge-dalt">
               <label for="t-quan">Date and time it reached me <span class="opcional">(approximate)</span></label>
@@ -253,7 +254,7 @@
             <div class="camp">
               <label for="t-remitent">Username or name shown</label>
               <p class="ajuda" id="ajuda-t-remitent">Copy it exactly as it appears, with the @ if it has one.</p>
-              <input type="text" id="t-remitent" name="remitent" maxlength="200" spellcheck="false" aria-describedby="ajuda-t-remitent">
+              <input type="text" id="t-remitent" autocapitalize="off" autocorrect="off" name="remitent" maxlength="200" spellcheck="false" aria-describedby="ajuda-t-remitent">
             </div>
             <div class="camp marge-dalt">
               <label for="t-coneixes-remitent">Do I know who sent it?</label>
@@ -272,7 +273,7 @@
             <div class="camp">
               <label for="t-enllacos">Links to the content, the profile or the group <span class="opcional">(if any)</span></label>
               <p class="ajuda" id="ajuda-t-enllacos">One per line. Copy them in full, starting with https://</p>
-              <textarea id="t-enllacos" name="enllacos" maxlength="3000" spellcheck="false" aria-describedby="ajuda-t-enllacos"></textarea>
+              <textarea id="t-enllacos" autocapitalize="off" autocorrect="off" name="enllacos" maxlength="3000" spellcheck="false" aria-describedby="ajuda-t-enllacos"></textarea>
             </div>
           </fieldset>
 
@@ -304,8 +305,8 @@
 
           <fieldset>
             <legend>What I've done so far</legend>
-            <fieldset data-grup style="border:0;padding:0">
-              <legend class="etiqueta-camp" style="padding:0">Steps I've already taken</legend>
+            <div class="grup-opcions" data-grup>
+              <p class="etiqueta-camp" data-llegenda>Steps I've already taken</p>
               <div class="opcions-graella">
                 <label class="opcio" for="t-fet-plataforma"><input type="checkbox" id="t-fet-plataforma" name="fet-plataforma"><span>I reported it to the platform</span></label>
                 <label class="opcio" for="t-fet-admin"><input type="checkbox" id="t-fet-admin" name="fet-admin"><span>I asked the group admin to delete it</span></label>
@@ -313,10 +314,10 @@
                 <label class="opcio" for="t-fet-adult"><input type="checkbox" id="t-fet-adult" name="fet-adult"><span>I told an adult or the school</span></label>
                 <label class="opcio" for="t-fet-esborrat"><input type="checkbox" id="t-fet-esborrat" name="fet-esborrat"><span>I deleted it from my device</span></label>
               </div>
-            </fieldset>
+            </div>
             <div class="camp marge-dalt">
               <label for="t-cas">Case number or reply from the platform <span class="opcional">(if you have one)</span></label>
-              <input type="text" id="t-cas" name="cas" maxlength="200" spellcheck="false">
+              <input type="text" id="t-cas" autocapitalize="off" autocorrect="off" name="cas" maxlength="200" spellcheck="false">
             </div>
             <div class="camp marge-dalt">
               <label for="t-altres">Anything else I've done or want to explain <span class="opcional">(optional)</span></label>

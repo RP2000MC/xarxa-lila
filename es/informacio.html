@@ -6,14 +6,14 @@
   <title>Entenderlo · Xarxa Lila</title>
   <meta name="description" content="Qué son los deepfakes sexuales, por qué son violencia de género, qué impacto tienen, qué dice la ley, mitos, prevención y glosario.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <style>
     /* Solo esta página: el índice va arriba en el móvil y pasa a la columna derecha (fija al hacer scroll) en pantalla ancha. */
     .pagina-info > .columna-lateral { position: static; }
     @media (min-width: 60rem) {
-      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
+      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; overscroll-behavior: contain; }
       .pagina-info > .cos-info { grid-column: 1; grid-row: 1; }
     }
     .cos-info > section + section { border-top: 1px solid var(--linia); margin-top: 2.5rem; }
@@ -31,6 +31,15 @@
   <script src="../js/pinta.js" defer></script>
 </head>
 <body data-pagina="informacio" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.aemet.es/es/portada" data-sortida-rapida aria-label="Salida rápida: sal de esta web ahora mismo (también con la tecla Esc)"><span>Salida rápida</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Esta web funciona mejor con JavaScript activado. Teléfonos: <strong>112</strong> (emergencias),
+      <strong>016</strong> (violencia machista), <strong>017</strong> (ayuda en ciberseguridad).
+      Secciones: <a href="victimes.html">Si te ha pasado a ti</a> · <a href="testimonis.html">Si lo has recibido</a> ·
+      <a href="informacio.html">Entenderlo</a> · <a href="comparteix.html">Comparte un recurso</a>
+    </p>
+  </noscript>
   <main id="contingut" tabindex="-1">
     <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
       <div class="contenidor">

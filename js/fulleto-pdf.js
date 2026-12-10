@@ -281,9 +281,9 @@
       var sec = { titol: leg ? netejaEtiqueta(leg) : "", entrades: [], grups: [] };
       Array.prototype.forEach.call(fs.querySelectorAll("input, textarea, select"), function (camp) {
         if (camp.closest(".mel") || camp.type === "hidden" || camp.type === "button" || camp.type === "submit") return;
-        var grup = camp.closest("fieldset[data-grup]");
+        var grup = camp.closest("[data-grup]");
         if (grup && grup !== fs) {
-          var legG = grup.querySelector(":scope > legend");
+          var legG = grup.querySelector(":scope > legend, :scope > [data-llegenda]");
           var titolGrup = legG ? netejaEtiqueta(legG) : "";
           var g = sec.grups.filter(function (x) { return x.node === grup; })[0];
           if (!g) { g = { node: grup, titol: titolGrup, caselles: [] }; sec.grups.push(g); }

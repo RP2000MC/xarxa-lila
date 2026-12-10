@@ -6,7 +6,7 @@
   <title>Comparte un recurso · Xarxa Lila</title>
   <meta name="description" content="Propón enlaces, documentos, infografías u organizaciones útiles. El equipo los revisa antes de publicarlos.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -15,6 +15,15 @@
   <script src="../js/comparteix.js" defer></script>
 </head>
 <body data-pagina="comparteix">
+  <a class="sortida-rapida" href="https://www.aemet.es/es/portada" data-sortida-rapida aria-label="Salida rápida: sal de esta web ahora mismo (también con la tecla Esc)"><span>Salida rápida</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Esta web funciona mejor con JavaScript activado. Teléfonos: <strong>112</strong> (emergencias),
+      <strong>016</strong> (violencia machista), <strong>017</strong> (ayuda en ciberseguridad).
+      Secciones: <a href="victimes.html">Si te ha pasado a ti</a> · <a href="testimonis.html">Si lo has recibido</a> ·
+      <a href="informacio.html">Entenderlo</a> · <a href="comparteix.html">Comparte un recurso</a>
+    </p>
+  </noscript>
   <main id="contingut" tabindex="-1">
     <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
       <div class="contenidor">
@@ -36,7 +45,7 @@
           <h2 id="titol-form">Envía un recurso</h2>
           <p class="petit">Los campos marcados como «opcional» los puedes dejar en blanco. Hace falta un enlace o un archivo.</p>
 
-          <form id="form-recurs" class="formulari" novalidate autocomplete="off">
+          <form method="post" onsubmit="return false" id="form-recurs" class="formulari" novalidate autocomplete="off">
             <div class="camp">
               <label for="tipus">Tipo de recurso</label>
               <select id="tipus" name="tipus">
@@ -70,7 +79,7 @@
             </div>
 
             <div class="camp">
-              <label for="fitxer">Archivo <span class="opcional">(opcional; PDF, PNG o JPG, máximo 10 MB)</span></label>
+              <label for="fitxer">Archivo <span class="opcional">(opcional; PDF, PNG o JPG, máximo 10&nbsp;MB)</span></label>
               <p class="ajuda" id="ajuda-fitxer">Solo documentos e infografías. Las imágenes (PNG/JPG) solo se aceptan si son infografías.</p>
               <input type="file" id="fitxer" name="fitxer" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="ajuda-fitxer">
             </div>
@@ -89,8 +98,8 @@
 
             <!-- Campo trampa antispam: invisible para las personas; si se rellena, no se envía nada. -->
             <div class="mel" aria-hidden="true">
-              <label for="web">No rellenes este campo</label>
-              <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+              <label for="xl-trampa">No rellenes este campo</label>
+              <input type="text" id="xl-trampa" name="xl-trampa" tabindex="-1" autocomplete="off">
             </div>
 
             <div class="camp">

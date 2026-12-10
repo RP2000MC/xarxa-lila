@@ -6,7 +6,7 @@
   <title>If it happened to you · Xarxa Lila</title>
   <meta name="description" content="What to do if someone has created or shared a fake intimate image of you: save the evidence, ask for it to be taken down, report it and find support. Step by step and at your own pace.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -20,6 +20,7 @@
   <script src="js/fulleto-pdf.js" defer></script>
 </head>
 <body data-pagina="victimes" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.bbc.com/weather" data-sortida-rapida aria-label="Quick exit: leave this website right now (also with the Esc key)"><span>Quick exit</span></a>
   <noscript>
     <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
       This page works better with JavaScript turned on. Phone numbers: <strong>112</strong> (emergencies),
@@ -225,14 +226,14 @@
           </div>
           <p class="petit marge-dalt">All questions are optional. Leave blank anything you don't know or don't want to share.</p>
 
-          <form data-fulleto data-fulleto-llista="victima" data-fulleto-fitxer="police-report-summary.pdf" autocomplete="off" class="formulari" novalidate aria-labelledby="titol-fulleto">
+          <form method="post" onsubmit="return false" data-fulleto data-fulleto-llista="victima" data-fulleto-fitxer="police-report-summary.pdf" autocomplete="off" class="formulari" novalidate aria-labelledby="titol-fulleto">
 
             <fieldset>
               <legend>What happened</legend>
               <div class="camp">
                 <label for="f-descripcio">Tell it in your own words</label>
                 <p class="ajuda" id="ajuda-descripcio">What you found, how you found out and anything you think is important. It doesn't have to be perfect.</p>
-                <textarea id="f-descripcio" name="descripcio" aria-describedby="ajuda-descripcio"></textarea>
+                <textarea id="f-descripcio" name="descripcio" maxlength="5000" aria-describedby="ajuda-descripcio"></textarea>
               </div>
               <div class="camp marge-dalt">
                 <label for="f-tipus">Type of content</label>
@@ -270,8 +271,8 @@
 
             <fieldset>
               <legend>Where it was shared</legend>
-              <fieldset data-grup>
-                <legend>Places where you have seen it or been told it is circulating</legend>
+              <div class="grup-opcions" data-grup>
+                <p class="etiqueta-camp" data-llegenda>Places where you have seen it or been told it is circulating</p>
                 <div class="opcions-graella">
                   <label class="opcio" for="lloc-instagram"><input type="checkbox" id="lloc-instagram" name="lloc" value="instagram"><span>Instagram</span></label>
                   <label class="opcio" for="lloc-tiktok"><input type="checkbox" id="lloc-tiktok" name="lloc" value="tiktok"><span>TikTok</span></label>
@@ -288,7 +289,7 @@
                   <label for="f-altres-llocs">Other places</label>
                   <input type="text" id="f-altres-llocs" name="altres-llocs" maxlength="300">
                 </div>
-              </fieldset>
+              </div>
             </fieldset>
 
             <fieldset>
@@ -296,7 +297,7 @@
               <div class="camp">
                 <label for="f-enllacos">Web addresses where it can be found</label>
                 <p class="ajuda" id="ajuda-enllacos">One full address per line (starting with https://). You don't need to open them again: copy them from the document where you saved them in step 2.</p>
-                <textarea id="f-enllacos" name="enllacos" aria-describedby="ajuda-enllacos" spellcheck="false"></textarea>
+                <textarea id="f-enllacos" autocapitalize="off" autocorrect="off" name="enllacos" aria-describedby="ajuda-enllacos" spellcheck="false"></textarea>
               </div>
             </fieldset>
 
@@ -305,7 +306,7 @@
               <div class="camp">
                 <label for="f-perfils">Usernames or profiles that posted or sent it</label>
                 <p class="ajuda" id="ajuda-perfils">Write them exactly as they appear (for example, @user_name), one per line.</p>
-                <textarea id="f-perfils" name="perfils" aria-describedby="ajuda-perfils" spellcheck="false"></textarea>
+                <textarea id="f-perfils" autocapitalize="off" autocorrect="off" name="perfils" aria-describedby="ajuda-perfils" spellcheck="false"></textarea>
               </div>
               <div class="camp marge-dalt">
                 <label for="f-coneixes">Do you know who did it?</label>
@@ -353,8 +354,8 @@
 
             <fieldset>
               <legend>Evidence I have</legend>
-              <fieldset data-grup>
-                <legend>Tick what you have saved</legend>
+              <div class="grup-opcions" data-grup>
+                <p class="etiqueta-camp" data-llegenda>Tick what you have saved</p>
                 <div class="opcions-graella">
                   <label class="opcio" for="prova-captures"><input type="checkbox" id="prova-captures" name="prova" value="captures"><span>Screenshots with the URL and date</span></label>
                   <label class="opcio" for="prova-enllacos"><input type="checkbox" id="prova-enllacos" name="prova" value="enllacos"><span>Saved links</span></label>
@@ -363,7 +364,7 @@
                   <label class="opcio" for="prova-reports"><input type="checkbox" id="prova-reports" name="prova" value="reports"><span>Reports to platforms with a case number</span></label>
                   <label class="opcio" for="prova-altres"><input type="checkbox" id="prova-altres" name="prova" value="altres"><span>Other evidence</span></label>
                 </div>
-              </fieldset>
+              </div>
             </fieldset>
 
             <fieldset>

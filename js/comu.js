@@ -38,8 +38,17 @@
 
   document.addEventListener("keydown", function (ev) {
     if (ev.key !== "Escape" && ev.key !== "Esc") return;
+    // Esc while composing text with an IME (Chinese, Japanese…) cancels the composition: not an exit.
+    if (ev.isComposing || ev.keyCode === 229) return;
     // If a dialog is open, the first Esc closes it (native behaviour). The next one exits.
     if (document.querySelector("dialog[open]")) return;
+    // Esc inside a field that already has text: the first Esc only leaves the field, so a stray
+    // key press doesn't wipe a half-written report. A second Esc exits. (The button always exits at once.)
+    var a = document.activeElement;
+    if (a && /^(INPUT|TEXTAREA)$/.test(a.tagName) && !/^(checkbox|radio|button|submit|file)$/i.test(a.type) && a.value) {
+      a.blur();
+      return;
+    }
     sortidaRapida(ev);
   });
 
@@ -76,7 +85,12 @@
   function dataLlegible(iso) {
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
     if (!m) return iso || "";
-    return f(T.dateFormat || "{d} {m} {y}", { d: parseInt(m[3], 10), m: (T.months || [])[parseInt(m[2], 10) - 1] || m[2], y: m[1] });
+    try { // Intl formats the date the way each language expects ("10 de desembre de 2026")
+      return new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" })
+        .format(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])));
+    } catch (e) {
+      return f(T.dateFormat || "{d} {m} {y}", { d: parseInt(m[3], 10), m: (T.months || [])[parseInt(m[2], 10) - 1] || m[2], y: m[1] });
+    }
   }
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
@@ -112,17 +126,20 @@
   });
 
   /* ---------------- Language switcher ---------------- */
-  function selectorIdioma() {
+  // The header copy is a <nav> landmark; the footer copy is a plain group, so screen readers
+  // don't list two identical "Language" landmarks.
+  function selectorIdioma(alPeu) {
     if (IDIOMES.length < 2) return "";
     var fitxer = location.pathname.split("/").pop() || "index.html";
     if (!/\.html?$/i.test(fitxer)) fitxer = "index.html";
-    return '<nav class="selector-idioma" aria-label="' + esc(T.language || "Language") + '">' + icones.idioma +
+    var etiqueta = (alPeu ? 'div role="group"' : "nav");
+    return "<" + etiqueta + ' class="selector-idioma" aria-label="' + esc(T.language || "Language") + '">' + icones.idioma +
       IDIOMES.map(function (i) {
         var actual = i.codi === lang;
         return '<a href="' + esc(arrel + i.carpeta + fitxer) + location.hash.replace(/[^#\w-]/g, "") + '" lang="' + esc(i.codi) + '" hreflang="' + esc(i.codi) + '"' +
           (actual ? ' aria-current="true"' : "") + ' title="' + esc(i.nom) + '">' + esc(i.codi.toUpperCase()) +
           '<span class="visualment-amagat"> ' + esc(i.nom) + "</span></a>";
-      }).join("") + "</nav>";
+      }).join("") + (alPeu ? "</div>" : "</nav>");
   }
 
   /* ---------------- Header ---------------- */
@@ -141,7 +158,7 @@
       "</div></div>" +
       '<header class="capcalera"><div class="contenidor">' +
         '<a class="logo" href="' + esc(arrel + (IDIOMES.filter(function (i) { return i.codi === lang; })[0] || { carpeta: "" }).carpeta) + 'index.html">' + logoSvg +
-          "<span>" + esc(LLOC.nom || "Xarxa Lila") + "<small>" + esc(LLOC.lema || "") + "</small></span></a>" +
+          '<span><span translate="no">' + esc(LLOC.nom || "Xarxa Lila") + "</span><small>" + esc(LLOC.lema || "") + "</small></span></a>" +
         '<button type="button" class="boto-menu" aria-expanded="false" aria-controls="menu-principal">' + icones.menu + esc(T.menu) + "</button>" +
         '<nav class="navegacio" id="menu-principal" aria-label="' + esc(T.mainNav) + '"><ul>' +
           SECCIONS.map(function (s) {
@@ -170,13 +187,19 @@
       botoMenu.setAttribute("aria-expanded", obert ? "true" : "false");
     });
 
-    var boto = document.createElement("button");
-    boto.type = "button";
-    boto.className = "sortida-rapida";
+    // The Quick exit link is already in the HTML (it must work before and without JS).
+    // Here it only gets the icon, the Esc hint and location.replace (so Back doesn't return here).
+    var boto = $("[data-sortida-rapida]");
+    if (!boto) {
+      boto = document.createElement("a");
+      boto.className = "sortida-rapida";
+      boto.setAttribute("data-sortida-rapida", "");
+      boto.href = LLOC.sortidaRapidaUrl || "https://www.bbc.com/weather";
+      document.body.insertBefore(boto, document.body.firstChild);
+    }
     boto.setAttribute("aria-label", T.exitLabel || "Quick exit");
-    boto.innerHTML = icones.sortida + "<span>" + esc(T.exitText) + '</span><kbd aria-hidden="true">Esc</kbd>';
+    boto.innerHTML = icones.sortida + "<span>" + esc(T.exitText) + '</span><kbd class="nomes-teclat" aria-hidden="true">Esc</kbd>';
     boto.addEventListener("click", sortidaRapida);
-    document.body.appendChild(boto);
   }
 
   /* ---------------- Privacy dialog ---------------- */
@@ -234,7 +257,7 @@
       "</div>" +
       '<div class="linia-final"><span>' + esc(T.lastUpdated) + ' <time datetime="' + esc(LLOC.darreraActualitzacio || "") + '">' +
         esc(dataLlegible(LLOC.darreraActualitzacio)) + "</time></span>" +
-        "<span>" + (T.escHint || "") + "</span>" + selectorIdioma() + "</div>" +
+        '<span class="nomes-teclat">' + (T.escHint || "") + "</span>" + selectorIdioma(true) + "</div>" +
       "</div>";
     document.body.appendChild(peu);
   }

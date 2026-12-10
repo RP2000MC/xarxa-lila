@@ -6,7 +6,7 @@
   <title>Share a resource · Xarxa Lila</title>
   <meta name="description" content="Suggest useful links, documents, infographics or organisations. The team reviews them before publishing them.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -15,6 +15,15 @@
   <script src="js/comparteix.js" defer></script>
 </head>
 <body data-pagina="comparteix">
+  <a class="sortida-rapida" href="https://www.bbc.com/weather" data-sortida-rapida aria-label="Quick exit: leave this website right now (also with the Esc key)"><span>Quick exit</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      This website works better with JavaScript turned on. Phone numbers: <strong>112</strong> (emergencies),
+      <strong>016</strong> (gender-based violence), <strong>017</strong> (cybersecurity help).
+      Sections: <a href="victimes.html">If it happened to you</a> · <a href="testimonis.html">If you received one</a> ·
+      <a href="informacio.html">Understand it</a> · <a href="comparteix.html">Share a resource</a>
+    </p>
+  </noscript>
   <main id="contingut" tabindex="-1">
     <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
       <div class="contenidor">
@@ -36,7 +45,7 @@
           <h2 id="titol-form">Send a resource</h2>
           <p class="petit">You can leave fields marked “optional” blank. A link or a file is required.</p>
 
-          <form id="form-recurs" class="formulari" novalidate autocomplete="off">
+          <form method="post" onsubmit="return false" id="form-recurs" class="formulari" novalidate autocomplete="off">
             <div class="camp">
               <label for="tipus">Type of resource</label>
               <select id="tipus" name="tipus">
@@ -70,7 +79,7 @@
             </div>
 
             <div class="camp">
-              <label for="fitxer">File <span class="opcional">(optional; PDF, PNG or JPG, maximum 10 MB)</span></label>
+              <label for="fitxer">File <span class="opcional">(optional; PDF, PNG or JPG, maximum 10&nbsp;MB)</span></label>
               <p class="ajuda" id="ajuda-fitxer">Documents and infographics only. Images (PNG/JPG) are only accepted if they are infographics.</p>
               <input type="file" id="fitxer" name="fitxer" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="ajuda-fitxer">
             </div>
@@ -89,8 +98,8 @@
 
             <!-- Anti-spam trap field: invisible to people; if it is filled in, nothing is sent. -->
             <div class="mel" aria-hidden="true">
-              <label for="web">Don't fill in this field</label>
-              <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+              <label for="xl-trampa">Don't fill in this field</label>
+              <input type="text" id="xl-trampa" name="xl-trampa" tabindex="-1" autocomplete="off">
             </div>
 
             <div class="camp">

@@ -19,11 +19,12 @@
   var EXT_PERMESES = /\.(pdf|png|jpe?g)$/i;
   var MIME_PERMESOS = ["application/pdf", "image/png", "image/jpeg"];
 
+  // The box is aria-live, so screen readers already announce it: it is only scrolled into view
+  // (moving focus as well made it be read twice).
   function mostraEstat(tipus, html) {
     estat.className = "estat-formulari " + tipus;
     estat.innerHTML = html;
-    estat.setAttribute("tabindex", "-1");
-    estat.focus();
+    if (estat.scrollIntoView) estat.scrollIntoView({ block: "nearest" });
   }
   function errorCamp(camp, missatge) {
     var id = camp.id + "-error";
@@ -133,8 +134,25 @@
     });
   }
 
+  // Without a time limit, "Sending…" could hang forever on a bad mobile connection.
+  function ambTempsLimit(opcions) {
+    if (typeof AbortController !== "function") return opcions;
+    var ctrl = new AbortController();
+    setTimeout(function () { ctrl.abort(); }, 60000);
+    opcions.signal = ctrl.signal;
+    return opcions;
+  }
+
+  // An error message disappears as soon as the person starts fixing that field.
+  function netejaEnEditar(ev) {
+    var c = ev.target;
+    if (c && c.getAttribute && c.getAttribute("aria-invalid") === "true") errorCamp(c, "");
+  }
+  form.addEventListener("input", netejaEnEditar);
+  form.addEventListener("change", netejaEnEditar);
+
   function enviaAppsScript(dades) {
-    return fetch(CONF.urlAppsScript, {
+    return fetch(CONF.urlAppsScript, ambTempsLimit({
       method: "POST",
       // text/plain evita la petició prèvia CORS, que Apps Script no admet
       headers: { "Content-Type": "text/plain;charset=utf-8" },
@@ -142,7 +160,7 @@
       redirect: "follow",
       credentials: "omit",
       referrerPolicy: "no-referrer"
-    }).then(function (r) { return r.json(); });
+    })).then(function (r) { return r.json(); });
   }
   function enviaWeb3forms(dades) {
     var cos = {
@@ -154,13 +172,13 @@
       "Descripció": dades.descripcio, "Nom": dades.nom || "(anònim)", "Correu": dades.correu || "(cap)"
     };
     if (dades.correu) cos.replyto = dades.correu;
-    return fetch("https://api.web3forms.com/submit", {
+    return fetch("https://api.web3forms.com/submit", ambTempsLimit({
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(cos),
       credentials: "omit",
       referrerPolicy: "no-referrer"
-    }).then(function (r) { return r.json(); }).then(function (j) { return { ok: !!j.success, error: j.message }; });
+    })).then(function (r) { return r.json(); }).then(function (j) { return { ok: !!j.success, error: j.message }; });
   }
 
   function confirmacio() {
@@ -183,7 +201,7 @@
       var dades = {
         nom: valor("nom"), correu: valor("correu"), tipus: valor("tipus"), url: valor("url"),
         descripcio: valor("descripcio"), seccio: valor("seccio"), consentiment: true,
-        web: valor("web"), temps: Date.now() - obert
+        web: valor("xl-trampa"), temps: Date.now() - obert // trap field (renamed from "web" so autofill doesn't fill it)
       };
 
       // Camp parany ple o enviament instantani → robot: fem veure que ha anat bé i no enviem res

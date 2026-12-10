@@ -6,14 +6,14 @@
   <title>Entendre-ho · Xarxa Lila</title>
   <meta name="description" content="Què són els deepfakes sexuals, per què són violència de gènere, quin impacte tenen, què diu la llei, mites, prevenció i glossari.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <style>
     /* Només aquesta pàgina: l'índex va a dalt en mòbil i passa a la columna dreta (enganxós) en pantalla ampla. */
     .pagina-info > .columna-lateral { position: static; }
     @media (min-width: 60rem) {
-      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
+      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; overscroll-behavior: contain; }
       .pagina-info > .cos-info { grid-column: 1; grid-row: 1; }
     }
     .cos-info > section + section { border-top: 1px solid var(--linia); margin-top: 2.5rem; }
@@ -31,6 +31,15 @@
   <script src="../js/pinta.js" defer></script>
 </head>
 <body data-pagina="informacio" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.meteo.cat/" data-sortida-rapida aria-label="Sortida ràpida: surt d'aquesta web ara mateix (també amb la tecla Esc)"><span>Sortida ràpida</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Aquesta web funciona millor amb JavaScript activat. Telèfons: <strong>112</strong> (emergències),
+      <strong>016</strong> (violència masclista), <strong>017</strong> (ajuda en ciberseguretat).
+      Seccions: <a href="victimes.html">Si t'ha passat a tu</a> · <a href="testimonis.html">Si l'has rebut</a> ·
+      <a href="informacio.html">Entendre-ho</a> · <a href="comparteix.html">Comparteix un recurs</a>
+    </p>
+  </noscript>
   <main id="contingut" tabindex="-1">
     <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
       <div class="contenidor">

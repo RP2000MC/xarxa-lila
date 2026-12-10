@@ -7,7 +7,7 @@
   <meta name="description" content="¿Has recibido un deepfake sexual de otra persona? No lo reenvíes. Cómo denunciarlo, frenarlo en los grupos de chat, avisar con cuidado y preparar un resumen para la policía, el centro o la plataforma.">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#2c1245">
+  <meta name="theme-color" content="#1e0b30">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/estil.css">
   <script src="dades/lloc.js" defer></script>
@@ -23,6 +23,7 @@
   <script src="../js/fulleto-pdf.js" defer></script>
 </head>
 <body data-pagina="testimonis" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.aemet.es/es/portada" data-sortida-rapida aria-label="Salida rápida: sal de esta web ahora mismo (también con la tecla Esc)"><span>Salida rápida</span></a>
   <noscript>
     <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
       Esta web funciona mejor con JavaScript activado. Si has recibido un deepfake de otra persona: <strong>no lo reenvíes</strong>, denúncialo en la app y bórralo.
@@ -215,7 +216,7 @@
           <p class="sense-marge">Responde solo lo que sepas. No adjuntes la imagen ni la describas con detalle.</p>
         </div>
 
-        <form data-fulleto data-fulleto-llista="testimoni" data-fulleto-fitxer="resumen-testigo.pdf" autocomplete="off" class="formulari" novalidate>
+        <form method="post" onsubmit="return false" data-fulleto data-fulleto-llista="testimoni" aria-labelledby="titol-fulleto" data-fulleto-fitxer="resumen-testigo.pdf" autocomplete="off" class="formulari" novalidate>
 
           <fieldset>
             <legend>Cómo me ha llegado</legend>
@@ -240,7 +241,7 @@
             </div>
             <div class="camp marge-dalt">
               <label for="t-grup">Nombre del grupo, del canal o de la cuenta <span class="opcional">(opcional)</span></label>
-              <input type="text" id="t-grup" name="grup" maxlength="200" spellcheck="false">
+              <input type="text" id="t-grup" autocapitalize="off" autocorrect="off" name="grup" maxlength="200" spellcheck="false">
             </div>
             <div class="camp marge-dalt">
               <label for="t-quan">Fecha y hora en que me ha llegado <span class="opcional">(aproximada)</span></label>
@@ -253,7 +254,7 @@
             <div class="camp">
               <label for="t-remitent">Nombre de usuario o nombre que aparece</label>
               <p class="ajuda" id="ajuda-t-remitent">Cópialo tal como aparece, con la @ si la tiene.</p>
-              <input type="text" id="t-remitent" name="remitent" maxlength="200" spellcheck="false" aria-describedby="ajuda-t-remitent">
+              <input type="text" id="t-remitent" autocapitalize="off" autocorrect="off" name="remitent" maxlength="200" spellcheck="false" aria-describedby="ajuda-t-remitent">
             </div>
             <div class="camp marge-dalt">
               <label for="t-coneixes-remitent">¿Conozco a quien lo ha enviado?</label>
@@ -272,7 +273,7 @@
             <div class="camp">
               <label for="t-enllacos">Enlaces al contenido, al perfil o al grupo <span class="opcional">(si los hay)</span></label>
               <p class="ajuda" id="ajuda-t-enllacos">Uno por línea. Cópialos completos, empezando por https://</p>
-              <textarea id="t-enllacos" name="enllacos" maxlength="3000" spellcheck="false" aria-describedby="ajuda-t-enllacos"></textarea>
+              <textarea id="t-enllacos" autocapitalize="off" autocorrect="off" name="enllacos" maxlength="3000" spellcheck="false" aria-describedby="ajuda-t-enllacos"></textarea>
             </div>
           </fieldset>
 
@@ -304,8 +305,8 @@
 
           <fieldset>
             <legend>Qué he hecho hasta ahora</legend>
-            <fieldset data-grup style="border:0;padding:0">
-              <legend class="etiqueta-camp" style="padding:0">Pasos que ya he dado</legend>
+            <div class="grup-opcions" data-grup>
+              <p class="etiqueta-camp" data-llegenda>Pasos que ya he dado</p>
               <div class="opcions-graella">
                 <label class="opcio" for="t-fet-plataforma"><input type="checkbox" id="t-fet-plataforma" name="fet-plataforma"><span>Lo he denunciado en la plataforma</span></label>
                 <label class="opcio" for="t-fet-admin"><input type="checkbox" id="t-fet-admin" name="fet-admin"><span>He pedido a quien administra el grupo que lo borre</span></label>
@@ -313,10 +314,10 @@
                 <label class="opcio" for="t-fet-adult"><input type="checkbox" id="t-fet-adult" name="fet-adult"><span>He avisado a un adulto o al centro</span></label>
                 <label class="opcio" for="t-fet-esborrat"><input type="checkbox" id="t-fet-esborrat" name="fet-esborrat"><span>Lo he borrado de mi dispositivo</span></label>
               </div>
-            </fieldset>
+            </div>
             <div class="camp marge-dalt">
               <label for="t-cas">Número de caso o respuesta de la plataforma <span class="opcional">(si tienes)</span></label>
-              <input type="text" id="t-cas" name="cas" maxlength="200" spellcheck="false">
+              <input type="text" id="t-cas" autocapitalize="off" autocorrect="off" name="cas" maxlength="200" spellcheck="false">
             </div>
             <div class="camp marge-dalt">
               <label for="t-altres">Otras cosas que he hecho o que quiero explicar <span class="opcional">(opcional)</span></label>
