@@ -115,10 +115,7 @@
     tanca: svg('<path d="M6 6l12 12M18 6 6 18"/>'),
     idioma: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/>')
   };
-  var logoSvg = '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="24" fill="#5b2a86"/>' +
-    [0, 72, 144, 216, 288].map(function (a) {
-      return '<ellipse cx="24" cy="15" rx="5.6" ry="8.6" fill="#dccaf0" transform="rotate(' + a + ' 24 24)"/>';
-    }).join("") + '<circle cx="24" cy="24" r="5.2" fill="#f6c453"/></svg>';
+  var logoSvg = '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#4b2170"/><path d="M24 11.5 L36.8 20.8 L31.9 35.9 L16.1 35.9 L11.2 20.8 Z M24 25 L24 11.5 M24 25 L36.8 20.8 M24 25 L31.9 35.9 M24 25 L16.1 35.9 M24 25 L11.2 20.8" fill="none" stroke="#cdb8ea" stroke-width="1.8" stroke-linejoin="round"/><g fill="#fff"><circle cx="24" cy="11.5" r="3.4"/><circle cx="36.8" cy="20.8" r="3.4"/><circle cx="31.9" cy="35.9" r="3.4"/><circle cx="16.1" cy="35.9" r="3.4"/><circle cx="11.2" cy="20.8" r="3.4"/></g><circle cx="24" cy="25" r="4.6" fill="#e6a23c"/></svg>';
 
   /* ---------------- Site sections ---------------- */
   var SECCIONS = ["victimes", "testimonis", "informacio", "comparteix"].map(function (id) {

@@ -7,8 +7,10 @@
   <meta name="description" content="Apoyo, pasos y recursos para víctimas de deepfakes sexuales (imágenes íntimas falsas creadas con IA) y para quien ha recibido uno.">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#1e0b30">
+  <meta name="theme-color" content="#1f1424">
   <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/xl-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/xl-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/estil.css">
   <script src="dades/lloc.js" defer></script>
   <script src="../js/i18n.js" defer></script>
@@ -26,62 +28,66 @@
   </noscript>
 
   <main id="contingut" tabindex="-1">
-    <section class="heroi" aria-labelledby="titol-inici">
-      <div class="contenidor">
-        <span class="etiqueta">Deepfakes sexuales · imágenes íntimas falsas</span>
-        <h1 id="titol-inici">No estás sola. No es culpa tuya.</h1>
-        <p>Si alguien ha creado o difundido una imagen íntima falsa tuya, eso es violencia. Aquí encontrarás qué hacer paso a paso, dónde pedir ayuda y cómo frenar su difusión.</p>
-        <div class="botons marge-dalt">
-          <a class="boto boto--clar" href="victimes.html">Me ha pasado a mí</a>
-          <a class="boto boto--fantasma" href="#com-tajudem">Qué encontrarás</a>
+    <section class="heroi heroi--inici" aria-labelledby="titol-inici">
+      <div class="contenidor heroi-graella">
+        <div>
+          <p class="etiqueta">Apoyo a víctimas de deepfakes sexuales</p>
+          <h1 id="titol-inici">No estás sola. <span>No es culpa tuya.</span></h1>
+          <p>Si alguien ha creado o difundido una imagen íntima falsa tuya, eso es abuso. Aquí encontrarás qué hacer paso a paso, quién te puede ayudar en Cataluña y en España, y cómo frenar su difusión.</p>
+          <div class="botons marge-dalt">
+            <a class="boto" href="victimes.html">Me ha pasado a mí</a>
+            <a class="boto boto--secundari" href="testimonis.html">Me han enviado uno</a>
+          </div>
         </div>
+        <nav class="ara-mateix" aria-labelledby="titol-ara-mateix">
+          <h2 id="titol-ara-mateix">¿Qué necesitas ahora mismo?</h2>
+          <ol class="necessitats">
+          <li><a href="victimes.html#pas-2"><strong>Guardar las pruebas</strong><small>Antes de que se borre nada</small></a></li>
+          <li><a href="victimes.html#pas-3"><strong>Que lo retiren</strong><small>Plataformas, buscadores y StopNCII</small></a></li>
+          <li><a href="victimes.html#fulleto"><strong>Denunciarlo</strong><small>Prepara un resumen para llevar a comisaría</small></a></li>
+          <li><a href="victimes.html#telefons"><strong>Hablar con alguien</strong><small>Líneas gratuitas y confidenciales</small></a></li>
+          </ol>
+        </nav>
       </div>
     </section>
 
-    <section class="seccio" id="com-tajudem" aria-labelledby="titol-camins">
+    <section class="banda-urgent" aria-labelledby="titol-urgent">
       <div class="contenidor">
-        <h2 id="titol-camins">¿Por dónde quieres empezar?</h2>
-        <ul class="targetes targetes--4">
-          <li class="targeta targeta--destacada">
-            <span class="icona" data-icona="cor"></span>
-            <h3><a href="victimes.html">Me ha pasado a mí</a></h3>
-            <p>Qué hacer ahora, cómo retirar el contenido y dónde denunciarlo.</p>
-            <span class="fletxa" aria-hidden="true">Empieza aquí →</span>
-          </li>
-          <li class="targeta">
-            <span class="icona" data-icona="missatge"></span>
-            <h3><a href="testimonis.html">He recibido un deepfake de otra persona</a></h3>
-            <p>No lo reenvíes. Te contamos cómo frenarlo y cómo ayudar.</p>
-            <span class="fletxa" aria-hidden="true">Cómo actuar →</span>
-          </li>
-          <li class="targeta">
-            <span class="icona" data-icona="llibre"></span>
-            <h3><a href="informacio.html">Quiero entenderlo</a></h3>
-            <p>Qué son, por qué es violencia de género y qué dice la ley.</p>
-            <span class="fletxa" aria-hidden="true">Infórmate →</span>
-          </li>
-          <li class="targeta">
-            <span class="icona" data-icona="compartir"></span>
-            <h3><a href="comparteix.html">Comparte un recurso</a></h3>
-            <p>Envíanos enlaces o documentos útiles. Los revisamos antes de publicarlos.</p>
-            <span class="fletxa" aria-hidden="true">Envíalo →</span>
-          </li>
+        <div>
+          <h2 id="titol-urgent">¿Estás en peligro ahora mismo?</h2>
+          <p>Llama al <a href="tel:112">112</a>. Si necesitas hablar con alguien, el <a href="tel:016">016</a> te atiende de forma gratuita y confidencial, y también atiende la violencia digital.</p>
+        </div>
+        <ul class="numeros-grans">
+          <li><a href="tel:112"><span class="gran">112</span><span class="que"><span class="visualment-amagat">Llama al </span>Emergencias</span></a></li>
+          <li><a href="tel:016"><span class="gran">016</span><span class="que"><span class="visualment-amagat">Llama al </span>Violencia machista</span></a></li>
+          <li><a href="tel:017"><span class="gran">017</span><span class="que"><span class="visualment-amagat">Llama al </span>Ayuda en ciberseguridad</span></a></li>
         </ul>
       </div>
     </section>
 
-    <section class="seccio seccio--suau" aria-labelledby="titol-ara">
+    <section class="seccio" id="com-tajudem" aria-labelledby="titol-camins">
+      <div class="contenidor dues-meitats">
+        <div>
+          <h2 id="titol-camins">¿Por dónde quieres empezar?</h2>
+          <p class="entradeta">Cuatro caminos, según cómo te haya llegado esto.</p>
+        </div>
+        <ol class="camins">
+          <li><a href="victimes.html"><span class="titol">Me ha pasado a mí</span><span class="desc">Qué hacer ahora, cómo retirar el contenido y dónde denunciarlo.</span></a></li>
+          <li><a href="testimonis.html"><span class="titol">He recibido un deepfake de otra persona</span><span class="desc">No lo reenvíes. Cómo frenar su difusión y cómo ayudar a la persona.</span></a></li>
+          <li><a href="informacio.html"><span class="titol">Quiero entenderlo</span><span class="desc">Qué son, por qué es violencia de género y qué dice la ley.</span></a></li>
+          <li><a href="comparteix.html"><span class="titol">Comparte un recurso</span><span class="desc">Envíanos enlaces o documentos útiles. Los revisamos antes de publicarlos.</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccio seccio--suau" aria-labelledby="titol-privat">
       <div class="contenidor dues-columnes">
         <div>
-          <h2 id="titol-ara">Si ahora mismo te sientes en peligro</h2>
-          <p>Llama al <a href="tel:112"><strong>112</strong></a>. Si necesitas hablar con alguien, el <a href="tel:016"><strong>016</strong></a> te atiende de forma gratuita y confidencial, y también atiende la violencia digital.</p>
-          <p>Antes de pedir que se borre nada, <a href="victimes.html#pas-2">guarda las pruebas</a>: las necesitarás para denunciar.</p>
-          <div class="missatge-suport" style="background:var(--lila-100);color:var(--lila-950)">
-            <p style="color:var(--lila-950)">Lo que te han hecho es abuso. La vergüenza no es tuya: es de quien lo ha creado y de quien lo comparte.</p>
-          </div>
+          <p class="cita-gran">Lo que te han hecho es abuso. <span>La vergüenza no es tuya.</span></p>
+          <p class="entradeta marge-dalt">Es de quien lo ha creado y de quien lo comparte.</p>
         </div>
-        <aside class="caixa caixa--lila" aria-labelledby="titol-privat">
-          <h3 id="titol-privat" style="margin-top:0">Navega con tranquilidad</h3>
+        <aside class="caixa" aria-labelledby="titol-privat">
+          <h2 id="titol-privat">Navega con tranquilidad</h2>
           <p>Esta web no usa cookies ni analítica, y no guarda nada de lo que escribes.</p>
           <p><span class="nomes-teclat">Pulsa <kbd>Esc</kbd> o el</span><span class="nomes-tactil">Toca el</span> botón <strong>Salida rápida</strong> para irte enseguida a una web del tiempo.</p>
           <p><button type="button" class="boto boto--secundari" data-obre-privadesa>Cómo no dejar rastro</button></p>

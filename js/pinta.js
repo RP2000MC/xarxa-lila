@@ -111,7 +111,7 @@
       var ll = (D.glossari || []).slice().sort(function (a, b) { return a.terme.localeCompare(b.terme, X.lang); });
       if (!ll.length) return senseDades(el, "termes");
       el.innerHTML = "<dl class=\"glossari\">" + ll.map(function (g) {
-        return '<div class="caixa" style="margin-bottom:.6rem"><dt><strong>' + X.text(g.terme) + "</strong></dt><dd style=\"margin:0\">" + enLinia(g.definicio) + "</dd></div>";
+        return '<div class="terme"><dt>' + X.text(g.terme) + "</dt><dd>" + enLinia(g.definicio) + "</dd></div>";
       }).join("") + "</dl>";
     },
 
@@ -143,17 +143,17 @@
         var nivell = el.closest(".pas") ? "h4" : "h3";
         return '<div class="plantilla"><' + nivell + ">" + X.text(p.titol) + "</" + nivell + ">" +
           (p.quan ? '<p class="petit">' + enLinia(p.quan) + "</p>" : "") +
-          '<blockquote id="' + id + '">' + X.esc(p.text) + "</blockquote>" +
+          '<blockquote id="' + id + '">' + X.esc(p.text).replace(/\[([^\]]{1,60})\]/g, '<span class="forat">[$1]</span>') + "</blockquote>" +
           '<button type="button" class="boto boto--secundari" data-copia="' + id + '">' + X.esc(T.copy) + '</button>' +
-          '<span class="petit" role="status" aria-live="polite" style="margin-left:.6rem"></span></div>';
+          '<span class="petit estat-copia" role="status" aria-live="polite"></span></div>';
       }).join("") + "</div>";
     },
 
     lleis: function (el) {
       var ll = filtra(D.lleis, "ambit", el.getAttribute("data-ambit"));
       if (!ll.length) return senseDades(el, "normes");
-      el.innerHTML = '<div class="graella">' + ll.map(function (l) {
-        return '<article class="caixa"><h4 style="margin:0 0 .3rem">' + X.text(l.norma) + (l.article ? " · " + X.text(l.article) : "") +
+      el.innerHTML = '<div class="lleis">' + ll.map(function (l) {
+        return '<article class="llei"><h4>' + X.text(l.norma) + (l.article ? " · " + X.text(l.article) : "") +
           ' <span class="verificar">' + X.esc(T.verifyLaw) + '</span></h4>' + md(l.resum) +
           (l.estat ? '<p class="petit"><strong>' + X.esc(T.status) + '</strong> ' + enLinia(l.estat) + "</p>" : "") +
           (l.url ? '<p class="petit sense-marge">' + X.enllac(l.url, T.officialText) + "</p>" : "") + "</article>";
@@ -163,10 +163,9 @@
     xifres: function (el) {
       var ll = D.xifres || [];
       if (!ll.length) return senseDades(el, "dades");
-      el.classList.add("graella", "graella--3");
-      el.style.listStyle = "none"; el.style.padding = "0";
+      el.classList.add("xifres");
       el.innerHTML = ll.map(function (x) {
-        return '<li class="caixa caixa--lila" style="margin:0"><p style="font-size:2.2rem;font-weight:900;color:var(--lila-700);margin:0;line-height:1.1">' + X.text(x.xifra) + "</p>" +
+        return '<li><p class="xifra-num">' + X.text(x.xifra) + "</p>" +
           "<p>" + enLinia(x.text) + "</p>" +
           '<p class="petit sense-marge">' + X.esc(T.source) + ' ' + X.enllac(x.url, x.font) + (x.any ? " (" + X.text(x.any) + ")" : "") + marcaVerificar(x) + "</p></li>";
       }).join("");
