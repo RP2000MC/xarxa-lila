@@ -1,0 +1,312 @@
+/* ==========================================================================
+   FONTS (secció «Fonts», al final d'informacio.html)
+   --------------------------------------------------------------------------
+   Llista completa de fonts del web. Surten a la pàgina en aquest mateix
+   ordre, així que manteniu-la ordenada alfabèticament per «autor».
+   Cada font és un bloc { … } separat per comes. Camps:
+     id        → identificador curt, sense espais ni accents (ex.: "boe-codi-penal").
+                 Serveix per enllaçar-hi des d'una altra pàgina: informacio.html#font-boe-codi-penal
+     autor     → qui la publica (organisme, entitat o empresa).
+     titol     → títol del document o de la pàgina (és el text de l'enllaç).
+     any       → any de publicació. Si no se sap, deixeu-lo buit: "".
+     url       → enllaç a la font oficial.
+     consultat → data en què algú de l'equip la va obrir i comprovar (AAAA-MM-DD).
+     verificar → (opcional) true = surt l'etiqueta groga VERIFICAR.
+   Quan afegiu una llei a lleis.js o una xifra a xifres.js, afegiu-ne aquí la font.
+   No feu servir cometes dobles (") dins dels textos: feu servir « ».
+   ========================================================================== */
+window.DADES = window.DADES || {};
+
+DADES.fonts = [
+  {
+    id: "aepd-canal-prioritari",
+    autor: "Agència Espanyola de Protecció de Dades (AEPD)",
+    titol: "Canal prioritario: retirada urgent de contingut sexual o violent publicat sense consentiment",
+    any: "",
+    url: "https://www.aepd.es/canalprioritario",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "aepd-canal-prioritari-menors",
+    autor: "Agència Espanyola de Protecció de Dades (AEPD)",
+    titol: "Canal prioritario per a menors de 14 a 17 anys (seu electrònica)",
+    any: "",
+    url: "https://sedeaepd.gob.es/sede-electronica/canal-prioritario-menores",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-lo-1-1982",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen (text consolidat)",
+    any: "1982",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-codi-penal",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley Orgánica 10/1995, del Código Penal (text consolidat, última actualització 9 d'abril de 2026)",
+    any: "1995",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-llei-17-2020",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley 17/2020, de 22 de diciembre, de modificación de la Ley 5/2008, del derecho de las mujeres a erradicar la violencia machista",
+    any: "2020",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-464",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-lo-10-2022",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Ley Orgánica 10/2022, de garantía integral de la libertad sexual (text consolidat)",
+    any: "2022",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "boe-rd-806-2026",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Reial decret 806/2026 (dissolució de les Corts Generals i convocatòria d'eleccions)",
+    any: "2026",
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "ce-faq-article-50",
+    autor: "Comissió Europea",
+    titol: "Transparency obligations under Article 50 of the AI Act (preguntes freqüents)",
+    any: "",
+    url: "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "congres-121-000052",
+    autor: "Congrés dels Diputats",
+    titol: "Proyecto de Ley Orgánica de protección de las personas menores de edad en los entornos digitales (expedient 121/000052, caducat)",
+    any: "2025",
+    url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000052",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "congres-121-000096",
+    autor: "Congrés dels Diputats",
+    titol: "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial (expedient 121/000096, caducat)",
+    any: "2026",
+    url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000096",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "congres-121-000103",
+    autor: "Congrés dels Diputats",
+    titol: "Projecte de reforma de la Llei orgànica 1/1982 (honor, intimitat i pròpia imatge), expedient 121/000103, caducat",
+    any: "2026",
+    url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000103",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "cgpj-almendralejo",
+    autor: "Consell General del Poder Judicial (CGPJ)",
+    titol: "Imponen la medida de libertad vigilada durante un año a los 15 menores acusados de manipular y difundir imágenes de menores desnudas en Badajoz",
+    any: "2024",
+    url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Imponen-la-medida-de-libertad-vigilada-durante-un-ano-a-los-15-menores-acusados-de-manipular-y-difundir-imagenes-de-menores-desnudas-en-Badajoz",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "deeptrace-2019",
+    autor: "Deeptrace (ara Sensity)",
+    titol: "The State of Deepfakes: Landscape, Threats, and Impact (còpia en línia; el web original ja no existeix)",
+    any: "2019",
+    url: "https://axbom.com/content/files/2023/06/deepfake_report.pdf",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-900-900-120",
+    autor: "Generalitat de Catalunya, Departament d'Igualtat i Feminisme",
+    titol: "Línia d'atenció contra la violència masclista 900 900 120",
+    any: "",
+    url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/violencies-masclistes/linia-datencio-contra-la-violencia-masclista-900-900-120-/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "gencat-sie-digital",
+    autor: "Generalitat de Catalunya, Departament d'Igualtat i Feminisme",
+    titol: "SIE Digital: Servei d'Intervenció Especialitzada en Violències Masclistes Digitals",
+    any: "",
+    url: "https://siedigital.gencat.cat/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "portaljuridic-llei-5-2008",
+    autor: "Generalitat de Catalunya, Portal Jurídic de Catalunya",
+    titol: "Llei 5/2008, del 24 d'abril, del dret de les dones a erradicar la violència masclista (text consolidat)",
+    any: "2008",
+    url: "https://portaljuridic.gencat.cat/eli/es-ct/l/2008/04/24/5",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "google-retirada-contingut-sexual",
+    autor: "Google",
+    titol: "Remove personal sexual content from Google Search (ajuda de la Cerca de Google)",
+    any: "",
+    url: "https://support.google.com/websearch/answer/16305143?hl=en",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "moncloa-informe-ia-2026",
+    autor: "Govern d'Espanya (La Moncloa)",
+    titol: "Informe técnico sobre la posible responsabilidad penal derivada de la generación y difusión de contenidos sexuales y pornografía infantil mediante IA en redes sociales",
+    any: "2026",
+    url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Documents/2026/170226-informe-delitos-redes-sociales.pdf",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "graphika-2023",
+    autor: "Graphika",
+    titol: "A Revealing Picture",
+    any: "2023",
+    url: "https://graphika.com/reports/a-revealing-picture",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eige-2025-violencia-digital",
+    autor: "Institut Europeu de la Igualtat de Gènere (EIGE)",
+    titol: "Digital violence shadows through every part of a woman's life",
+    any: "2025",
+    url: "https://eige.europa.eu/newsroom/director-corner/digital-violence-shadows-through-every-part-womans-life",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eige-2026-ciberviolencia",
+    autor: "Institut Europeu de la Igualtat de Gènere (EIGE)",
+    titol: "Protecting women in the digital age: strengthening EU action against cyber violence",
+    any: "2026",
+    url: "https://eige.europa.eu/newsroom/news/protecting-women-digital-age-strengthening-eu-action-against-cyber-violence",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "incibe-017",
+    autor: "Institut Nacional de Ciberseguretat (INCIBE)",
+    titol: "017, Tu Ayuda en Ciberseguridad",
+    any: "",
+    url: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "iwf-2025",
+    autor: "Internet Watch Foundation (IWF)",
+    titol: "Annual Data & Insights Report 2025 (resum executiu)",
+    any: "2026",
+    url: "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "igualdad-016",
+    autor: "Ministeri d'Igualtat (Govern d'Espanya)",
+    titol: "016: servei d'atenció a les víctimes de totes les formes de violència contra les dones",
+    any: "",
+    url: "https://violenciagenero.igualdad.gob.es/informacion-3/recursos/telefono016/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "ncmec-take-it-down",
+    autor: "National Center for Missing & Exploited Children (NCMEC)",
+    titol: "Take It Down",
+    any: "",
+    url: "https://takeitdown.ncmec.org/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "pe-omnibus-ia",
+    autor: "Parlament Europeu",
+    titol: "Nota de premsa sobre l'aprovació de l'Òmnibus d'IA i la prohibició de les aplicacions de «despullar»",
+    any: "2026",
+    url: "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+    consultat: "2026-12-10",
+    verificar: true
+  },
+  {
+    id: "eprs-2025-children-deepfakes",
+    autor: "Parlament Europeu, Servei de Recerca (EPRS)",
+    titol: "Children and deepfakes",
+    any: "2025",
+    url: "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/775855/EPRS_BRI(2025)775855_EN.pdf",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "save-the-children-2025",
+    autor: "Save the Children Espanya",
+    titol: "Redes que atrapan",
+    any: "2025",
+    url: "https://www.savethechildren.es/sites/default/files/2025-07/Redes_que_atrapan.pdf",
+    consultat: "2026-12-10",
+    verificar: true
+  },
+  {
+    id: "security-hero-2023",
+    autor: "Security Hero",
+    titol: "2023 State of Deepfakes",
+    any: "2023",
+    url: "https://www.securityhero.io/state-of-deepfakes/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "stopncii",
+    autor: "StopNCII.org (SWGfL)",
+    titol: "StopNCII.org",
+    any: "",
+    url: "https://stopncii.org/",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "thorn-2025",
+    autor: "Thorn",
+    titol: "Deepfake Nudes & Young People",
+    any: "2025",
+    url: "https://info.thorn.org/hubfs/Research/Thorn_DeepfakeNudes&YoungPeople_Mar2025.pdf",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eurlex-rgpd",
+    autor: "Unió Europea (EUR-Lex)",
+    titol: "Reglament (UE) 2016/679, general de protecció de dades (RGPD)",
+    any: "2016",
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eurlex-dsa",
+    autor: "Unió Europea (EUR-Lex)",
+    titol: "Reglament (UE) 2022/2065, de serveis digitals (DSA)",
+    any: "2022",
+    url: "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eurlex-directiva-2024-1385",
+    autor: "Unió Europea (EUR-Lex)",
+    titol: "Directiva (UE) 2024/1385, sobre la lluita contra la violència envers les dones i la violència domèstica",
+    any: "2024",
+    url: "https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eurlex-reglament-ia",
+    autor: "Unió Europea (EUR-Lex)",
+    titol: "Reglament (UE) 2024/1689, d'intel·ligència artificial (AI Act)",
+    any: "2024",
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    consultat: "2026-12-10"
+  },
+  {
+    id: "eurlex-omnibus-ia",
+    autor: "Unió Europea (EUR-Lex)",
+    titol: "Reglament (UE) 2026/1744 (Òmnibus digital sobre IA), que modifica el Reglament d'IA",
+    any: "2026",
+    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+    consultat: "2026-12-10",
+    verificar: true
+  }
+];

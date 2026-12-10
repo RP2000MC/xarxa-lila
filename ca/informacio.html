@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ca" data-arrel="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entendre-ho · Xarxa Lila</title>
+  <meta name="description" content="Què són els deepfakes sexuals, per què són violència de gènere, quin impacte tenen, què diu la llei, mites, prevenció i glossari.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#2c1245">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estil.css">
+  <style>
+    /* Només aquesta pàgina: l'índex va a dalt en mòbil i passa a la columna dreta (enganxós) en pantalla ampla. */
+    .pagina-info > .columna-lateral { position: static; }
+    @media (min-width: 60rem) {
+      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
+      .pagina-info > .cos-info { grid-column: 1; grid-row: 1; }
+    }
+    .cos-info > section + section { border-top: 1px solid var(--linia); margin-top: 2.5rem; }
+  </style>
+  <script src="dades/lloc.js" defer></script>
+  <script src="dades/recursos.js" defer></script>
+  <script src="dades/faq.js" defer></script>
+  <script src="dades/lleis.js" defer></script>
+  <script src="dades/xifres.js" defer></script>
+  <script src="dades/fonts.js" defer></script>
+  <script src="dades/mites.js" defer></script>
+  <script src="dades/glossari.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/comu.js" defer></script>
+  <script src="../js/pinta.js" defer></script>
+</head>
+<body data-pagina="informacio" data-avis-contingut>
+  <main id="contingut" tabindex="-1">
+    <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <span class="etiqueta">Entendre-ho</span>
+        <h1 id="titol-pagina">Entendre els deepfakes sexuals</h1>
+        <p>Què són, per què són violència de gènere, com afecten les víctimes i què diu la llei. Informació clara per saber-ne més, explicar-ho o acompanyar algú.</p>
+      </div>
+    </section>
+
+    <div class="seccio">
+      <div class="contenidor dues-columnes pagina-info">
+
+        <aside class="columna-lateral" aria-label="Índex i ajuda ràpida">
+          <nav class="caixa caixa--lila index-pagina" aria-labelledby="titol-index">
+            <h2 id="titol-index" style="font-size:1.15rem;margin-top:0">En aquesta pàgina</h2>
+            <ol>
+              <li><a href="#que-son">Què són els deepfakes sexuals</a></li>
+              <li><a href="#dades">Dades i abast</a></li>
+              <li><a href="#violencia-de-genere">Per què és violència de gènere</a></li>
+              <li><a href="#impacte">L'impacte en les víctimes</a></li>
+              <li><a href="#llei">Què diu la llei</a></li>
+              <li><a href="#mites">Mites i realitats</a></li>
+              <li><a href="#reconeixer">Com reconèixer un deepfake</a></li>
+              <li><a href="#prevencio">Prevenció i seguretat digital</a></li>
+              <li><a href="#glossari">Glossari</a></li>
+              <li><a href="#faq">Preguntes freqüents</a></li>
+              <li><a href="#fonts">Fonts</a></li>
+            </ol>
+          </nav>
+          <div class="caixa marge-dalt">
+            <h2 style="font-size:1.1rem;margin-top:0">Necessites ajuda ara?</h2>
+            <p class="petit">Si t'ha passat a tu: <a href="victimes.html">què fer pas a pas</a>.<br>
+              Si t'ha arribat una imatge d'una altra persona: <a href="testimonis.html">com actuar</a>.</p>
+            <p class="petit sense-marge">Si et sents en perill, truca al <a href="tel:112"><strong>112</strong></a>.</p>
+          </div>
+        </aside>
+
+        <div class="cos-info">
+
+          <!-- 1. Què són -->
+          <section id="que-son" aria-labelledby="titol-que-son">
+            <h2 id="titol-que-son" style="margin-top:0">Què són els deepfakes sexuals</h2>
+            <p>Un <strong>deepfake sexual</strong> és una imatge o un vídeo creat o manipulat amb intel·ligència artificial que mostra una <strong>persona real</strong> nua o en una situació sexual que <strong>no ha passat mai</strong>, i sense el seu consentiment.</p>
+            <ul>
+              <li><strong>Es fan a partir de fotos normals:</strong> una foto de perfil, una d'un viatge o d'una festa. No cal que la persona hagi fet mai cap foto íntima.</li>
+              <li><strong>Hi ha aplicacions i webs de «despullar»</strong> (en anglès, <i lang="en">nudify</i>) que ho fan en pocs segons. Que sigui fàcil no ho fa menys greu.</li>
+              <li><strong>També se'n diu</strong> imatges íntimes sintètiques o falses, o contingut íntim no consentit. És una forma de violència sexual digital.</li>
+              <li><strong>No és una broma ni «només un muntatge»:</strong> fa servir la imatge i la identitat d'algú sense permís.</li>
+            </ul>
+            <div class="caixa caixa--lila">
+              <p class="sense-marge"><strong>És fals, però el mal és real.</strong> Encara que la imatge sigui inventada, la persona que hi surt és real, i també ho són la vergonya, la por i les conseqüències que pateix.</p>
+            </div>
+            <p class="petit marge-dalt">Aquí no expliquem com es fan ni donem noms d'eines: només el que necessites per entendre-ho i protegir-te'n.</p>
+          </section>
+
+          <!-- 2. Dades -->
+          <section id="dades" aria-labelledby="titol-dades">
+            <h2 id="titol-dades">Dades i abast</h2>
+            <p>Les xifres d'aquest apartat surten d'estudis i informes publicats. Cada dada indica la font i l'any, i enllaça a l'original perquè la puguis comprovar.</p>
+            <ul data-pinta="xifres"></ul>
+            <div class="caixa caixa--sol marge-dalt" role="note">
+              <p class="sense-marge"><strong>Les dades es queden curtes.</strong> Moltes víctimes no ho expliquen ni ho denuncien (per vergonya, per por o perquè no saben que poden denunciar-ho), moltes plataformes no publiquen xifres i la tecnologia canvia més de pressa que els estudis. Per això és molt probable que el problema sigui més gran del que diuen els números.</p>
+            </div>
+          </section>
+
+          <!-- 3. Violència de gènere -->
+          <section id="violencia-de-genere" aria-labelledby="titol-violencia">
+            <h2 id="titol-violencia">Per què és violència de gènere</h2>
+            <p>Els deepfakes sexuals no afecten tothom per igual. La immensa majoria d'aquest contingut mostra <strong>dones i noies</strong>, i moltes de les aplicacions estan pensades directament per «despullar» cossos de dona. No és casualitat: reprodueix la mateixa desigualtat que hi ha darrere de la resta de violències masclistes.</p>
+
+            <h3>Qui ho pateix més</h3>
+            <ul>
+              <li><strong>Dones i noies</strong> de totes les edats.</li>
+              <li><strong>Adolescents</strong>, sovint a partir de fotos de xarxes socials i dins del mateix grup de classe.</li>
+              <li><strong>Persones LGTBI</strong>, especialment dones lesbianes, bisexuals i persones trans.</li>
+              <li><strong>Dones amb presència pública:</strong> periodistes, polítiques, activistes, creadores de contingut, esportistes o professores.</li>
+            </ul>
+
+            <h3>Per a què es fan servir</h3>
+            <ul>
+              <li><strong>Humiliar i avergonyir</strong> la persona davant de la gent que coneix.</li>
+              <li><strong>Controlar o castigar</strong>, per exemple per part d'una exparella o d'algú que se sent rebutjat.</li>
+              <li><strong>Silenciar:</strong> fer que una dona deixi de parlar en públic, d'opinar o de participar.</li>
+              <li><strong>Fer xantatge (sextorsió):</strong> amenaçar de difondre-ho si no pagues o no envies més imatges.</li>
+              <li><strong>«Fer gràcia» al grup:</strong> el que alguns anomenen broma és violència, i quan es comparteix en grup es normalitza.</li>
+            </ul>
+
+            <h3>Part d'un mateix continu</h3>
+            <p>Els deepfakes sexuals formen part del <strong>continu de la violència sexual</strong>: el mateix fil que uneix els comentaris sexuals no desitjats, la difusió d'imatges íntimes reals sense permís i les agressions. En tots els casos, algú decideix sobre el cos i la sexualitat d'una altra persona <strong>sense el seu consentiment</strong>. Que passi en una pantalla no ho fa menys real.</p>
+
+            <h3>Una mirada interseccional</h3>
+            <p>No totes les persones ho viuen igual. Ser migrant o racialitzada, tenir una discapacitat, ser LGTBI, menor d'edat o tenir pocs recursos pot fer que l'impacte sigui més gran i que costi més demanar ajuda: por de no ser creguda, estereotips que hipersexualitzen certs cossos, risc que algú et faci <i lang="en">outing</i>, o tràmits i serveis que no s'adapten a la teva situació o a la teva llengua. El suport ha de ser accessible per a tothom.</p>
+          </section>
+
+          <!-- 4. Impacte -->
+          <section id="impacte" aria-labelledby="titol-impacte">
+            <h2 id="titol-impacte">L'impacte en les víctimes</h2>
+            <p>Que la imatge sigui falsa no treu que les conseqüències siguin reals. Cada persona ho viu a la seva manera, però és habitual sentir alguna d'aquestes coses:</p>
+            <div class="graella graella--2">
+              <div class="caixa">
+                <h3 style="margin-top:0">Com et sents</h3>
+                <p class="sense-marge">Angoixa, por, vergonya, ràbia, problemes per dormir. La sensació d'haver perdut el control sobre el teu cos i la teva imatge, i de vigilar constantment si torna a aparèixer.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">Amb la gent</h3>
+                <p class="sense-marge">Rumors, por que ho vegi la família o les amistats, desconfiança cap a la gent del voltant, ganes d'aïllar-te o de deixar les xarxes.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">Als estudis i a la feina</h3>
+                <p class="sense-marge">No voler anar a classe o a la feina, que et costi concentrar-te, plantejar-te canviar de centre, patir per la teva reputació professional o deixar de participar en espais públics.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">A internet</h3>
+                <p class="sense-marge">La incertesa de no saber qui ho ha vist ni on és, i la por que torni a sortir encara que ja s'hagi retirat.</p>
+              </div>
+            </div>
+            <div class="caixa caixa--lila marge-dalt">
+              <p><strong>Si et passa, tot el que sents té sentit.</strong> No exageres i no ets tu qui ha fet res malament. No has de «demostrar» que és fals per merèixer ajuda i ser creguda.</p>
+              <p class="sense-marge">Pots trobar acompanyament a <a href="victimes.html">«Si t'ha passat a tu»</a>. Si tens pensaments de fer-te mal, truca al <a href="tel:112"><strong>112</strong></a> ara mateix.</p>
+            </div>
+          </section>
+
+          <!-- 5. Llei -->
+          <section id="llei" aria-labelledby="titol-llei">
+            <h2 id="titol-llei">Què diu la llei</h2>
+            <div class="caixa caixa--sol" role="note">
+              <p class="sense-marge"><strong>Aquest apartat s'ha de verificar amb la legislació vigent abans de publicar-lo. No és assessorament legal.</strong></p>
+            </div>
+            <p class="marge-dalt">En paraules planeres, i a grans trets:</p>
+            <ul>
+              <li><strong>Codi Penal:</strong> difondre imatges íntimes d'una persona sense el seu consentiment pot ser delicte, i també ho pot ser reenviar-les quan te les han fet arribar: la responsabilitat no és només de qui les crea. Segons el cas, els deepfakes sexuals poden encaixar en altres delictes, com els delictes contra la integritat moral, les amenaces o les coaccions. Com que moltes d'aquestes normes no es van pensar per a imatges creades amb IA, hi ha propostes per recollir-les de manera explícita (en trobaràs l'estat més avall).</li>
+              <li><strong>Si la víctima és menor d'edat</strong>, és encara més greu: les imatges sexuals falses de menors es poden considerar material d'abús sexual infantil.</li>
+              <li><strong>Llei orgànica de garantia integral de la llibertat sexual (LO 10/2022):</strong> reconeix les violències sexuals que passen en l'entorn digital i el dret de les víctimes a atenció, acompanyament i reparació.</li>
+              <li><strong>Normativa catalana sobre violència masclista:</strong> reconeix la violència digital com una forma de violència masclista i el dret a ser atesa pels serveis especialitzats.</li>
+              <li><strong>Protecció de dades (RGPD):</strong> la teva imatge és una dada personal. Tens dret a demanar que s'esborri (dret de supressió), i l'autoritat de protecció de dades pot actuar perquè es retiri.</li>
+              <li><strong>Reglament de serveis digitals (DSA):</strong> les plataformes han de tenir maneres senzilles de denunciar contingut il·legal i han d'actuar-hi amb diligència.</li>
+              <li><strong>Reglament d'intel·ligència artificial (AI Act):</strong> obliga a avisar que un contingut realista ha estat generat o manipulat amb IA. Etiquetar-lo com a fals <strong>no el fa legal</strong> si vulnera els drets d'algú.</li>
+            </ul>
+            <p>A continuació tens les normes concretes, amb un resum, el seu estat i l'enllaç al text oficial. Si vols denunciar, a <a href="victimes.html">«Si t'ha passat a tu»</a> t'expliquem com fer-ho.</p>
+
+            <h3 id="llei-espanya">Espanya</h3>
+            <div data-pinta="lleis" data-ambit="Espanya"></div>
+
+            <h3 id="llei-catalunya">Catalunya</h3>
+            <div data-pinta="lleis" data-ambit="Catalunya"></div>
+
+            <h3 id="llei-ue">Unió Europea</h3>
+            <div data-pinta="lleis" data-ambit="UE"></div>
+          </section>
+
+          <!-- 6. Mites -->
+          <section id="mites" aria-labelledby="titol-mites">
+            <h2 id="titol-mites">Mites i realitats</h2>
+            <p>Hi ha idees molt esteses que fan que les víctimes se sentin culpables o que la gent no s'ho prengui seriosament. Aquí en desmuntem algunes.</p>
+            <ul data-pinta="mites"></ul>
+          </section>
+
+          <!-- 7. Reconèixer -->
+          <section id="reconeixer" aria-labelledby="titol-reconeixer">
+            <h2 id="titol-reconeixer">Com reconèixer un deepfake</h2>
+            <div class="caixa caixa--lila">
+              <p><strong>Abans de res:</strong> cada cop és més difícil distingir-los a simple vista, i fins i tot les persones expertes s'equivoquen.</p>
+              <ul class="sense-marge">
+                <li><strong>Detectar-ho no és feina de la víctima.</strong> No has de demostrar res a ningú.</li>
+                <li><strong>Un deepfake molt convincent continua sent fals</strong>, i continua sent abús.</li>
+                <li>Si una persona et diu que una imatge on surt és falsa, <strong>creu-la</strong>.</li>
+              </ul>
+            </div>
+
+            <h3>Senyals a la imatge o al vídeo</h3>
+            <ul>
+              <li><strong>Pell:</strong> massa llisa o amb aspecte de plàstic, o amb canvis bruscos de textura o de to (per exemple, al coll o a les espatlles).</li>
+              <li><strong>Mans i dits:</strong> dits de més o de menys, o formes estranyes.</li>
+              <li><strong>Joies, ulleres i tirants:</strong> que desapareixen a mitges, es fonen amb la pell o no fan parella.</li>
+              <li><strong>Cabell:</strong> vores borroses o barrejades amb el fons.</li>
+              <li><strong>Llum i ombres:</strong> la llum de la cara no coincideix amb la del cos o la de l'entorn.</li>
+              <li><strong>Fons:</strong> línies tortes, objectes deformats o sense sentit.</li>
+              <li><strong>Proporcions:</strong> el cap no encaixa amb el cos, o el cos té mides estranyes.</li>
+              <li><strong>En vídeo:</strong> parpelleig poc natural, una boca que no va amb el so o vores de la cara que «tremolen».</li>
+            </ul>
+
+            <h3>Senyals en el context</h3>
+            <ul>
+              <li>Ho comparteix un <strong>compte nou</strong>, anònim o sense historial.</li>
+              <li><strong>No hi ha cap original</strong> ni cap font clara.</li>
+              <li><strong>Apareix de cop</strong> en un grup o un xat, sovint amb burles.</li>
+              <li>Va acompanyat d'<strong>amenaces o peticions</strong> (diners, més imatges, silenci).</li>
+            </ul>
+
+            <div class="caixa caixa--avis marge-dalt" role="note" aria-labelledby="titol-no-investiguis">
+              <h3 id="titol-no-investiguis">No ho «investiguis» difonent-ho</h3>
+              <p class="sense-marge">No el reenviïs per preguntar si és fals, no el pengis en fòrums ni en webs o «detectors» desconeguts i no el comentis en grups. Cada còpia multiplica el mal. Si l'has rebut, mira <a href="testimonis.html">què pots fer</a>.</p>
+            </div>
+          </section>
+
+          <!-- 8. Prevenció -->
+          <section id="prevencio" aria-labelledby="titol-prevencio">
+            <h2 id="titol-prevencio">Prevenció i seguretat digital</h2>
+            <div class="caixa caixa--regla">
+              <p class="sense-marge" style="font-size:1.15rem;font-weight:700">La responsabilitat és de qui ho fa. Aquests consells són opcionals i no et fan culpable si et passa.</p>
+            </div>
+
+            <h3>El que ha de canviar: la societat</h3>
+            <ul>
+              <li><strong>Educació en consentiment i respecte digital</strong> a escoles i instituts, des de ben aviat: el consentiment també s'aplica a les imatges.</li>
+              <li><strong>Famílies que en parlen</strong> sense alarmisme, perquè els i les adolescents sàpiguen que poden demanar ajuda sense por de rebre retrets.</li>
+              <li><strong>Plataformes responsables:</strong> retirar el contingut de pressa, facilitar les denúncies, no promocionar aplicacions de «despullar» i col·laborar amb la justícia.</li>
+              <li><strong>Centres educatius i llocs de treball amb protocols</strong> clars per actuar i protegir la víctima.</li>
+              <li><strong>Testimonis que no callen:</strong> qui rep un deepfake pot aturar-lo: no el reenviïs, denuncia'l a la plataforma i dona suport a la persona afectada. <a href="testimonis.html">Com fer-ho</a>.</li>
+            </ul>
+
+            <h3>Consells opcionals per a tu</h3>
+            <ul>
+              <li><strong>Revisa la privacitat</strong> dels teus perfils: qui pot veure les fotos, qui t'hi pot etiquetar i qui et pot escriure.</li>
+              <li><strong>Decideix qui veu les teves fotos:</strong> compte privat, llistes d'amistats properes. No vol dir deixar de publicar, sinó triar amb qui ho comparteixes.</li>
+              <li><strong>Activa la verificació en dos passos</strong> a les xarxes i al correu, perquè ningú hi pugui entrar i agafar-te fotos privades.</li>
+              <li><strong>Posa alertes amb el teu nom</strong> en un cercador i, de tant en tant, fes una cerca inversa d'imatges amb les teves fotos públiques per saber on apareixen.</li>
+              <li><strong>Coneix els recursos abans de necessitar-los:</strong> on denunciar i com bloquejar la difusió. Ho tens a <a href="victimes.html">«Si t'ha passat a tu»</a>.</li>
+              <li><strong>Parla'n amb gent de confiança</strong>, perquè sàpiguen que poden comptar amb tu, i tu amb aquestes persones.</li>
+            </ul>
+
+            <h3>Material educatiu</h3>
+            <p>Guies i materials per treballar-ho a classe, a casa o en grups.</p>
+            <div data-pinta="recursos" data-categoria="educacio" data-graella></div>
+          </section>
+
+          <!-- 9. Glossari -->
+          <section id="glossari" aria-labelledby="titol-glossari">
+            <h2 id="titol-glossari">Glossari</h2>
+            <p>Les paraules que surten més sovint quan es parla d'aquest tema, explicades de manera senzilla.</p>
+            <div data-pinta="glossari"></div>
+          </section>
+
+          <!-- 10. FAQ -->
+          <section id="faq" aria-labelledby="titol-faq">
+            <h2 id="titol-faq">Preguntes freqüents</h2>
+            <div data-pinta="faq" data-grup="informacio"></div>
+          </section>
+
+          <!-- 11. Fonts -->
+          <section id="fonts" aria-labelledby="titol-fonts">
+            <h2 id="titol-fonts">Fonts</h2>
+            <p>Aquesta pàgina es basa en les fonts següents. Les xifres i les normes concretes indiquen d'on surten, i aquí tens la llista completa de fonts amb la data de consulta. Si trobes alguna dada desactualitzada o una font que hi falta, <a href="comparteix.html">fes-nos-ho saber</a>.</p>
+            <ol data-pinta="fonts"></ol>
+            <p class="petit">Última revisió del contingut: <span class="placeholder">[DATA_REVISIÓ]</span></p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

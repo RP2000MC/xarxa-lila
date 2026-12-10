@@ -1,0 +1,64 @@
+/* ==========================================================================
+   CONFIGURACIÓN GENERAL DEL SITIO
+   --------------------------------------------------------------------------
+   Cualquier persona puede editar este archivo, sin saber programar.
+   Normas: cambia solo el texto que está entre "comillas". No borres las
+   comas del final de línea ni las llaves { } ni los corchetes [ ].
+   Todo lo que va entre [CORCHETES] es un espacio reservado: hay que
+   rellenarlo o verificarlo antes de publicar la web.
+   ========================================================================== */
+window.DADES = window.DADES || {};
+
+DADES.lloc = {
+  nom: "Xarxa Lila",
+  lema: "Apoyo frente a los deepfakes sexuales",
+
+  // Correo de contacto que aparece en el pie de página (y adonde llegan los recursos enviados)
+  correuContacte: "[web-email@gmail.com]",
+
+  // Fecha de la última revisión del contenido (AAAA-MM-DD). Cámbiala cada vez que actualicéis la web.
+  darreraActualitzacio: "2026-12-10",
+
+  // Proyecto universitario (aparece en el pie)
+  projecte: "Proyecto universitario: [ASIGNATURA], [UNIVERSIDAD], curso 2026-27",
+
+  // Web neutra a la que lleva el botón «Salida rápida» (y la tecla Esc).
+  // Tiene que ser una web que no llame la atención: el tiempo, noticias, cocina…
+  sortidaRapidaUrl: "https://www.aemet.es/es/portada",
+
+  // Números que aparecen siempre en la franja de arriba del todo (los detalles están en dades/contactes.js)
+  numerosCapcalera: [
+    { numero: "112", text: "Emergencias" },
+    { numero: "016", text: "Violencia machista" },
+    { numero: "017", text: "Ayuda en ciberseguridad" }
+  ],
+
+  // Foro o comunidad de apoyo moderada (ya existente, no es nuestra)
+  forum: {
+    nom: "[NOMBRE DE LA COMUNIDAD DE APOYO MODERADA]",
+    url: "[URL_FORO_MODERADO]",
+    descripcio: "[Quién la gestiona y quién la modera. Verificadlo antes de publicar.]"
+  },
+
+  // Servicio de apoyo de la universidad
+  serveiUniversitat: {
+    nom: "Unidad de Igualdad de la Universitat de Barcelona (UB)",
+    telefon: "934 031 382",
+    correu: "igualtat@ub.edu",
+    url: "https://web.ub.edu/ca/web/igualtat/protocol",
+    descripcio: "Si estudias en la UB, la Unidad de Igualdad te escucha de forma confidencial y puede activar el protocolo contra las violencias machistas y LGTBIQ+fóbicas (aprobado el 21-10-2025), que incluye expresamente la violencia digital. También puede ayudarte a pedir adaptaciones académicas. Teléfono del protocolo: 690 052 987. Dirección: c/ Balmes 7, Barcelona. También hay un buzón en línea en la web. El horario de atención no está publicado. [VERIFICAR]"
+  },
+
+  // Formulario «Comparte un recurso». Ved README.md, apartado «Formulari → Gmail».
+  formulari: {
+    // "apps-script"  → recomendado: guarda el archivo en Google Drive y os envía un correo (acepta archivos)
+    // "web3forms"    → alternativa sencilla (el plan gratuito NO acepta archivos: solo se envían los textos)
+    servei: "apps-script",
+    urlAppsScript: "[URL_APPS_SCRIPT]",
+    clauWeb3forms: "[CLAU_WEB3FORMS]",
+    midaMaximaMB: 10
+  },
+
+  // Los idiomas del selector se configuran en js/i18n.js (XL_IDIOMES).
+  _fi: true
+};

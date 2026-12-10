@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es" data-arrel="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparte un recurso · Xarxa Lila</title>
+  <meta name="description" content="Propón enlaces, documentos, infografías u organizaciones útiles. El equipo los revisa antes de publicarlos.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#2c1245">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estil.css">
+  <script src="dades/lloc.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/comu.js" defer></script>
+  <script src="../js/comparteix.js" defer></script>
+</head>
+<body data-pagina="comparteix">
+  <main id="contingut" tabindex="-1">
+    <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <span class="etiqueta">Comparte un recurso</span>
+        <h1 id="titol-pagina">Ayúdanos a hacer crecer la red</h1>
+        <p>¿Conoces una guía, una organización, un estudio o una infografía que pueda ayudar a alguien? Envíalo. El equipo lo revisará entre iguales antes de publicarlo.</p>
+      </div>
+    </section>
+
+    <section class="seccio" aria-labelledby="titol-form">
+      <div class="contenidor dues-columnes">
+        <div>
+          <div class="caixa caixa--avis" role="note" aria-labelledby="titol-avis-imatges">
+            <h2 id="titol-avis-imatges" style="font-size:1.35rem">No subas nunca imágenes íntimas ni deepfakes</h2>
+            <p><strong>Ni tuyas ni de nadie más.</strong> Aquí solo aceptamos documentos e infografías (PDF, PNG o JPG). Si te está pasando a ti, ve a <a href="victimes.html">«Si te ha pasado a ti»</a>: te explicamos cómo guardar pruebas y dónde denunciarlo de forma segura.</p>
+            <p class="sense-marge">Si alguien sube contenido íntimo, lo borraremos sin abrirlo ni compartirlo, y si aparece una persona menor de edad lo comunicaremos a la policía.</p>
+          </div>
+
+          <h2 id="titol-form">Envía un recurso</h2>
+          <p class="petit">Los campos marcados como «opcional» los puedes dejar en blanco. Hace falta un enlace o un archivo.</p>
+
+          <form id="form-recurs" class="formulari" novalidate autocomplete="off">
+            <div class="camp">
+              <label for="tipus">Tipo de recurso</label>
+              <select id="tipus" name="tipus">
+                <option value="enllac">Enlace a una web o artículo</option>
+                <option value="document">Documento (PDF)</option>
+                <option value="infografia">Infografía (PDF, PNG o JPG)</option>
+                <option value="organitzacio">Organización o servicio de ayuda</option>
+              </select>
+            </div>
+
+            <div class="camp">
+              <label for="url">Enlace <span class="opcional">(si no adjuntas ningún archivo)</span></label>
+              <input type="url" id="url" name="url" inputmode="url" placeholder="https://…" spellcheck="false">
+            </div>
+
+            <div class="camp">
+              <label for="descripcio">Descripción breve</label>
+              <p class="ajuda" id="ajuda-descripcio">Qué es, quién lo publica y por qué crees que es útil. Máximo 1.000 caracteres.</p>
+              <textarea id="descripcio" name="descripcio" maxlength="1000" aria-describedby="ajuda-descripcio" required></textarea>
+            </div>
+
+            <div class="camp">
+              <label for="seccio">¿Dónde crees que encaja?</label>
+              <select id="seccio" name="seccio">
+                <option value="victimes">Si te ha pasado a ti (víctimas)</option>
+                <option value="testimonis">Si lo has recibido (testigos)</option>
+                <option value="informacio">Entenderlo (información)</option>
+                <option value="infografies">Galería de infografías</option>
+                <option value="no-ho-se">No lo sé</option>
+              </select>
+            </div>
+
+            <div class="camp">
+              <label for="fitxer">Archivo <span class="opcional">(opcional; PDF, PNG o JPG, máximo 10 MB)</span></label>
+              <p class="ajuda" id="ajuda-fitxer">Solo documentos e infografías. Las imágenes (PNG/JPG) solo se aceptan si son infografías.</p>
+              <input type="file" id="fitxer" name="fitxer" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="ajuda-fitxer">
+            </div>
+
+            <fieldset>
+              <legend>Tus datos <span class="opcional">(opcionales)</span></legend>
+              <div class="camp">
+                <label for="nom">Nombre o alias <span class="opcional">(opcional)</span></label>
+                <input type="text" id="nom" name="nom" maxlength="120" autocomplete="off">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="correu">Correo <span class="opcional">(opcional, solo para decirte si lo hemos publicado)</span></label>
+                <input type="email" id="correu" name="correu" maxlength="200" autocomplete="off" spellcheck="false">
+              </div>
+            </fieldset>
+
+            <!-- Campo trampa antispam: invisible para las personas; si se rellena, no se envía nada. -->
+            <div class="mel" aria-hidden="true">
+              <label for="web">No rellenes este campo</label>
+              <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="camp">
+              <label class="opcio" for="no-intimes"><input type="checkbox" id="no-intimes" name="no-intimes" required>
+                <span>Confirmo que lo que envío <strong>no contiene imágenes íntimas ni deepfakes</strong> de nadie.</span></label>
+            </div>
+            <div class="camp">
+              <label class="opcio" for="consentiment"><input type="checkbox" id="consentiment" name="consentiment" required>
+                <span>Acepto que el equipo del proyecto reciba estos datos para revisar el recurso y, si se aprueba, publicarlo. No les daremos ningún otro uso y los borraremos cuando termine el proyecto.</span></label>
+            </div>
+
+            <div class="botons">
+              <button type="submit" class="boto">Envía el recurso</button>
+            </div>
+            <div id="estat-recurs" class="estat-formulari" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="columna-lateral" aria-labelledby="titol-revisio">
+          <div class="caixa caixa--lila">
+            <h2 id="titol-revisio" style="font-size:1.3rem;margin-top:0">Cómo revisamos los recursos</h2>
+            <ol>
+              <li>Nos llega tu envío (no se publica nada automáticamente).</li>
+              <li>Dos personas del equipo lo revisan por separado: fuente fiable, información actual, tono respetuoso con las víctimas y nada que ponga en riesgo a nadie.</li>
+              <li>Si las dos están de acuerdo, lo añadimos a la sección que corresponde e indicamos la fuente y la fecha.</li>
+            </ol>
+            <p class="petit">No publicamos herramientas ni instrucciones para crear deepfakes, ni contenidos que culpabilicen a las víctimas.</p>
+          </div>
+          <div class="caixa marge-dalt">
+            <h2 style="font-size:1.1rem;margin-top:0">Privacidad</h2>
+            <p class="petit sense-marge">Puedes enviarlo de forma anónima. Si nos dejas tu correo, solo lo usaremos para responderte.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

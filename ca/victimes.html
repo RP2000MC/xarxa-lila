@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ca" data-arrel="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Si t'ha passat a tu · Xarxa Lila</title>
+  <meta name="description" content="Què fer si algú ha creat o difós una imatge íntima falsa teva: guardar proves, demanar-ne la retirada, denunciar-ho i trobar suport. Pas a pas i al teu ritme.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#2c1245">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estil.css">
+  <script src="dades/lloc.js" defer></script>
+  <script src="dades/contactes.js" defer></script>
+  <script src="dades/recursos.js" defer></script>
+  <script src="dades/faq.js" defer></script>
+  <script src="dades/fulletons.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/comu.js" defer></script>
+  <script src="../js/pinta.js" defer></script>
+  <script src="../js/fulleto-pdf.js" defer></script>
+</head>
+<body data-pagina="victimes" data-avis-contingut>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Aquesta pàgina funciona millor amb JavaScript activat. Telèfons: <strong>112</strong> (emergències),
+      <strong>016</strong> (violència masclista), <strong>017</strong> (ajuda en ciberseguretat).
+    </p>
+  </noscript>
+
+  <main id="contingut" tabindex="-1">
+
+    <!-- 1. Capçalera de la pàgina -->
+    <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <span class="etiqueta">Si t'ha passat a tu</span>
+        <h1 id="titol-pagina">Som aquí, al teu costat</h1>
+        <div class="missatge-suport">
+          <p>No estàs sola. No és culpa teva. El que t'han fet és abús, i hi ha maneres de plantar-hi cara.</p>
+        </div>
+        <p class="marge-dalt">Aquí tens què fer, pas a pas i al teu ritme. No cal que ho facis tot avui.</p>
+        <div class="botons marge-dalt">
+          <a class="boto boto--clar" href="#passos">Què faig ara?</a>
+          <a class="boto boto--fantasma" href="#fulleto">Prepara la denúncia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Índex de la pàgina -->
+    <div class="contenidor" style="padding-top:1.5rem">
+      <nav class="caixa caixa--lila" aria-labelledby="titol-index">
+        <div class="index-pagina">
+          <h2 id="titol-index" style="font-size:1.1rem;margin-top:0">En aquesta pàgina</h2>
+          <ol>
+            <li><a href="#comunitat">Una comunitat que t'entén</a></li>
+            <li><a href="#passos">Què fer ara, pas a pas</a></li>
+            <li><a href="#fulleto">Prepara la denúncia</a></li>
+            <li><a href="#telefons">Telèfons i serveis d'ajuda</a></li>
+            <li><a href="#mes-recursos">Més recursos</a></li>
+            <li><a href="#preguntes">Preguntes freqüents</a></li>
+          </ol>
+        </div>
+      </nav>
+    </div>
+
+    <!-- 3. Comunitat -->
+    <section class="seccio" id="comunitat" aria-labelledby="titol-comunitat">
+      <div class="contenidor-text">
+        <h2 id="titol-comunitat">Una comunitat que t'entén</h2>
+        <p>Parlar amb persones que han viscut el mateix pot alleujar molt. No has d'explicar res que no vulguis: de vegades n'hi ha prou amb llegir i saber que no ets l'única.</p>
+        <p>Et recomanem aquesta comunitat, pensada per donar suport entre iguals:</p>
+        <div data-pinta="forum"></div>
+      </div>
+    </section>
+
+    <!-- 4. Passos -->
+    <section class="seccio seccio--suau" id="passos" aria-labelledby="titol-passos">
+      <div class="contenidor-text">
+        <h2 id="titol-passos">Què fer ara, pas a pas</h2>
+        <p class="entradeta">Sis passos, en l'ordre que sol ajudar més. Pots fer-los poc a poc i amb algú de confiança al costat. Marca'ls quan els hagis fet, si et va bé veure com avances.</p>
+
+        <div class="progres" data-progres-de="passos-llista">
+          <div class="progres-barra" aria-hidden="true"><span></span></div>
+          <p><span data-progres-text>0 de 6 passos fets</span><small>Es marca només en aquesta pestanya; no es desa enlloc.</small></p>
+        </div>
+
+        <ol class="passos" id="passos-llista" data-progres>
+
+          <!-- Pas 1 -->
+          <li class="pas" id="pas-1">
+            <h3>Respira</h3>
+            <p>Aquí estàs en un espai segur. El que sents (ràbia, por, vergonya, bloqueig) és una reacció normal davant d'un abús. No has fet res malament.</p>
+            <ul>
+              <li><strong>Si estàs en perill o algú et pot fer mal,</strong> truca al <a href="tel:112"><strong>112</strong></a>.</li>
+              <li><strong>Si et sents desbordada o tens pensaments de fer-te mal,</strong> truca ara al 112 o a una de les <a href="#salut-mental">línies de suport emocional</a>. No ho has de passar sola.</li>
+              <li>Si pots, explica-ho a una persona de confiança perquè t'acompanyi en els passos següents.</li>
+            </ul>
+            <div data-pinta="contactes" data-etiqueta="emergencia"></div>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-1"> Fet<span class="visualment-amagat"> (pas 1: Respira)</span></label>
+          </li>
+
+          <!-- Pas 2 -->
+          <li class="pas" id="pas-2">
+            <h3>Guarda les proves abans de denunciar o demanar que ho retirin</h3>
+            <p>Quan el contingut s'esborra, també es perden les proves. Per això, <strong>primer guarda-ho tot i després demana'n la retirada.</strong></p>
+            <ul class="llista-check">
+              <li><strong>Fes captures de pantalla</strong> on es vegin l'adreça web (URL), la data i l'hora, el nom d'usuari de qui ho ha publicat o enviat i els missatges que l'acompanyen.</li>
+              <li><strong>Copia els enllaços complets</strong> (els que comencen per https://) en un document a part, amb la data en què els has trobat.</li>
+              <li><strong>No esborris les converses</strong> ni els missatges, encara que facin mal. Són proves.</li>
+              <li><strong>Desa'n còpies en un lloc segur</strong>: un llapis USB o un núvol on la persona agressora no tingui accés. Si algú més coneix les teves contrasenyes, canvia-les.</li>
+              <li><strong>Demana ajuda a una persona de confiança</strong> perquè faci les captures per tu. No cal que ho miris tot sola.</li>
+            </ul>
+            <ul class="llista-no">
+              <li><strong>No t'enfrontis a qui ho ha fet</strong> ni li escriguis: pot esborrar les proves o tornar-s'hi.</li>
+              <li><strong>Si et fan xantatge, no paguis ni cedeixis</strong> (diners, més imatges o qualsevol altra cosa). Normalment no atura la difusió. Guarda'n els missatges i denuncia-ho.</li>
+            </ul>
+            <div class="caixa caixa--sol">
+              <p><strong>Si a la imatge apareixes sent menor d'edat</strong>, no n'enviïs còpies a ningú que no sigui la policia, ni tan sols per demanar ajuda. Explica on és el contingut i la policia s'encarregarà de recuperar-lo.</p>
+            </div>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-2"> Fet<span class="visualment-amagat"> (pas 2: Guarda les proves)</span></label>
+          </li>
+
+          <!-- Pas 3 -->
+          <li class="pas" id="pas-3">
+            <h3>Demana que ho retirin</h3>
+            <p>Hi ha tres vies, i les pots fer servir alhora:</p>
+            <ol>
+              <li><strong>Denunciar-ho a la plataforma</strong> on s'ha publicat (xarxa social, app de missatgeria, web).</li>
+              <li><strong>Demanar als cercadors</strong> que deixin de mostrar aquests resultats quan algú busca el teu nom.</li>
+              <li><strong>Bloquejar-ne la difusió i demanar-ne la retirada urgent</strong> amb serveis especialitzats.</li>
+            </ol>
+            <p class="petit">Abans de començar, comprova que ja has <a href="#pas-2">guardat les proves</a>. Una persona de confiança ho pot fer per tu, perquè no hagis de tornar a veure el contingut.</p>
+
+            <h4>1. A les xarxes socials i apps</h4>
+            <p>Fes servir l'opció de denunciar contingut íntim compartit sense consentiment o contingut sexual fals. Si et demanen el motiu, indica que és una imatge íntima falsa teva publicada sense el teu permís.</p>
+            <div data-pinta="recursos" data-categoria="retirada-plataformes" data-graella></div>
+
+            <h4>2. Als cercadors</h4>
+            <p>Encara que una web no ho esborri, pots demanar que no surti als resultats de cerca.</p>
+            <div data-pinta="recursos" data-categoria="retirada-cercadors"></div>
+
+            <h4>3. Bloqueig i retirada urgent</h4>
+            <ul>
+              <li><strong>StopNCII</strong> crea al teu mòbil o ordinador una «empremta digital» de la imatge (un codi anomenat <em>hash</em>). <strong>La imatge no es puja enlloc</strong>: només s'envia aquest codi, i les plataformes adherides el fan servir per detectar-la i bloquejar-la si algú la intenta publicar. És per a persones majors de 18 anys i cal que tinguis la imatge al teu dispositiu.</li>
+              <li><strong>Take It Down</strong> funciona de manera semblant si a la imatge tenies <strong>menys de 18 anys</strong>.</li>
+              <li><strong>El Canal Prioritari de l'Agència Espanyola de Protecció de Dades (AEPD)</strong> permet demanar la retirada urgent de contingut sexual publicat a internet sense consentiment, a Espanya.</li>
+            </ul>
+            <div data-pinta="recursos" data-categoria="bloqueig"></div>
+            <p class="marge-dalt"><strong>Apunta't el número de cas</strong> o guarda el correu de confirmació de cada report. Et farà falta per a la denúncia i per fer-ne el seguiment.</p>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-3"> Fet<span class="visualment-amagat"> (pas 3: Demana que ho retirin)</span></label>
+          </li>
+
+          <!-- Pas 4 -->
+          <li class="pas" id="pas-4">
+            <h3>Denuncia-ho a la policia</h3>
+            <p>Crear o difondre imatges íntimes falses d'algú sense el seu consentiment és violència. Denunciar-ho ajuda a investigar-ho i a aturar-ho, i <strong>no cal que sàpigues qui ho ha fet</strong>.</p>
+            <div data-pinta="recursos" data-categoria="denuncia-policia"></div>
+            <h4>Què pots esperar</h4>
+            <ul>
+              <li>T'escoltaran i escriuran la teva declaració. Et poden fer preguntes: respon el que sàpigues; «no ho sé» també és una resposta vàlida.</li>
+              <li>Pots anar-hi <strong>acompanyada</strong> d'una persona de confiança i demanar que t'atengui personal especialitzat en atenció a la víctima.</li>
+              <li>Porta les proves i, si vols, el <a href="#fulleto">resum dels fets</a> que pots preparar en aquesta pàgina. Així no ho hauràs de recordar tot de memòria.</li>
+              <li>Demana una <strong>còpia de la denúncia</strong> i guarda-la.</li>
+              <li>Si ets menor d'edat, ves-hi amb el pare, la mare, la persona tutora o un adult de confiança.</li>
+            </ul>
+            <p><a class="boto boto--secundari" href="#fulleto">Prepara el resum per a la denúncia</a></p>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-4"> Fet<span class="visualment-amagat"> (pas 4: Denuncia-ho a la policia)</span></label>
+          </li>
+
+          <!-- Pas 5 -->
+          <li class="pas" id="pas-5">
+            <h3>Busca suport</h3>
+            <p>És normal sentir-se esgotada, enfadada, avergonyida o com si no fos real. Totes aquestes emocions són vàlides, i no les has de gestionar sola. Demanar ajuda és una manera de cuidar-te.</p>
+
+            <h4>Suport psicològic</h4>
+            <div data-pinta="recursos" data-categoria="salut-mental"></div>
+
+            <h4>Assessorament legal</h4>
+            <p>Un servei jurídic t'explica les opcions que tens i t'acompanya si decideixes denunciar o anar a judici.</p>
+            <div data-pinta="recursos" data-categoria="ajuda-legal"></div>
+
+            <h4>A la universitat</h4>
+            <div data-pinta="universitat"></div>
+
+            <h4>Persones de confiança</h4>
+            <p>Una amiga, un familiar o una professora poden acompanyar-te a la comissaria, ajudar-te amb les proves o simplement estar amb tu. Tria tu amb qui i quant en vols explicar.</p>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-5"> Fet<span class="visualment-amagat"> (pas 5: Busca suport)</span></label>
+          </li>
+
+          <!-- Pas 6 -->
+          <li class="pas" id="pas-6">
+            <h3>Redueix-ne l'impacte</h3>
+            <ul>
+              <li><strong>Revisa la privadesa de les teves xarxes:</strong> fes el perfil privat, limita qui pot veure i descarregar les teves fotos i qui et pot escriure o etiquetar.</li>
+              <li><strong>Avisa les persones properes abans que els arribi per una altra banda.</strong> Si vols, pots fer servir aquest missatge:</li>
+            </ul>
+            <div class="plantilla">
+              <blockquote id="missatge-avis">Hola. Et vull avisar d'una cosa: algú ha creat i està fent circular imatges íntimes falses meves, fetes amb intel·ligència artificial. No soc jo i no ho he consentit. Si te n'arriba alguna, si us plau, no l'obris ni la reenviïs: digue'm qui te l'ha enviat i on, i denuncia-la a la plataforma. Gràcies per fer pinya amb mi.</blockquote>
+              <button type="button" class="boto boto--secundari" data-copia="missatge-avis">Copia el missatge</button>
+              <span class="petit" role="status" aria-live="polite" style="margin-left:.6rem"></span>
+            </div>
+            <ul class="marge-dalt">
+              <li><strong>Busca el teu nom de tant en tant</strong> als cercadors (també a la cerca d'imatges) i activa les Alertes de Google amb el teu nom per saber si apareix contingut nou. Si et fa mal, demana a algú de confiança que ho faci per tu.</li>
+              <li><strong>Si passa a l'escola, a l'institut, a la universitat o a la feina,</strong> tens dret que el centre o l'empresa actuïn per protegir-te:</li>
+            </ul>
+            <div data-pinta="recursos" data-categoria="escola-feina"></div>
+            <div class="caixa caixa--lila marge-dalt">
+              <p><strong>Recorda:</strong> no et toca a tu evitar-ho. La responsabilitat és de qui crea el contingut i de qui el comparteix, mai de qui hi apareix.</p>
+            </div>
+            <label class="marca-fet"><input type="checkbox" name="fet-pas-6"> Fet<span class="visualment-amagat"> (pas 6: Redueix-ne l'impacte)</span></label>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Fulletó per a la denúncia -->
+    <section class="seccio" id="fulleto" aria-labelledby="titol-fulleto">
+      <div class="contenidor dues-columnes">
+        <div>
+          <h2 id="titol-fulleto" style="margin-top:0">Prepara la denúncia</h2>
+          <p>Omple el que vulguis d'aquest formulari i en sortirà un <strong>resum en PDF</strong> per portar a la comissaria. No és la denúncia oficial (aquesta la recull la policia), però t'ajudarà a explicar-ho sense haver de recordar-ho tot de memòria.</p>
+          <div class="caixa caixa--ok">
+            <p><strong>Tot passa dins del teu navegador.</strong> No s'envia ni es desa res enlloc: quan tanquis la pestanya, el que has escrit desapareix.</p>
+            <p class="petit">Consell: fes-ho en una <strong>finestra privada</strong> i, si comparteixes el dispositiu, esborra el PDF de les baixades quan ja no el necessitis.</p>
+            <p><button type="button" class="boto boto--secundari" data-obre-privadesa>Com no deixar rastre</button></p>
+          </div>
+          <p class="petit marge-dalt">Totes les preguntes són opcionals. Deixa en blanc el que no sàpigues o no vulguis explicar.</p>
+
+          <form data-fulleto data-fulleto-llista="victima" data-fulleto-fitxer="resum-denuncia.pdf" autocomplete="off" class="formulari" novalidate aria-labelledby="titol-fulleto">
+
+            <fieldset>
+              <legend>Què ha passat</legend>
+              <div class="camp">
+                <label for="f-descripcio">Explica-ho amb les teves paraules</label>
+                <p class="ajuda" id="ajuda-descripcio">Què has trobat, com te n'has assabentat i qualsevol cosa que creguis important. No cal que sigui perfecte.</p>
+                <textarea id="f-descripcio" name="descripcio" aria-describedby="ajuda-descripcio"></textarea>
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-tipus">Tipus de contingut</label>
+                <select id="f-tipus" name="tipus">
+                  <option value="">Tria una opció</option>
+                  <option value="imatge">Imatge</option>
+                  <option value="video">Vídeo</option>
+                  <option value="audio">Àudio</option>
+                  <option value="diverses">Diverses coses</option>
+                  <option value="no-ho-se">No ho sé</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Quan</legend>
+              <div class="camp">
+                <label for="f-data-descobert">Data en què te'n vas assabentar</label>
+                <input type="date" id="f-data-descobert" name="data-descobert">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-data-inici">Data aproximada en què va començar <span class="opcional">(si la saps)</span></label>
+                <input type="date" id="f-data-inici" name="data-inici">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-continua">Encara s'està difonent?</label>
+                <select id="f-continua" name="continua">
+                  <option value="">Tria una opció</option>
+                  <option value="si">Sí, encara circula</option>
+                  <option value="no">No, sembla que s'ha aturat</option>
+                  <option value="no-ho-se">No ho sé</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>On s'ha difós</legend>
+              <fieldset data-grup>
+                <legend>Llocs on l'has vist o on t'han dit que circula</legend>
+                <div class="opcions-graella">
+                  <label class="opcio" for="lloc-instagram"><input type="checkbox" id="lloc-instagram" name="lloc" value="instagram"><span>Instagram</span></label>
+                  <label class="opcio" for="lloc-tiktok"><input type="checkbox" id="lloc-tiktok" name="lloc" value="tiktok"><span>TikTok</span></label>
+                  <label class="opcio" for="lloc-x"><input type="checkbox" id="lloc-x" name="lloc" value="x"><span>X (abans Twitter)</span></label>
+                  <label class="opcio" for="lloc-telegram"><input type="checkbox" id="lloc-telegram" name="lloc" value="telegram"><span>Telegram</span></label>
+                  <label class="opcio" for="lloc-whatsapp"><input type="checkbox" id="lloc-whatsapp" name="lloc" value="whatsapp"><span>WhatsApp</span></label>
+                  <label class="opcio" for="lloc-snapchat"><input type="checkbox" id="lloc-snapchat" name="lloc" value="snapchat"><span>Snapchat</span></label>
+                  <label class="opcio" for="lloc-webs-porno"><input type="checkbox" id="lloc-webs-porno" name="lloc" value="webs-pornografiques"><span>Webs pornogràfiques</span></label>
+                  <label class="opcio" for="lloc-grups"><input type="checkbox" id="lloc-grups" name="lloc" value="grups"><span>Grups de classe o de feina</span></label>
+                  <label class="opcio" for="lloc-correu"><input type="checkbox" id="lloc-correu" name="lloc" value="correu"><span>Correu electrònic</span></label>
+                  <label class="opcio" for="lloc-altres"><input type="checkbox" id="lloc-altres" name="lloc" value="altres"><span>Altres</span></label>
+                </div>
+                <div class="camp marge-dalt">
+                  <label for="f-altres-llocs">Altres llocs</label>
+                  <input type="text" id="f-altres-llocs" name="altres-llocs" maxlength="300">
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset>
+              <legend>Enllaços</legend>
+              <div class="camp">
+                <label for="f-enllacos">Adreces web on es pot trobar</label>
+                <p class="ajuda" id="ajuda-enllacos">Una adreça per línia, completa (comença per https://). No cal que les tornis a obrir: copia-les del document on les vas desar al pas 2.</p>
+                <textarea id="f-enllacos" name="enllacos" aria-describedby="ajuda-enllacos" spellcheck="false"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Qui ho ha fet o difós</legend>
+              <div class="camp">
+                <label for="f-perfils">Noms d'usuari o perfils que ho han publicat o enviat</label>
+                <p class="ajuda" id="ajuda-perfils">Escriu-los tal com surten (per exemple, @nom_usuari), un per línia.</p>
+                <textarea id="f-perfils" name="perfils" aria-describedby="ajuda-perfils" spellcheck="false"></textarea>
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-coneixes">Saps qui ho ha fet?</label>
+                <select id="f-coneixes" name="coneixes">
+                  <option value="">Tria una opció</option>
+                  <option value="si">Sí, ho sé</option>
+                  <option value="sospito">Sospito qui pot ser</option>
+                  <option value="no">No ho sé</option>
+                </select>
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-relacio">Relació amb tu <span class="opcional">(opcional; per exemple, company o companya de classe, exparella, persona desconeguda)</span></label>
+                <input type="text" id="f-relacio" name="relacio" maxlength="200">
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Amenaces o xantatge</legend>
+              <div class="camp">
+                <label for="f-amenaces">T'han amenaçat o t'han demanat alguna cosa?</label>
+                <select id="f-amenaces" name="amenaces">
+                  <option value="">Tria una opció</option>
+                  <option value="no">No</option>
+                  <option value="diners">Sí, m'han demanat diners</option>
+                  <option value="imatges">Sí, m'han demanat imatges o altres coses</option>
+                  <option value="difondre">Sí, m'amenacen de difondre-ho més</option>
+                  <option value="altres">Sí, altres amenaces</option>
+                </select>
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-amenaces-detall">Detalls</label>
+                <p class="ajuda" id="ajuda-amenaces">Què et van dir, quan i per quin canal. Si tens captures d'aquests missatges, porta-les.</p>
+                <textarea id="f-amenaces-detall" name="amenaces-detall" aria-describedby="ajuda-amenaces"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Testimonis</legend>
+              <div class="camp">
+                <label for="f-testimonis">Persones que ho han vist o que t'ho han fet arribar</label>
+                <p class="ajuda" id="ajuda-testimonis">Nom i com contactar-hi, si ho saps.</p>
+                <textarea id="f-testimonis" name="testimonis" aria-describedby="ajuda-testimonis"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Proves que tinc</legend>
+              <fieldset data-grup>
+                <legend>Marca el que tens guardat</legend>
+                <div class="opcions-graella">
+                  <label class="opcio" for="prova-captures"><input type="checkbox" id="prova-captures" name="prova" value="captures"><span>Captures amb l'URL i la data</span></label>
+                  <label class="opcio" for="prova-enllacos"><input type="checkbox" id="prova-enllacos" name="prova" value="enllacos"><span>Enllaços desats</span></label>
+                  <label class="opcio" for="prova-converses"><input type="checkbox" id="prova-converses" name="prova" value="converses"><span>Converses guardades</span></label>
+                  <label class="opcio" for="prova-correus"><input type="checkbox" id="prova-correus" name="prova" value="correus"><span>Correus electrònics</span></label>
+                  <label class="opcio" for="prova-reports"><input type="checkbox" id="prova-reports" name="prova" value="reports"><span>Reports a plataformes amb número de cas</span></label>
+                  <label class="opcio" for="prova-altres"><input type="checkbox" id="prova-altres" name="prova" value="altres"><span>Altres proves</span></label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset>
+              <legend>Les meves dades <span class="opcional">(opcional)</span></legend>
+              <p class="ajuda petit" id="ajuda-dades">Només surten al teu PDF, perquè el puguis identificar. No s'envien enlloc. Si no vols, deixa-ho en blanc.</p>
+              <div class="camp marge-dalt">
+                <label for="f-nom">Nom i cognoms <span class="opcional">(opcional)</span></label>
+                <input type="text" id="f-nom" name="nom" maxlength="150" autocomplete="off" aria-describedby="ajuda-dades">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-telefon">Telèfon <span class="opcional">(opcional)</span></label>
+                <input type="tel" id="f-telefon" name="telefon" maxlength="30" autocomplete="off" inputmode="tel" aria-describedby="ajuda-dades">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="f-correu">Correu electrònic <span class="opcional">(opcional)</span></label>
+                <input type="email" id="f-correu" name="correu" maxlength="200" autocomplete="off" spellcheck="false" aria-describedby="ajuda-dades">
+              </div>
+            </fieldset>
+
+            <div class="botons">
+              <button type="button" class="boto" data-accio="pdf">Descarrega el PDF</button>
+              <button type="button" class="boto boto--secundari" data-accio="imprimeix">Imprimeix</button>
+              <button type="button" class="boto boto--secundari" data-accio="esborra">Esborra-ho tot</button>
+            </div>
+            <div data-estat-fulleto aria-live="polite" class="estat-formulari"></div>
+          </form>
+        </div>
+
+        <aside class="columna-lateral" aria-labelledby="titol-portar">
+          <div class="caixa caixa--lila">
+            <h3 id="titol-portar" style="margin-top:0">Què cal portar a la comissaria</h3>
+            <p class="petit">La llista també surt al PDF.</p>
+            <ul class="llista-check">
+              <li>DNI, NIE o passaport.</li>
+              <li>Aquest resum (imprès o al mòbil).</li>
+              <li>Les captures de pantalla on es vegin l'adreça web (URL), la data, l'hora i el nom d'usuari de qui ho ha publicat o enviat.</li>
+              <li>La llista d'enllaços complets on s'ha publicat (copiats, no només captures).</li>
+              <li>Les converses i missatges originals al mòbil, sense esborrar-los.</li>
+              <li>El dispositiu on tens els originals (mòbil, ordinador).</li>
+              <li>Si n'hi ha: el nom i el contacte de testimonis.</li>
+              <li>Si ja ho has denunciat a les plataformes: el número de cas o els correus de resposta.</li>
+              <li>Si ets menor d'edat: anar-hi amb el pare, la mare, la persona tutora o un adult de confiança.</li>
+              <li>Si vols: una persona de confiança que t'acompanyi.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. Telèfons -->
+    <section class="seccio seccio--suau" id="telefons" aria-labelledby="titol-telefons">
+      <div class="contenidor-text">
+        <h2 id="titol-telefons">Telèfons i serveis d'ajuda</h2>
+        <p>Pots trucar-hi encara que no sàpigues què vols fer. T'escoltaran sense jutjar-te.</p>
+        <div data-pinta="contactes" data-etiqueta="victimes"></div>
+      </div>
+    </section>
+
+    <!-- 7. Més recursos -->
+    <section class="seccio" id="mes-recursos" aria-labelledby="titol-mes-recursos">
+      <div class="contenidor">
+        <h2 id="titol-mes-recursos">Més recursos</h2>
+
+        <div class="caixa caixa--lila">
+          <h3 id="titol-drets" style="margin-top:0">Els teus drets <span class="verificar">VERIFICAR AMB LA LLEI VIGENT</span></h3>
+          <p>En poques paraules, com a víctima tens dret a:</p>
+          <ul class="llista-si">
+            <li>Denunciar-ho, encara que no sàpigues qui ho ha fet.</li>
+            <li>Estar acompanyada d'una persona de confiança quan declaris.</li>
+            <li>Rebre una còpia de la denúncia i informació sobre com avança el cas.</li>
+            <li>Assistència jurídica gratuïta com a víctima de violència sexual.</li>
+            <li>Demanar que s'esborri el contingut i que no aparegui als cercadors.</li>
+            <li>Rebre atenció psicològica i social, també si decideixes no denunciar.</li>
+            <li>Que es protegeixi la teva intimitat durant tot el procés.</li>
+          </ul>
+          <p class="sense-marge"><a href="informacio.html#llei">Què diu la llei, amb detall</a></p>
+        </div>
+
+        <h3 class="marge-dalt" id="salut-mental">Salut mental</h3>
+        <p>Si necessites parlar amb algú ara o més endavant:</p>
+        <div data-pinta="contactes" data-etiqueta="salut-mental"></div>
+
+        <h3 class="marge-dalt">Organitzacions que t'hi poden ajudar</h3>
+        <div data-pinta="recursos" data-categoria="organitzacions" data-graella></div>
+      </div>
+    </section>
+
+    <!-- 8. Preguntes freqüents -->
+    <section class="seccio seccio--suau" id="preguntes" aria-labelledby="titol-preguntes">
+      <div class="contenidor-text">
+        <h2 id="titol-preguntes">Preguntes freqüents</h2>
+        <div data-pinta="faq" data-grup="victimes"></div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
