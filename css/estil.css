@@ -397,11 +397,7 @@ main { display: block; }
 
 .passos { list-style: none; margin: 0; padding: 0; counter-reset: pas; display: grid; gap: 1rem; }
 .passos > li + li { margin-top: 0; }
-/* Pantalla ampla: el primer pas a tota l'amplada i la resta de dos en dos */
-@media (min-width: 64rem) {
-  .passos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .passos > li:first-child { grid-column: 1 / -1; }
-}
+/* Tots els passos en una sola columna, cadascun a tota l'amplada (es llegeixen en ordre, un sota l'altre) */
 /* Dins d'un pas ample, el text no passa de l'amplada de lectura */
 .pas > p, .pas-detall-cos > p, .pas-detall-cos > ul, .pas-detall-cos > ol { max-width: var(--amplada-text); }
 /* Llistes de telèfons a dues columnes quan hi caben (secció ampla o pas a tota l'amplada) */
