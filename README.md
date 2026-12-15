@@ -1,6 +1,6 @@
 # Xarxa Lila: a support hub for victims of deepfake nudes
 
-University project. A static website (HTML, CSS and JavaScript, no build step) in **English, Spanish and Catalan** for:
+University project. A static website (HTML, CSS and JavaScript, no build step) in **English, Spanish, Catalan and Basque** for:
 
 - **victims** of deepfake nudes (fake intimate images made with AI),
 - **people who received one** of someone else (bystanders),
@@ -19,16 +19,18 @@ xarxa-lila-web/
 ├── dades/                ← English content (editable data files)
 ├── es/                   ← SPANISH: the same 5 pages + es/dades/
 ├── ca/                   ← CATALAN: the same 5 pages + ca/dades/
+├── eu/                   ← BASQUE (euskara): the same 5 pages + eu/dades/
 ├── css/estil.css         All styles (colours at the top of the file)
+├── fonts/                XL Serif / XL Sans (Source Serif 4 / Source Sans 3, renamed; licence in fonts/OFL.txt)
 ├── js/
-│   ├── i18n.js           Interface text in en/es/ca + the list of languages for the switcher
+│   ├── i18n.js           Interface text in en/es/ca/eu + the list of languages for the switcher
 │   ├── comu.js           Header, footer, language switcher, quick exit (button + Esc), privacy dialog
 │   ├── pinta.js          Renders the data files into the page
 │   ├── fulleto-pdf.js    Builds the PDFs in the browser (no libraries)
 │   └── comparteix.js     Validation and sending of the "Share a resource" form
 ├── img/
 │   ├── logo.svg
-│   └── infografies/      Gallery images (Catalan at the top level, en/ and es/ subfolders)
+│   └── infografies/      Gallery images (Catalan at the top level, en/, es/ and eu/ subfolders)
 ├── apps-script/Codi.gs   Google Apps Script code (form → Google Drive + Gmail)
 └── .nojekyll             Tells GitHub Pages to serve the files as they are
 ```
@@ -42,7 +44,7 @@ Page file names are the same in every language (they were written in Catalan fir
 
 ## 3. Editing the content (no coding needed)
 
-Everything that changes often is in the `dades/` folder of each language (`dades/`, `es/dades/`, `ca/dades/`). Each file explains at the top how to edit it. **When you change a fact (a phone number, a link, a law), change it in all three languages.**
+Everything that changes often is in the `dades/` folder of each language (`dades/`, `es/dades/`, `ca/dades/`, `eu/dades/`). Each file explains at the top how to edit it. **When you change a fact (a phone number, a link, a law), change it in all four languages.**
 
 | File | What's in it |
 |---|---|
@@ -89,7 +91,7 @@ Approved resources sent through the form are added the same way, to the matching
 
 ## 4. "Share a resource" form → your Gmail
 
-The form **needs no server**. Two options; choose one in `dades/lloc.js` → `formulari.servei` (in all three languages).
+The form **needs no server**. Two options; choose one in `dades/lloc.js` → `formulari.servei` (in all four languages).
 
 ### Option A (recommended): Google Apps Script
 
@@ -109,7 +111,7 @@ Accepts files: saves them in a **private** Google Drive folder, emails you, and 
    - Execute as: **Me**.
    - Who has access: **Anyone**. This is needed so the public website can send data to it; nobody can see the folder or the email.
    - **Deploy**, then copy the **Web app URL** (it ends in `/exec`).
-8. Paste it into `formulari.urlAppsScript` in `dades/lloc.js`, `es/dades/lloc.js` and `ca/dades/lloc.js`, and keep `servei: "apps-script"`.
+8. Paste it into `formulari.urlAppsScript` in `dades/lloc.js`, `es/dades/lloc.js`, `ca/dades/lloc.js` and `eu/dades/lloc.js`, and keep `servei: "apps-script"`.
 9. Test it: send a test resource (any PDF) and check that the email arrives and the file is in the folder.
 
 **If you change `Codi.gs` later:** Deploy → Manage deployments → pencil → Version: **New version** → Deploy. The URL stays the same.
@@ -134,7 +136,7 @@ Limits: a free Gmail account can send about 100 emails a day from Apps Script; t
 Nothing that arrives is published automatically. Suggested procedure:
 1. Someone logs the submission in the review spreadsheet (or it's already there if you use `FULL_CALCUL_ID`).
 2. Two people review it separately: reliable source, up-to-date information, respectful tone towards victims, no instructions for making deepfakes and no tool names.
-3. If both agree, it is added to the right data file (in all three languages) and the date is updated.
+3. If both agree, it is added to the right data file (in all four languages) and the date is updated.
 
 ## 5. Publishing it online
 
@@ -154,7 +156,7 @@ All links are relative, so the site works at the root of a domain or inside a su
 
 ## 6. Languages
 
-- English is at the root, Spanish in `es/`, Catalan in `ca/`. The EN · ES · CA switcher in the top strip (and in the footer) takes you to the same page in the other language.
+- English is at the root, Spanish in `es/`, Catalan in `ca/`, Basque in `eu/`. The EN · ES · CA · EU switcher in the top strip (and in the footer) takes you to the same page in the other language.
 - Interface text written by the scripts (header, footer, quick exit, privacy dialog, buttons, PDF texts, form messages) is in `js/i18n.js`.
 - **To add a language** (e.g. French):
   1. Copy the `es/` folder as `fr/` and translate the 5 pages and `fr/dades/`. Set `<html lang="fr" data-arrel="../">`.

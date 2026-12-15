@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="eu" data-arrel="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ulertzeko · Xarxa Lila</title>
+  <meta name="description" content="Zer diren deepfake sexualak, zergatik diren genero-indarkeria, zer eragin duten, zer dioen legeak, mitoak, prebentzioa eta glosarioa.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1f1424">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/xl-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/xl-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/estil.css">
+  <style>
+    /* Orri honetarako bakarrik: aurkibidea goian dago mugikorrean, eta pantaila zabalean eskuineko zutabera pasatzen da (finko geratzen da korritzean). */
+    .pagina-info > .columna-lateral { position: static; }
+    @media (min-width: 60rem) {
+      .pagina-info > .columna-lateral { grid-column: 2; grid-row: 1; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; overscroll-behavior: contain; }
+      .pagina-info > .cos-info { grid-column: 1; grid-row: 1; }
+    }
+    .cos-info > section + section { border-top: 1px solid var(--linia); margin-top: 2.5rem; }
+  </style>
+  <script src="dades/lloc.js" defer></script>
+  <script src="dades/recursos.js" defer></script>
+  <script src="dades/faq.js" defer></script>
+  <script src="dades/lleis.js" defer></script>
+  <script src="dades/xifres.js" defer></script>
+  <script src="dades/fonts.js" defer></script>
+  <script src="dades/mites.js" defer></script>
+  <script src="dades/glossari.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/comu.js" defer></script>
+  <script src="../js/pinta.js" defer></script>
+</head>
+<body data-pagina="informacio" data-avis-contingut>
+  <a class="sortida-rapida" href="https://www.euskalmet.euskadi.eus/hasiera/" data-sortida-rapida aria-label="Irteera azkarra: irten web honetatik oraintxe bertan (Esc teklarekin ere bai)"><span>Irteera azkarra</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Web honek hobeto funtzionatzen du JavaScript aktibatuta dagoenean. Telefonoak: <strong>112</strong> (larrialdiak),
+      <strong>016</strong> (indarkeria matxista), <strong>017</strong> (zibersegurtasunean laguntza).
+      Atalak: <a href="victimes.html">Zuri gertatu bazaizu</a> · <a href="testimonis.html">Jaso baduzu</a> ·
+      <a href="informacio.html">Ulertzeko</a> · <a href="comparteix.html">Partekatu baliabide bat</a>
+    </p>
+  </noscript>
+  <main id="contingut" tabindex="-1">
+    <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <span class="etiqueta">Ulertzeko</span>
+        <h1 id="titol-pagina">Deepfake sexualak ulertzeko</h1>
+        <p>Zer diren, zergatik diren genero-indarkeria, nola eragiten dieten biktimei eta zer dioen legeak. Informazio argia gehiago jakiteko, azaltzeko edo norbaiten ondoan egoteko.</p>
+      </div>
+    </section>
+
+    <div class="seccio">
+      <div class="contenidor dues-columnes pagina-info">
+
+        <aside class="columna-lateral" aria-label="Aurkibidea eta laguntza azkarra">
+          <nav class="caixa caixa--lila index-pagina" aria-labelledby="titol-index">
+            <h2 id="titol-index" style="font-size:1.15rem;margin-top:0">Orri honetan</h2>
+            <ol>
+              <li><a href="#que-son">Zer diren deepfake sexualak</a></li>
+              <li><a href="#dades">Datuak eta hedadura</a></li>
+              <li><a href="#violencia-de-genere">Zergatik den genero-indarkeria</a></li>
+              <li><a href="#impacte">Eragina biktimengan</a></li>
+              <li><a href="#llei">Zer dioen legeak</a></li>
+              <li><a href="#mites">Mitoak eta errealitateak</a></li>
+              <li><a href="#reconeixer">Nola ezagutu deepfake bat</a></li>
+              <li><a href="#prevencio">Prebentzioa eta segurtasun digitala</a></li>
+              <li><a href="#glossari">Glosarioa</a></li>
+              <li><a href="#faq">Ohiko galderak</a></li>
+              <li><a href="#fonts">Iturriak</a></li>
+            </ol>
+          </nav>
+          <div class="caixa marge-dalt">
+            <h2 style="font-size:1.1rem;margin-top:0">Laguntza behar duzu orain?</h2>
+            <p class="petit">Zuri gertatu bazaizu: <a href="victimes.html">zer egin, urratsez urrats</a>.<br>
+              Beste pertsona baten irudi bat iritsi bazaizu: <a href="testimonis.html">nola jokatu</a>.</p>
+            <p class="petit sense-marge">Arriskuan sentitzen bazara, deitu <a href="tel:112"><strong>112</strong></a> zenbakira.</p>
+          </div>
+        </aside>
+
+        <div class="cos-info">
+
+          <!-- 1. Zer diren -->
+          <section id="que-son" aria-labelledby="titol-que-son">
+            <h2 id="titol-que-son" style="margin-top:0">Zer diren deepfake sexualak</h2>
+            <p><strong>Deepfake sexual</strong> bat adimen artifizialarekin sortutako edo manipulatutako irudi edo bideo bat da. <strong>Benetako pertsona</strong> bat erakusten du biluzik edo egoera sexual batean, baina hori <strong>ez da inoiz gertatu</strong>, eta pertsona horren adostasunik gabe egiten da.</p>
+            <ul>
+              <li><strong>Argazki arruntetatik abiatuta egiten dira:</strong> profil-argazki bat, bidaia batekoa edo festa batekoa. Ez da beharrezkoa pertsona horrek inoiz argazki intimorik atera izana.</li>
+              <li><strong>Badaude «biluzteko» aplikazioak eta webguneak</strong> (ingelesez, <i lang="en">nudify</i>), segundo gutxitan egiten dutenak. Erraza izateak ez dio larritasunik kentzen.</li>
+              <li><strong>Beste izen batzuk ere badituzte:</strong> irudi intimo sintetikoak edo faltsuak, edo adostasunik gabeko eduki intimoa. Sexu-indarkeria digitalaren forma bat da.</li>
+              <li><strong>Ez da txantxa bat, ezta «muntaketa bat besterik ez» ere:</strong> norbaiten irudia eta nortasuna erabiltzen ditu, baimenik gabe.</li>
+            </ul>
+            <div class="caixa caixa--lila">
+              <p class="sense-marge"><strong>Faltsua da, baina kaltea benetakoa da.</strong> Irudia asmatua bada ere, agertzen den pertsona benetakoa da. Eta benetakoak dira, halaber, jasaten dituen lotsa, beldurra eta ondorioak.</p>
+            </div>
+            <p class="petit marge-dalt">Hemen ez dugu azaltzen nola egiten diren, eta ez dugu tresnen izenik ematen: ulertzeko eta zure burua babesteko behar duzuna bakarrik.</p>
+          </section>
+
+          <!-- 2. Datuak -->
+          <section id="dades" aria-labelledby="titol-dades">
+            <h2 id="titol-dades">Datuak eta hedadura</h2>
+            <p>Atal honetako datuak argitaratutako ikerketetatik eta txostenetatik datoz. Datu bakoitzak iturria eta urtea adierazten ditu, eta jatorrizkorako esteka dauka, zuk egiaztatu ahal izateko.</p>
+            <ul data-pinta="xifres"></ul>
+            <div class="caixa caixa--sol marge-dalt" role="note">
+              <p class="sense-marge"><strong>Datuek ez dute errealitate osoa islatzen.</strong> Biktima askok ez dute kontatzen edo salatzen (lotsagatik, beldurragatik edo salatu dezaketela ez dakitelako). Plataforma askok ez dute daturik argitaratzen, eta teknologia ikerketak baino azkarrago aldatzen da. Horregatik, oso litekeena da arazoa zenbakiek diotena baino handiagoa izatea.</p>
+            </div>
+          </section>
+
+          <!-- 3. Genero-indarkeria -->
+          <section id="violencia-de-genere" aria-labelledby="titol-violencia">
+            <h2 id="titol-violencia">Zergatik den genero-indarkeria</h2>
+            <p>Deepfake sexualek ez diete guztiei berdin eragiten. Eduki horren gehiengo handiak <strong>emakumeak eta neskak</strong> erakusten ditu, eta aplikazio asko zuzenean emakumeen gorputzak «biluzteko» pentsatuta daude. Ez da kasualitatea: gainerako indarkeria matxisten atzean dagoen desberdintasun bera erreproduzitzen du.</p>
+
+            <h3>Nork jasaten duen gehien</h3>
+            <ul>
+              <li><strong>Emakumeak eta neskak</strong>, adin guztietakoak.</li>
+              <li><strong>Nerabeak</strong>, askotan sare sozialetako argazkietatik abiatuta eta ikasgela bereko taldearen barruan.</li>
+              <li><strong>LGTBI pertsonak</strong>, batez ere emakume lesbianak eta bisexualak, eta pertsona transak.</li>
+              <li><strong>Presentzia publikoa duten emakumeak:</strong> kazetariak, politikariak, aktibistak, eduki-sortzaileak, kirolariak edo irakasleak.</li>
+            </ul>
+
+            <h3>Zertarako erabiltzen diren</h3>
+            <ul>
+              <li><strong>Umiliatzeko eta lotsarazteko</strong>, pertsona hori ezagutzen duen jendearen aurrean.</li>
+              <li><strong>Kontrolatzeko edo zigortzeko</strong>, adibidez bikotekide ohi batek edo baztertuta sentitzen den norbaitek.</li>
+              <li><strong>Isilarazteko:</strong> emakume batek jendaurrean hitz egiteari, iritzia emateari edo parte hartzeari utz diezaion.</li>
+              <li><strong>Xantaia egiteko (sextortsioa):</strong> zabalduko dutela mehatxu egitea, ordaintzen ez baduzu edo irudi gehiago bidaltzen ez badituzu.</li>
+              <li><strong>Taldeari «grazia egiteko»:</strong> batzuek txantxa deitzen diotena indarkeria da, eta taldean partekatzen denean normalizatu egiten da.</li>
+            </ul>
+
+            <h3>Jarraitutasun beraren parte</h3>
+            <p>Deepfake sexualak <strong>sexu-indarkeriaren jarraitutasunaren</strong> parte dira: nahi ez diren iruzkin sexualak, benetako irudi intimoak baimenik gabe zabaltzea eta erasoak lotzen dituen hari bera. Kasu guztietan, norbaitek beste pertsona baten gorputzari eta sexualitateari buruz erabakitzen du, <strong>haren adostasunik gabe</strong>. Pantaila batean gertatzeak ez dio errealtasunik kentzen.</p>
+
+            <h3>Ikuspegi intersekzionala</h3>
+            <p>Pertsona guztiek ez dute berdin bizitzen. Migratzailea edo arrazializatua izateak, desgaitasun bat izateak, LGTBI izateak, adingabea izateak edo baliabide gutxi izateak eragina handitu dezake, eta laguntza eskatzea zailagoa egin dezake: ez sinetsia izateko beldurra, gorputz jakin batzuk hipersexualizatzen dituzten estereotipoak, norbaitek zuri <i lang="en">outing</i>-a egiteko arriskua, edo zure egoerara edo zure hizkuntzara egokitzen ez diren izapideak eta zerbitzuak. Laguntzak guztientzat irisgarria izan behar du.</p>
+          </section>
+
+          <!-- 4. Eragina -->
+          <section id="impacte" aria-labelledby="titol-impacte">
+            <h2 id="titol-impacte">Eragina biktimengan</h2>
+            <p>Irudia faltsua izan arren, ondorioak benetakoak dira. Pertsona bakoitzak bere erara bizitzen du, baina ohikoa da gauza hauetako batzuk sentitzea:</p>
+            <div class="graella graella--2">
+              <div class="caixa">
+                <h3 style="margin-top:0">Nola sentitzen zaren</h3>
+                <p class="sense-marge">Larritasuna, beldurra, lotsa, amorrua, lo egiteko arazoak. Zure gorputzaren eta zure irudiaren gaineko kontrola galdu duzula sentitzea, eta berriro agertu ote den etengabe begiratzen ibiltzea.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">Jendearekin</h3>
+                <p class="sense-marge">Zurrumurruak, familiak edo lagunek ikusiko duten beldurra, zure inguruko jendearekiko mesfidantza, isolatzeko edo sare sozialak uzteko gogoa.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">Ikasketetan eta lanean</h3>
+                <p class="sense-marge">Eskolara edo lanera joan nahi ez izatea, kontzentratzeko zailtasunak, ikastetxez aldatzea pentsatzea, zure ospe profesionalaz kezkatzea edo espazio publikoetan parte hartzeari uztea.</p>
+              </div>
+              <div class="caixa">
+                <h3 style="margin-top:0">Interneten</h3>
+                <p class="sense-marge">Nork ikusi duen eta non dagoen ez jakiteak sortzen duen ziurgabetasuna, eta berriro aterako den beldurra, dagoeneko kendu badute ere.</p>
+              </div>
+            </div>
+            <div class="caixa caixa--lila marge-dalt">
+              <p><strong>Zuri gertatzen bazaizu, sentitzen duzun guztiak zentzua du.</strong> Ez zara gehiegikeriaz ari, eta zuk ez duzu ezer gaizki egin. Ez duzu faltsua dela «frogatu» beharrik, laguntza merezi izateko eta sinetsia izateko.</p>
+              <p class="sense-marge">Akonpainamendua aurki dezakezu <a href="victimes.html">«Zuri gertatu bazaizu»</a> atalean. Zure buruari min egiteko pentsamenduak badituzu, deitu <a href="tel:112"><strong>112</strong></a> zenbakira oraintxe bertan.</p>
+            </div>
+          </section>
+
+          <!-- 5. Legea -->
+          <section id="llei" aria-labelledby="titol-llei">
+            <h2 id="titol-llei">Zer dioen legeak</h2>
+            <div class="caixa caixa--sol" role="note">
+              <p class="sense-marge"><strong>Atal hau indarreko legeriarekin egiaztatu behar da argitaratu aurretik. Ez da aholkularitza juridikoa.</strong></p>
+            </div>
+            <p class="marge-dalt">Hitz errazetan, eta oro har:</p>
+            <ul>
+              <li><strong>Zigor Kodea (Código Penal):</strong> pertsona baten irudi intimoak haren adostasunik gabe zabaltzea delitua izan daiteke. Irudi horiek birbidaltzea ere delitua izan daiteke, zuri iritsi zaizkizunean: erantzukizuna ez da sortzen dituenarena bakarrik. Kasuaren arabera, deepfake sexualak beste delitu batzuetan sar daitezke, hala nola osotasun moralaren aurkako delituetan, mehatxuetan edo hertsapenetan. Arau horietako asko AAz sortutako irudiak kontuan hartu gabe idatzi zirenez, irudi horiek berariaz jasotzeko proposamenak daude (haien egoera beherago aurkituko duzu).</li>
+              <li><strong>Biktima adingabea bada</strong>, are larriagoa da: adingabeen irudi sexual faltsuak haurren sexu-abusuko materialtzat har daitezke.</li>
+              <li><strong>10/2022 Lege Organikoa, sexu-askatasunaren berme osoari buruzkoa (Ley Orgánica de garantía integral de la libertad sexual, LO 10/2022):</strong> ingurune digitalean gertatzen diren sexu-indarkeriak aitortzen ditu, baita biktimek arreta, akonpainamendua eta erreparazioa jasotzeko duten eskubidea ere.</li>
+              <li><strong>Indarkeria matxistari buruzko Kataluniako araudia:</strong> indarkeria digitala indarkeria matxistaren forma bat dela aitortzen du, baita zerbitzu espezializatuek artatua izateko eskubidea ere.</li>
+              <li><strong>Datuen babesa (DBEO):</strong> zure irudia datu pertsonala da. Eskubidea duzu ezaba dezatela eskatzeko (ezabatzeko eskubidea), eta datuak babesteko agintaritzak esku har dezake kendu dezaten.</li>
+              <li><strong>Zerbitzu Digitalen Erregelamendua (DSA):</strong> plataformek legez kanpoko edukia salatzeko modu errazak izan behar dituzte, eta behar bezalako arduraz jardun behar dute.</li>
+              <li><strong>Adimen Artifizialaren Erregelamendua (AI Act):</strong> eduki errealista bat AAz sortu edo manipulatu bada, hala dela ohartarazi behar da. Faltsu gisa etiketatzeak <strong>ez du legezko bihurtzen</strong>, norbaiten eskubideak urratzen baditu.</li>
+            </ul>
+            <p>Jarraian, arau zehatzak dituzu, laburpen batekin, haien egoerarekin eta testu ofizialerako estekarekin. Salatu nahi baduzu, <a href="victimes.html">«Zuri gertatu bazaizu»</a> atalean azaltzen dizugu nola egin.</p>
+
+            <h3 id="llei-espanya">Espainia</h3>
+            <div data-pinta="lleis" data-ambit="Espanya"></div>
+
+            <h3 id="llei-catalunya">Katalunia</h3>
+            <div data-pinta="lleis" data-ambit="Catalunya"></div>
+
+            <h3 id="llei-ue">Europar Batasuna</h3>
+            <div data-pinta="lleis" data-ambit="UE"></div>
+          </section>
+
+          <!-- 6. Mitoak -->
+          <section id="mites" aria-labelledby="titol-mites">
+            <h2 id="titol-mites">Mitoak eta errealitateak</h2>
+            <p>Oso zabalduta dauden ideia batzuek biktimak errudun sentiarazten dituzte, edo jendeak gaia serio ez hartzea eragiten dute. Hemen horietako batzuk desmuntatzen ditugu.</p>
+            <ul data-pinta="mites"></ul>
+          </section>
+
+          <!-- 7. Ezagutu -->
+          <section id="reconeixer" aria-labelledby="titol-reconeixer">
+            <h2 id="titol-reconeixer">Nola ezagutu deepfake bat</h2>
+            <div class="caixa caixa--lila">
+              <p><strong>Lehenik eta behin:</strong> gero eta zailagoa da begi hutsez bereiztea, eta adituek ere huts egiten dute.</p>
+              <ul class="sense-marge">
+                <li><strong>Hori antzematea ez da biktimaren lana.</strong> Ez diozu inori ezer frogatu beharrik.</li>
+                <li><strong>Deepfake oso sinesgarri batek faltsua izaten jarraitzen du</strong>, eta abusua izaten jarraitzen du.</li>
+                <li>Pertsona batek bera agertzen den irudi bat faltsua dela esaten badizu, <strong>sinetsi</strong>.</li>
+              </ul>
+            </div>
+
+            <h3>Irudiko edo bideoko seinaleak</h3>
+            <ul>
+              <li><strong>Azala:</strong> leunegia edo plastikozko itxurakoa, edo testuraren edo tonuaren bat-bateko aldaketekin (adibidez, lepoan edo sorbaldetan).</li>
+              <li><strong>Eskuak eta hatzak:</strong> hatz gehiegi edo gutxiegi, edo forma arraroak.</li>
+              <li><strong>Bitxiak, betaurrekoak eta tirantak:</strong> erdizka desagertzen direnak, azalean urtzen direnak edo elkarren artean bat ez datozenak.</li>
+              <li><strong>Ilea:</strong> ertz lausoak edo hondoarekin nahasitakoak.</li>
+              <li><strong>Argia eta itzalak:</strong> aurpegiko argia ez dator bat gorputzekoarekin edo ingurukoarekin.</li>
+              <li><strong>Hondoa:</strong> lerro okerrak, objektu deformatuak edo zentzurik gabeak.</li>
+              <li><strong>Proportzioak:</strong> burua ez dator bat gorputzarekin, edo gorputzak neurri arraroak ditu.</li>
+              <li><strong>Bideoan:</strong> begien kliskatze ez-naturala, soinuarekin bat ez datorren ahoa edo «dardarka» dauden aurpegiaren ertzak.</li>
+            </ul>
+
+            <h3>Testuinguruko seinaleak</h3>
+            <ul>
+              <li><strong>Kontu berri</strong> batek partekatzen du, anonimo batek edo historiarik gabeko batek.</li>
+              <li><strong>Ez dago jatorrizkorik</strong>, ezta iturri argirik ere.</li>
+              <li><strong>Bat-batean agertzen da</strong> talde batean edo txat batean, askotan isekaz lagunduta.</li>
+              <li><strong>Mehatxuekin edo eskaerekin</strong> batera dator (dirua, irudi gehiago, isiltasuna).</li>
+            </ul>
+
+            <div class="caixa caixa--avis marge-dalt" role="note" aria-labelledby="titol-no-investiguis">
+              <h3 id="titol-no-investiguis">Ez «ikertu» hori zabalduz</h3>
+              <p class="sense-marge">Ez birbidali faltsua den galdetzeko. Ez igo foroetara, ezta webgune edo «detektagailu» ezezagunetara ere. Ez egin iruzkinik taldeetan. Kopia bakoitzak kaltea biderkatzen du. Jaso baduzu, begiratu <a href="testimonis.html">zer egin dezakezun</a>.</p>
+            </div>
+          </section>
+
+          <!-- 8. Prebentzioa -->
+          <section id="prevencio" aria-labelledby="titol-prevencio">
+            <h2 id="titol-prevencio">Prebentzioa eta segurtasun digitala</h2>
+            <div class="caixa caixa--regla">
+              <p class="sense-marge" style="font-size:1.15rem;font-weight:700">Erantzukizuna egiten duenarena da. Aholku hauek aukerakoak dira, eta ez zaituzte errudun bihurtzen zuri gertatzen bazaizu.</p>
+            </div>
+
+            <h3>Aldatu behar dena: gizartea</h3>
+            <ul>
+              <li><strong>Adostasunari eta errespetu digitalari buruzko hezkuntza</strong> eskoletan eta institutuetan, oso goiztik: adostasuna irudiei ere aplikatzen zaie.</li>
+              <li><strong>Gaiaz hitz egiten duten familiak</strong>, alarmismorik gabe, nerabeek jakin dezaten laguntza eska dezaketela, errieta jasotzeko beldurrik gabe.</li>
+              <li><strong>Plataforma arduratsuak:</strong> edukia azkar kentzea, salaketak erraztea, «biluzteko» aplikazioak ez sustatzea eta justiziarekin lankidetzan aritzea.</li>
+              <li><strong>Protokolo argiak dituzten ikastetxeak eta lantokiak</strong>, jarduteko eta biktima babesteko.</li>
+              <li><strong>Isiltzen ez diren lekukoak:</strong> deepfake bat jasotzen duenak geldi dezake. Ez birbidali, salatu plataforman eta lagundu kaltetutako pertsonari. <a href="testimonis.html">Nola egin</a>.</li>
+            </ul>
+
+            <h3>Zuretzako aukerako aholkuak</h3>
+            <ul>
+              <li><strong>Berrikusi pribatutasuna</strong> zure profiletan: nork ikus ditzakeen argazkiak, nork etiketa zaitzakeen eta nork idatz diezazukeen.</li>
+              <li><strong>Erabaki nork ikusten dituen zure argazkiak:</strong> kontu pribatua, lagun minen zerrendak. Ez du esan nahi argitaratzeari utzi behar diozunik; norekin partekatzen duzun aukeratzea baizik.</li>
+              <li><strong>Aktibatu bi urratseko egiaztapena</strong> sare sozialetan eta posta elektronikoan, inor zure kontuetan sar ez dadin eta inork zure argazki pribatuak kendu ez ditzan.</li>
+              <li><strong>Jarri alertak zure izenarekin</strong> bilatzaile batean. Noizean behin, egin irudien alderantzizko bilaketa bat zure argazki publikoekin, non agertzen diren jakiteko.</li>
+              <li><strong>Ezagutu baliabideak behar izan aurretik:</strong> non salatu eta nola blokeatu zabaltzea. <a href="victimes.html">«Zuri gertatu bazaizu»</a> atalean duzu dena.</li>
+              <li><strong>Hitz egin gaiaz konfiantzako jendearekin</strong>, zuregan fida daitezkeela jakin dezaten, eta zu haiengan.</li>
+            </ul>
+
+            <h3>Hezkuntza-materiala</h3>
+            <p>Gaia ikasgelan, etxean edo taldeetan lantzeko gidak eta materialak.</p>
+            <div data-pinta="recursos" data-categoria="educacio" data-graella></div>
+          </section>
+
+          <!-- 9. Glosarioa -->
+          <section id="glossari" aria-labelledby="titol-glossari">
+            <h2 id="titol-glossari">Glosarioa</h2>
+            <p>Gai honetaz hitz egitean gehien agertzen diren hitzak, modu errazean azalduta.</p>
+            <div data-pinta="glossari"></div>
+          </section>
+
+          <!-- 10. Ohiko galderak -->
+          <section id="faq" aria-labelledby="titol-faq">
+            <h2 id="titol-faq">Ohiko galderak</h2>
+            <div data-pinta="faq" data-grup="informacio"></div>
+          </section>
+
+          <!-- 11. Iturriak -->
+          <section id="fonts" aria-labelledby="titol-fonts">
+            <h2 id="titol-fonts">Iturriak</h2>
+            <p>Orri hau iturri hauetan oinarritzen da. Datuek eta arau zehatzek nondik datozen adierazten dute, eta hemen duzu iturrien zerrenda osoa, kontsulta-datarekin. Daturen bat zaharkituta badago edo iturriren bat falta bada, <a href="comparteix.html">jakinarazi iezaguzu</a>.</p>
+            <ol data-pinta="fonts"></ol>
+            <p class="petit">Edukiaren azken berrikuspena: <time datetime="2026-12-10">2026ko abenduaren 10a</time></p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
