@@ -27,13 +27,11 @@ Read `README.md` first. It explains the folders, how to edit the data files, the
 2. **Never invent statistics, laws, phone numbers or services.** Every figure needs a source and a date in `fonts.js`. If something can't be confirmed, mark it `verificar: true` (the VERIFY badge), or write `[VERIFY: …]` in the text.
 3. **Law items always show "VERIFY AGAINST CURRENT LAW".** That is intentional.
 4. **Placeholders are written `[IN BRACKETS]` and the site highlights them.** Only the owner can fill these:
-   - contact Gmail (`correuContacte`)
-   - course and university (`projecte`)
    - group name
    - Apps Script URL
    - Web3Forms key
 
-   Don't make them up.
+   Don't make them up. (The contact email, lilaxarxa@gmail.com, and the course and university are filled in.)
 5. **Privacy:** no analytics, no cookies, no third-party trackers, no external fonts or CDNs. Keep the quick exit button and the Esc key working on every page.
 6. **Accessibility and phones:** WCAG AA contrast, tap targets of at least 44px on phones, no sideways scrolling at 320px.
 7. **Tone:** warm, plain and empowering; never blame the victim. Short sentences.

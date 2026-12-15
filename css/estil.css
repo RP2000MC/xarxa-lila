@@ -186,8 +186,7 @@ kbd {
 }
 .boto-privadesa:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.7); }
 @media (pointer: coarse) {
-  .boto-privadesa, .selector-idioma a { min-height: 44px; }
-  .selector-idioma a { line-height: 44px; min-width: 2.75rem; }
+  .boto-privadesa, .selector-idioma summary, .selector-idioma li a { min-height: 44px; }
   .franja-emergencia a { min-height: 44px; }
 }
 @media (max-width: 47.99rem) {
@@ -197,16 +196,44 @@ kbd {
   .franja-emergencia .boto-privadesa { font-size: .8rem; padding: .2rem .6rem; line-height: 1.15; flex: 1 1 auto; min-width: 0; }
 }
 
-/* Language switcher (top strip and footer, both dark) */
-.selector-idioma { display: inline-flex; align-items: center; gap: .1rem; }
-.selector-idioma svg { width: 1rem; height: 1rem; margin-right: .3rem; color: #bfb3c8; }
-.selector-idioma a {
-  display: inline-block; min-width: 2.3rem; min-height: 32px; line-height: 32px; text-align: center;
-  padding: 0 .35rem; border-radius: var(--radi-petit); text-decoration: none; font-weight: 600; font-size: .82rem;
-  letter-spacing: .04em; color: #cfc4d6;
+/* Language switcher: a drop-down (top strip and footer, both dark) */
+.selector-idioma { display: inline-flex; align-items: center; }
+.selector-idioma details { position: relative; }
+.selector-idioma summary {
+  display: inline-flex; align-items: center; gap: .35rem; min-height: 34px; padding: 0 .6rem;
+  border: 1px solid rgba(255,255,255,.35); border-radius: var(--radi-petit); cursor: pointer;
+  list-style: none; font-weight: 600; font-size: .82rem; letter-spacing: .04em; color: #fff;
+  transition: background-color .15s var(--ease), border-color .15s var(--ease);
 }
-.selector-idioma a:hover { color: #fff; background: rgba(255,255,255,.1); }
-.selector-idioma a[aria-current="true"] { color: var(--ink); background: #fff; }
+.selector-idioma summary::-webkit-details-marker { display: none; }
+.selector-idioma summary::marker { content: ""; }
+.selector-idioma summary:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.7); }
+.selector-idioma summary svg { width: 1rem; height: 1rem; color: #bfb3c8; flex: none; }
+.selector-idioma summary svg:last-child { width: .9rem; height: .9rem; transition: transform .15s var(--ease); }
+.selector-idioma details[open] summary { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.7); }
+.selector-idioma details[open] summary svg:last-child { transform: rotate(180deg); }
+/* Selectors are one step more specific than the strip's and footer's own ul / a rules,
+   so those rules don't leak into the list. */
+.selector-idioma details ul {
+  display: block; position: absolute; top: calc(100% + .35rem); left: 0; z-index: 60;
+  width: auto; min-width: 10rem; list-style: none; margin: 0; padding: .3rem;
+  background: var(--white); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: var(--radi-petit); box-shadow: 0 10px 28px rgba(31,20,36,.28);
+}
+.selector-idioma details.cap-a-esquerra ul { left: auto; right: 0; }
+/* In the footer the list opens upwards, so the fixed Quick exit button doesn't cover it */
+.peu .selector-idioma details ul { top: auto; bottom: calc(100% + .35rem); }
+.selector-idioma details li { margin: 0; }
+.selector-idioma details li + li { margin-top: .1rem; }
+.selector-idioma li a {
+  display: flex; flex-direction: row; align-items: center; justify-content: flex-start; height: auto;
+  min-height: 40px; padding: 0 .75rem; border-radius: var(--radi-petit); background: transparent;
+  color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 500; line-height: 1.2; white-space: nowrap;
+}
+.selector-idioma li a:hover { background: var(--lilac-soft); color: var(--ink); text-decoration: none; }
+.selector-idioma li a[aria-current="true"] {
+  font-weight: 700; color: var(--violet); background: var(--lilac-soft); box-shadow: inset 3px 0 0 var(--violet);
+}
 
 /* ---------- Header ---------- */
 .capcalera {
@@ -815,4 +842,4 @@ dialog .tanca { position: absolute; right: .9rem; top: .9rem; padding: .6rem; mi
   .numeros-grans .gran { font-size: clamp(2.1rem, 11vw, 3rem); }
   .numeros-grans .que { font-size: .85rem; }
 }
-@media (max-width: 47.99rem) { .selector-idioma a { min-height: 44px; line-height: 44px; min-width: 2.6rem; } }
+@media (max-width: 47.99rem) { .selector-idioma summary, .selector-idioma li a { min-height: 44px; } }

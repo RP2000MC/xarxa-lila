@@ -14,13 +14,13 @@ DADES.lloc = {
   lema: "Support against sexual deepfakes",
 
   // Contact email shown in the footer (and where submitted resources arrive)
-  correuContacte: "[web-email@gmail.com]",
+  correuContacte: "lilaxarxa@gmail.com",
 
   // Date of the last content review (YYYY-MM-DD). Change it every time you update the website.
   darreraActualitzacio: "2026-12-10",
 
   // University project (shown in the footer)
-  projecte: "University project: [COURSE], [UNIVERSITY], academic year 2026-27",
+  projecte: "University project: Computer Science, University of Barcelona, academic year 2026-27",
 
   // Neutral website the “Quick exit” button (and the Esc key) takes you to.
   // It must be a website that doesn't draw attention: weather, news, cooking…

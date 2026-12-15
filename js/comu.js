@@ -123,20 +123,55 @@
   });
 
   /* ---------------- Language switcher ---------------- */
+  // A drop-down (<details>): the button shows the current language, the list shows every language
+  // by its full name. <details> opens and closes with the keyboard without any extra script.
   // The header copy is a <nav> landmark; the footer copy is a plain group, so screen readers
   // don't list two identical "Language" landmarks.
+  // Esc is left alone on purpose: it is always the quick exit.
   function selectorIdioma(alPeu) {
     if (IDIOMES.length < 2) return "";
     var fitxer = location.pathname.split("/").pop() || "index.html";
     if (!/\.html?$/i.test(fitxer)) fitxer = "index.html";
     var etiqueta = (alPeu ? 'div role="group"' : "nav");
-    return "<" + etiqueta + ' class="selector-idioma" aria-label="' + esc(T.language || "Language") + '">' + icones.idioma +
+    var actual = IDIOMES.filter(function (i) { return i.codi === lang; })[0] || IDIOMES[0];
+    return "<" + etiqueta + ' class="selector-idioma" aria-label="' + esc(T.language || "Language") + '">' +
+      "<details><summary>" + icones.idioma +
+        '<span class="visualment-amagat">' + esc(T.language || "Language") + ": </span>" +
+        '<span lang="' + esc(actual.codi) + '">' + esc(actual.codi.toUpperCase()) +
+        '<span class="visualment-amagat"> ' + esc(actual.nom) + "</span></span>" +
+        svg('<path d="m6 9 6 6 6-6"/>') +
+      "</summary><ul>" +
       IDIOMES.map(function (i) {
-        var actual = i.codi === lang;
-        return '<a href="' + esc(arrel + i.carpeta + fitxer) + location.hash.replace(/[^#\w-]/g, "") + '" lang="' + esc(i.codi) + '" hreflang="' + esc(i.codi) + '"' +
-          (actual ? ' aria-current="true"' : "") + ' title="' + esc(i.nom) + '">' + esc(i.codi.toUpperCase()) +
-          '<span class="visualment-amagat"> ' + esc(i.nom) + "</span></a>";
-      }).join("") + (alPeu ? "</div>" : "</nav>");
+        var esActual = i.codi === lang;
+        return '<li><a href="' + esc(arrel + i.carpeta + fitxer) + location.hash.replace(/[^#\w-]/g, "") + '" lang="' + esc(i.codi) + '" hreflang="' + esc(i.codi) + '"' +
+          (esActual ? ' aria-current="true"' : "") + ">" + esc(i.nom) + "</a></li>";
+      }).join("") + "</ul></details>" + (alPeu ? "</div>" : "</nav>");
+  }
+
+  // Close an open language list when the person clicks or tabs outside it, and keep the list
+  // inside the screen (it opens to the left when there is no room on the right).
+  function activaSelectorsIdioma() {
+    var tots = $$(".selector-idioma details");
+    function tancaAltres(excepte) {
+      tots.forEach(function (d) { if (d !== excepte) d.removeAttribute("open"); });
+    }
+    tots.forEach(function (d) {
+      d.addEventListener("toggle", function () {
+        if (!d.open) return;
+        tancaAltres(d);
+        var llista = $("ul", d);
+        d.classList.remove("cap-a-esquerra");
+        if (llista && llista.getBoundingClientRect().right > document.documentElement.clientWidth - 8) {
+          d.classList.add("cap-a-esquerra");
+        }
+      });
+      d.addEventListener("focusout", function (ev) {
+        if (d.open && ev.relatedTarget && !d.contains(ev.relatedTarget)) d.removeAttribute("open");
+      });
+    });
+    document.addEventListener("click", function (ev) {
+      tots.forEach(function (d) { if (d.open && !d.contains(ev.target)) d.removeAttribute("open"); });
+    });
   }
 
   /* ---------------- Header ---------------- */
@@ -270,6 +305,7 @@
     pintaCapcalera();
     pintaDialegPrivadesa();
     pintaPeu();
+    activaSelectorsIdioma();
     $$("[data-icona]").forEach(function (n) { if (icones[n.getAttribute("data-icona")]) n.innerHTML = icones[n.getAttribute("data-icona")]; });
     document.dispatchEvent(new CustomEvent("xl:llest"));
   }

@@ -14,13 +14,13 @@ DADES.lloc = {
   lema: "Suport davant els deepfakes sexuals",
 
   // Correu de contacte que surt al peu de pàgina (i on arriben els recursos enviats)
-  correuContacte: "[web-email@gmail.com]",
+  correuContacte: "lilaxarxa@gmail.com",
 
   // Data de la darrera revisió del contingut (AAAA-MM-DD). Canvia-la cada cop que actualitzeu la web.
   darreraActualitzacio: "2026-12-10",
 
   // Projecte universitari (surt al peu)
-  projecte: "Projecte universitari: [ASSIGNATURA], [UNIVERSITAT], curs 2026-27",
+  projecte: "Projecte universitari: Informàtica, Universitat de Barcelona, curs 2026-27",
 
   // Web neutra on porta el botó «Sortida ràpida» (i la tecla Esc).
   // Ha de ser una web que no cridi l'atenció: el temps, notícies, cuina…

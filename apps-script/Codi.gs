@@ -11,7 +11,7 @@
 
 const CONFIG = {
   // Correu on arriben els avisos (el Gmail del projecte)
-  CORREU_DESTI: '[web-email@gmail.com]',
+  CORREU_DESTI: 'lilaxarxa@gmail.com',
 
   // ID de la carpeta de Google Drive on es desen els fitxers.
   // És el tros final de l'adreça de la carpeta: https://drive.google.com/drive/folders/AQUEST_TROS
