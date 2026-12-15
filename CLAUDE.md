@@ -40,7 +40,7 @@ Read `README.md` first. It explains the folders, how to edit the data files, the
 8. **Inside data strings:** use typographic quotes (« » or “ ”), never a bare `"`. After editing a data file, check that it still loads. Run this from the repo folder:
 
    ```bash
-   node -e "global.window={};require('./dades/faq.js')"
+   node -e "global.window=global;require('./dades/faq.js');console.log(Object.keys(DADES))"
    ```
 
 ## Try it locally
