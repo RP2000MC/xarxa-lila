@@ -16,9 +16,11 @@ Read `README.md` first. It explains the folders, how to edit the data files, the
   - Each language has its own `dades/` folder.
 - **Content:** almost all text lives in the `dades/*.js` files of each language (`window.DADES = {...}`). `js/pinta.js` renders it into elements with `data-pinta`.
 - **Interface strings** for the shared scripts are in `js/i18n.js`, together with the language list (`XL_IDIOMES`).
-- **Shared parts:** `js/comu.js` injects the header, the top strip of helplines, the language switcher, the quick exit (button and Esc key), the privacy dialog and the footer.
+- **Shared parts:** `js/comu.js` injects the header, the top strip of helplines, the language switcher, the quick exit (button and Esc key, plus a quick-exit button inside the privacy dialog), the privacy dialog and the footer. Links between pages of the site (and #links) open with `location.replace`, so a whole visit is one entry in the Back history and the quick exit removes it.
+- **404.html** (repo root) is self-contained: inline CSS/JS, helplines 112/016/017 and the quick-exit URL are hard-coded there. Update them by hand if those facts change.
+- **Recursos blocks** accept an optional `data-excloure="id1,id2"` to leave out entries shown elsewhere on the page.
 - **Styles:** `css/estil.css` (editorial design: paper background, ink text, violet `#4b2170`, amber accent). The fonts are bundled in `fonts/` and the CSS uses them as "XL Serif" and "XL Sans" (licence in `fonts/OFL.txt`).
-- **PDFs:** `js/fulleto-pdf.js` writes them by hand (Helvetica, WinAnsi encoding). Characters outside WinAnsi do not print.
+- **PDFs:** `js/fulleto-pdf.js` writes them by hand (Helvetica, WinAnsi encoding). Characters outside WinAnsi are transliterated (ș→s, ł→l); only emoji and other alphabets become "?". Downloads are always named `document-YYYY-MM-DD.pdf`, so the file name reveals nothing.
 - **Form:** the "Share a resource" form posts to Google Apps Script (`apps-script/Codi.gs`). The settings are in each `dades/lloc.js`.
 
 ## Rules (do not break these)
@@ -64,5 +66,7 @@ After changing anything, check the page in English, Spanish, Catalan and Basque,
   - whether Psicoxarxa (COPC) is free or reduced-cost
   - the Alia–Mossos guide
   - Pandora's Aquarium forum activity
+- **Audit fixes (2026-12-16):** form hardening in `apps-script/Codi.gs` (daily caps, mail-quota check, files stored as `.revisar` without preview and without the sender's file name, sheet formula guard, error codes), quick exit inside the privacy dialog, no Back-history trail, neutral PDF names, 404 page, community resources shown, forum VERIFY badge, steps open from home-page links. **Codi.gs must be pasted into the Apps Script editor and redeployed as a new version for the form changes to take effect.**
+- Still open from the audit: a privacy notice (GDPR) for the form, resources outside Catalonia (Basque Country above all), male victims, families and schools.
 - **Basque (`eu/`):** translated, and its facts brought up to the 2026-12-15 review on 2026-12-16 (checked against `es/dades/` field by field). A native Basque speaker has not read it yet: worth a read before relying on its wording.
 - A printable A4 flyer with a QR code to the Catalan homepage exists outside this repo, in Roc's OneDrive.

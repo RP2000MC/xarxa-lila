@@ -37,7 +37,8 @@ DADES.lloc = {
   forum: {
     nom: "Pandora's Aquarium (Pandora's Project, ingelesez)",
     url: "https://pandys.org/community/",
-    descripcio: "Doako lineako foro eta txat bat da. Bertan, edozein sexu-indarkeria motaren biziraulek eta haiei laguntzen dieten pertsonek elkarrekin hitz egiten dute. Biziraule diren boluntarioek kudeatzen dute osorik, ingelesez dago eta 16 urtetik gorakoentzat da."
+    descripcio: "Doako lineako foro eta txat bat da. Bertan, edozein sexu-indarkeria motaren biziraulek eta haiei laguntzen dieten pertsonek elkarrekin hitz egiten dute. Biziraule diren boluntarioek kudeatzen dute osorik, ingelesez dago eta 16 urtetik gorakoentzat da.",
+    verificar: true
   },
 
   // Unibertsitateko laguntza-zerbitzua

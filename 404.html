@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Neutral title: this page can show up in the history of a shared device -->
+  <title>Xarxa Lila</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f1424">
+  <!-- Empty icon: no extra request (relative links break on this page) -->
+  <link rel="icon" href="data:,">
+  <!--
+    GitHub Pages serves this page for any missing address, at that address, so relative
+    links would break. Everything is inline (no CSS, JS, font or image files) and the
+    links are built from the site root in the script at the end.
+  -->
+  <style>
+    :root {
+      --paper: #f8f5f0; --white: #fffdfa; --ink: #1f1424; --ink-2: #51465a; --rule: #d8cfc5;
+      --violet: #4b2170; --violet-dark: #321350; --lilac-soft: #efe7f8; --red: #a3233d; --red-dark: #7f1a2f;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; padding: 0 0 7rem; background: var(--paper); color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 1.125rem; line-height: 1.55;
+    }
+    a { color: var(--violet); text-underline-offset: .2em; }
+    a:hover { color: var(--violet-dark); text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; border-radius: 2px; }
+    .contenidor { width: min(100% - 2.5rem, 42rem); margin-inline: auto; }
+    .capcalera { border-bottom: 1px solid var(--rule); padding-block: 1rem; font-weight: 700; }
+    h1, h2 { font-family: Georgia, "Iowan Old Style", "Sitka Text", serif; font-weight: 500; line-height: 1.15; margin: 0 0 .4rem; }
+    h1 { font-size: clamp(2rem, 8vw, 2.8rem); margin-top: 2rem; }
+    h2 { font-size: 1.45rem; }
+    p { margin: 0 0 .75rem; }
+    .idioma { padding-block: 1.25rem; border-top: 1px solid var(--rule); }
+    .idioma:first-of-type { border-top: 0; padding-top: 0; }
+    .inici {
+      display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; border-radius: 6px;
+      background: var(--violet); color: #fff; font-weight: 700; text-decoration: none;
+    }
+    .inici:hover { background: var(--violet-dark); color: #fff; }
+    .telefons { background: var(--ink); color: #fff; padding-block: 1.75rem; margin-top: 1.5rem; }
+    .telefons :focus-visible { outline-color: #fff; }
+    .telefons h2 { color: #fff; }
+    .telefons .altres { color: #d9d0df; font-size: .95rem; margin-bottom: 1rem; }
+    .telefons ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+    .telefons a {
+      display: flex; align-items: center; gap: 1rem; min-height: 44px; padding: .5rem .25rem;
+      color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.22);
+    }
+    .telefons a:hover .num { text-decoration: underline; }
+    .num { font-family: Georgia, serif; font-size: 2rem; font-weight: 700; line-height: 1; min-width: 3.6rem; }
+    .que { display: block; font-weight: 600; }
+    .que small { display: block; font-weight: 400; color: #d9d0df; font-size: .9rem; }
+    .sortida {
+      position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom));
+      z-index: 10; display: inline-flex; align-items: center; gap: .6rem; min-height: 52px;
+      background: var(--red); color: #fff; border: 2px solid #fff; border-radius: 6px; padding: .75rem 1.1rem;
+      font-weight: 700; font-size: 1rem; text-decoration: none; white-space: nowrap;
+      box-shadow: 0 1px 2px rgba(31, 20, 36, .2), 0 8px 24px rgba(31, 20, 36, .25);
+    }
+    .sortida:hover { background: var(--red-dark); color: #fff; }
+    /* Double ring: ink close to the button, white outside it, visible on light and dark grounds */
+    .sortida:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); }
+    .sortida svg { width: 1.25rem; height: 1.25rem; flex: none; }
+    .sortida kbd { font: inherit; font-size: .75rem; font-weight: 600; background: rgba(255,255,255,.18); border-radius: 3px; padding: .05rem .4rem; }
+    @media (hover: none) and (pointer: coarse) { .sortida kbd { display: none; } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <a class="sortida" id="sortida" href="https://www.bbc.com/weather" aria-label="Quick exit: leave this website right now (also with the Esc key)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg><span>Quick exit</span><kbd aria-hidden="true">Esc</kbd></a>
+
+  <header class="capcalera"><div class="contenidor"><span translate="no">Xarxa Lila</span></div></header>
+
+  <main class="contenidor">
+    <section class="idioma" aria-labelledby="t-en">
+      <h1 id="t-en">Page not found</h1>
+      <p>This page doesn't exist or has moved.</p>
+      <a class="inici" data-ruta="index.html" href="/xarxa-lila/index.html">Go to the home page</a>
+    </section>
+    <section class="idioma" lang="es" aria-labelledby="t-es">
+      <h2 id="t-es">Página no encontrada</h2>
+      <p>Esta página no existe o ha cambiado de dirección.</p>
+      <a class="inici" data-ruta="es/index.html" href="/xarxa-lila/es/index.html" hreflang="es">Ir a la página de inicio</a>
+    </section>
+    <section class="idioma" lang="ca" aria-labelledby="t-ca">
+      <h2 id="t-ca">No s'ha trobat la pàgina</h2>
+      <p>Aquesta pàgina no existeix o ha canviat d'adreça.</p>
+      <a class="inici" data-ruta="ca/index.html" href="/xarxa-lila/ca/index.html" hreflang="ca">Ves a la pàgina d'inici</a>
+    </section>
+    <section class="idioma" lang="eu" aria-labelledby="t-eu">
+      <h2 id="t-eu">Orria ez da aurkitu</h2>
+      <p>Orri hau ez dago edo helbidez aldatu da.</p>
+      <a class="inici" data-ruta="eu/index.html" href="/xarxa-lila/eu/index.html" hreflang="eu">Joan hasierako orrira</a>
+    </section>
+  </main>
+
+  <section class="telefons" aria-labelledby="t-telefons">
+    <div class="contenidor">
+      <h2 id="t-telefons">Helplines</h2>
+      <p class="altres"><span lang="es">Teléfonos de ayuda</span> · <span lang="ca">Telèfons d'ajuda</span> · <span lang="eu">Laguntza-telefonoak</span></p>
+      <ul>
+        <li><a href="tel:112"><span class="num">112</span><span class="que">Emergencies<small><span lang="es">Emergencias</span> · <span lang="ca">Emergències</span> · <span lang="eu">Larrialdiak</span></small></span></a></li>
+        <li><a href="tel:016"><span class="num">016</span><span class="que">Gender-based violence<small><span lang="es">Violencia machista</span> · <span lang="ca">Violència masclista</span> · <span lang="eu">Indarkeria matxista</span></small></span></a></li>
+        <li><a href="tel:017"><span class="num">017</span><span class="que">Cybersecurity help<small><span lang="es">Ayuda en ciberseguridad</span> · <span lang="ca">Ajuda en ciberseguretat</span> · <span lang="eu">Zibersegurtasunean laguntza</span></small></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    "use strict";
+    var SORTIDA = "https://www.bbc.com/weather"; // same neutral site as the English pages (dades/lloc.js)
+
+    // Site root: the live site lives under /xarxa-lila/, a local copy at /.
+    var base = location.pathname.indexOf("/xarxa-lila/") === 0 ? "/xarxa-lila/" : "/";
+    // Opened as a file from the repo folder: the root is this file's folder.
+    if (location.protocol === "file:") base = location.href.replace(/[?#].*$/, "").replace(/[^\/]*$/, "");
+
+    // Home links: replace this entry instead of adding one, like the rest of the site.
+    var enllacos = document.querySelectorAll("[data-ruta]");
+    for (var i = 0; i < enllacos.length; i++) {
+      enllacos[i].href = base + enllacos[i].getAttribute("data-ruta");
+      enllacos[i].addEventListener("click", function (ev) {
+        if (ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+        ev.preventDefault();
+        window.location.replace(this.href);
+      });
+    }
+
+    // Quick exit: blank the page and replace it in the history, so Back doesn't return here.
+    function surt(ev) {
+      if (ev && ev.preventDefault) ev.preventDefault();
+      try { document.title = ""; document.body.innerHTML = ""; } catch (e) { /* nothing */ }
+      window.location.replace(SORTIDA);
+    }
+    document.getElementById("sortida").addEventListener("click", surt);
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key !== "Escape" && ev.key !== "Esc") return;
+      if (ev.isComposing || ev.keyCode === 229) return;
+      surt(ev);
+    });
+  })();
+  </script>
+</body>
+</html>

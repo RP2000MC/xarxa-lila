@@ -23,7 +23,7 @@ window.XL_TEXTOS = {
       informacio: "Understand it",
       comparteix: "Share a resource"
     },
-    contentWarning: "<strong>Content warning:</strong> this page talks about digital sexual violence. Read it at your own pace and take a break whenever you need. To leave immediately, press <kbd>Esc</kbd>.",
+    contentWarning: "<strong>Content warning:</strong> this page talks about digital sexual violence. Read it at your own pace and take a break whenever you need. To leave immediately, <span class='nomes-teclat'>press <kbd>Esc</kbd></span><span class='nomes-tactil'>tap the “Quick exit” button</span>.",
     exitText: "Quick exit",
     exitLabel: "Quick exit: leave this website right now (also with the Esc key)",
     close: "Close",
@@ -32,7 +32,8 @@ window.XL_TEXTOS = {
     privacyItems: [
       "<strong>Use a private window.</strong> Chrome and Edge: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. On a phone: browser menu → “New incognito tab” or “private tab”.",
       "<strong>Clear your history</strong> if you didn't use a private window: <kbd>Ctrl</kbd>+<kbd>H</kbd> opens the history; you can delete just this website's pages instead of everything (clearing everything can draw attention).",
-      "<strong>Quick exit:</strong> the corner button or the <kbd>Esc</kbd> key take you to a weather website. This page is replaced and the Back button won't return to it, but other pages of this site you opened earlier do stay in the history.",
+      "<strong>Quick exit:</strong> the corner button or the <kbd>Esc</kbd> key take you to a weather website. Moving around this website doesn't add steps to the Back button, so after a quick exit Back takes you to where you were before this website (a search, for example), not to these pages. They still appear in the browser history (<kbd>Ctrl</kbd>+<kbd>H</kbd>): see the tip above.",
+      "<strong>Downloads:</strong> a PDF you create here stays in the downloads folder and in the browser's download list (Chrome and Edge: <kbd>Ctrl</kbd>+<kbd>J</kbd>). Delete it from both. In a private window the download list is cleared when you close the window, but the file stays in the folder until you delete it.",
       "<strong>Calls:</strong> on many smartphones sold in Spain, calls to 016 are not saved in the call log. Check your call history anyway and delete the call if it appears.",
       "If you can, use a device the abuser can't access (a trusted person's, the library's…)."
     ],
@@ -84,7 +85,7 @@ window.XL_TEXTOS = {
       info: "Information",
       bring: "What to bring",
       yes: "Yes",
-      done: "The PDF has been created. Look for it in your downloads folder; if your phone opened it instead, save it from there. Nothing was sent anywhere.",
+      done: "The PDF has been created. Look for it in your downloads folder; if your phone opened it instead, save it from there. Nothing was sent anywhere. When you no longer need it, delete it from the downloads folder and from the browser's download list.",
       fail: "The PDF couldn't be created in this browser. Try the “Print” button and choose “Save as PDF”.",
       confirmClear: "Do you want to delete everything you typed in this form?",
       cleared: "The form has been cleared."
@@ -125,7 +126,7 @@ window.XL_TEXTOS = {
       informacio: "Entenderlo",
       comparteix: "Comparte un recurso"
     },
-    contentWarning: "<strong>Aviso de contenido:</strong> esta página habla de violencia sexual digital. Léela a tu ritmo y haz una pausa cuando lo necesites. Si quieres salir enseguida, pulsa <kbd>Esc</kbd>.",
+    contentWarning: "<strong>Aviso de contenido:</strong> esta página habla de violencia sexual digital. Léela a tu ritmo y haz una pausa cuando lo necesites. Si quieres salir enseguida, <span class='nomes-teclat'>pulsa <kbd>Esc</kbd></span><span class='nomes-tactil'>toca el botón «Salida rápida»</span>.",
     exitText: "Salida rápida",
     exitLabel: "Salida rápida: sal de esta web ahora mismo (también con la tecla Esc)",
     close: "Cerrar",
@@ -134,7 +135,8 @@ window.XL_TEXTOS = {
     privacyItems: [
       "<strong>Usa una ventana privada.</strong> Chrome y Edge: <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Mayús</kbd>+<kbd>N</kbd>. En el móvil: menú del navegador → «Nueva pestaña de incógnito» o «privada».",
       "<strong>Borra el historial</strong> si no has usado una ventana privada: <kbd>Ctrl</kbd>+<kbd>H</kbd> abre el historial; puedes borrar solo las páginas de esta web en lugar de todo (borrarlo todo puede llamar la atención).",
-      "<strong>Salida rápida:</strong> el botón de la esquina o la tecla <kbd>Esc</kbd> te llevan a una web del tiempo. Esta página se sustituye y el botón «Atrás» no vuelve a ella, pero las otras páginas de esta web que hayas abierto antes sí quedan en el historial.",
+      "<strong>Salida rápida:</strong> el botón de la esquina o la tecla <kbd>Esc</kbd> te llevan a una web del tiempo. Moverte por esta web no añade pasos al botón «Atrás», así que, tras una salida rápida, «Atrás» te lleva a donde estabas antes de entrar (por ejemplo, una búsqueda), no a estas páginas. Aun así, siguen apareciendo en el historial del navegador (<kbd>Ctrl</kbd>+<kbd>H</kbd>): mira el consejo anterior.",
+      "<strong>Descargas:</strong> los PDF que crees aquí quedan en la carpeta de descargas y en la lista de descargas del navegador (Chrome y Edge: <kbd>Ctrl</kbd>+<kbd>J</kbd>). Bórralos de los dos sitios. En una ventana privada, la lista de descargas se vacía al cerrar la ventana, pero el archivo sigue en la carpeta hasta que lo borres.",
       "<strong>Llamadas:</strong> en muchos móviles vendidos en España, las llamadas al 016 no quedan en el registro de llamadas. Aun así, revisa el historial y bórrala si aparece.",
       "Si puedes, usa un dispositivo al que el agresor no tenga acceso (el de una persona de confianza, el de la biblioteca…)."
     ],
@@ -186,7 +188,7 @@ window.XL_TEXTOS = {
       info: "Información",
       bring: "Qué llevar",
       yes: "Sí",
-      done: "Se ha creado el PDF. Búscalo en la carpeta de descargas; si el móvil lo ha abierto directamente, guárdalo desde allí. No se ha enviado a ningún sitio.",
+      done: "Se ha creado el PDF. Búscalo en la carpeta de descargas; si el móvil lo ha abierto directamente, guárdalo desde allí. No se ha enviado a ningún sitio. Cuando ya no lo necesites, bórralo de la carpeta de descargas y de la lista de descargas del navegador.",
       fail: "No se ha podido crear el PDF en este navegador. Prueba el botón «Imprimir» y elige «Guardar como PDF».",
       confirmClear: "¿Quieres borrar todo lo que has escrito en este formulario?",
       cleared: "Se ha borrado el formulario."
@@ -227,7 +229,7 @@ window.XL_TEXTOS = {
       informacio: "Entendre-ho",
       comparteix: "Comparteix un recurs"
     },
-    contentWarning: "<strong>Avís de contingut:</strong> aquesta pàgina parla de violència sexual digital. Llegeix-la al teu ritme i fes una pausa quan ho necessitis. Si vols marxar de seguida, prem <kbd>Esc</kbd>.",
+    contentWarning: "<strong>Avís de contingut:</strong> aquesta pàgina parla de violència sexual digital. Llegeix-la al teu ritme i fes una pausa quan ho necessitis. Si vols marxar de seguida, <span class='nomes-teclat'>prem <kbd>Esc</kbd></span><span class='nomes-tactil'>toca el botó «Sortida ràpida»</span>.",
     exitText: "Sortida ràpida",
     exitLabel: "Sortida ràpida: surt d'aquesta web ara mateix (també amb la tecla Esc)",
     close: "Tanca",
@@ -236,7 +238,8 @@ window.XL_TEXTOS = {
     privacyItems: [
       "<strong>Fes servir una finestra privada.</strong> Chrome i Edge: <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Maj</kbd>+<kbd>N</kbd>. Al mòbil: menú del navegador → «Nova pestanya d'incògnit» o «privada».",
       "<strong>Esborra l'historial</strong> si no has fet servir una finestra privada: <kbd>Ctrl</kbd>+<kbd>H</kbd> obre l'historial; pots esborrar només les pàgines d'aquesta web en lloc de tot (esborrar-ho tot pot cridar l'atenció).",
-      "<strong>Sortida ràpida:</strong> el botó de la cantonada o la tecla <kbd>Esc</kbd> et porten a una web del temps. Aquesta pàgina se substitueix i el botó «Enrere» no hi torna, però les altres pàgines d'aquesta web que hagis obert abans sí que queden a l'historial.",
+      "<strong>Sortida ràpida:</strong> el botó de la cantonada o la tecla <kbd>Esc</kbd> et porten a una web del temps. Moure't per aquesta web no afegeix passos al botó «Enrere», així que, després d'una sortida ràpida, «Enrere» et porta on eres abans d'entrar-hi (per exemple, una cerca), no a aquestes pàgines. Tot i així, continuen apareixent a l'historial del navegador (<kbd>Ctrl</kbd>+<kbd>H</kbd>): mira el consell anterior.",
+      "<strong>Baixades:</strong> els PDF que creïs aquí queden a la carpeta de baixades i a la llista de baixades del navegador (Chrome i Edge: <kbd>Ctrl</kbd>+<kbd>J</kbd>). Esborra'ls de tots dos llocs. En una finestra privada, la llista de baixades es buida quan tanques la finestra, però el fitxer continua a la carpeta fins que l'esborris.",
       "<strong>Trucades:</strong> en molts mòbils venuts a Espanya, les trucades al 016 no queden al registre de trucades. Tot i així, revisa l'historial i esborra-la si hi apareix.",
       "Si pots, fes servir un dispositiu que l'agressor no tingui a l'abast (el d'una persona de confiança, el de la biblioteca…)."
     ],
@@ -288,7 +291,7 @@ window.XL_TEXTOS = {
       info: "Informació",
       bring: "Què cal portar",
       yes: "Sí",
-      done: "S'ha creat el PDF. Busca'l a la carpeta de baixades; si el mòbil l'ha obert directament, desa'l des d'allà. No s'ha enviat enlloc.",
+      done: "S'ha creat el PDF. Busca'l a la carpeta de baixades; si el mòbil l'ha obert directament, desa'l des d'allà. No s'ha enviat enlloc. Quan ja no el necessitis, esborra'l de la carpeta de baixades i de la llista de baixades del navegador.",
       fail: "No s'ha pogut crear el PDF en aquest navegador. Prova el botó «Imprimeix» i tria «Desa com a PDF».",
       confirmClear: "Vols esborrar tot el que has escrit en aquest formulari?",
       cleared: "S'ha esborrat el formulari."
@@ -329,7 +332,7 @@ window.XL_TEXTOS = {
       informacio: "Ulertzeko",
       comparteix: "Partekatu baliabide bat"
     },
-    contentWarning: "<strong>Edukiari buruzko oharra:</strong> orri honek sexu-indarkeria digitalaz hitz egiten du. Irakurri zure erritmoan, eta egin atseden behar duzunean. Berehala irten nahi baduzu, sakatu <kbd>Esc</kbd>.",
+    contentWarning: "<strong>Edukiari buruzko oharra:</strong> orri honek sexu-indarkeria digitalaz hitz egiten du. Irakurri zure erritmoan, eta egin atseden behar duzunean. Berehala irten nahi baduzu, <span class='nomes-teclat'>sakatu <kbd>Esc</kbd></span><span class='nomes-tactil'>ukitu «Irteera azkarra» botoia</span>.",
     exitText: "Irteera azkarra",
     exitLabel: "Irteera azkarra: irten web honetatik oraintxe bertan (Esc teklarekin ere bai)",
     close: "Itxi",
@@ -338,7 +341,8 @@ window.XL_TEXTOS = {
     privacyItems: [
       "<strong>Erabili leiho pribatu bat.</strong> Chrome eta Edge: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Mugikorrean: nabigatzailearen menua → «Ezkutuko fitxa berria» edo «Fitxa pribatu berria».",
       "<strong>Ezabatu historia</strong> leiho pribaturik erabili ez baduzu: <kbd>Ctrl</kbd>+<kbd>H</kbd> sakatuta, historia irekitzen da. Web honetako orriak bakarrik ezaba ditzakezu, dena ezabatu beharrean (dena ezabatzeak arreta erakar dezake).",
-      "<strong>Irteera azkarra:</strong> izkinako botoiak edo <kbd>Esc</kbd> teklak eguraldi-webgune batera eramaten zaitu. Orri hau ordeztu egiten da, eta «Atzera» botoiak ez zaitu hona itzuliko. Hala ere, lehenago ireki dituzun web honetako beste orriak historian geratzen dira.",
+      "<strong>Irteera azkarra:</strong> izkinako botoiak edo <kbd>Esc</kbd> teklak eguraldi-webgune batera eramaten zaitu. Web honetan mugitzeak ez du urratsik gehitzen «Atzera» botoian; beraz, irteera azkarraren ondoren, «Atzera» botoiak web honetan sartu aurretik zeunden lekura eramango zaitu (adibidez, bilaketa batera), ez orri hauetara. Hala ere, nabigatzailearen historian agertzen jarraitzen dute (<kbd>Ctrl</kbd>+<kbd>H</kbd>): ikusi aurreko aholkua.",
+      "<strong>Deskargak:</strong> hemen sortzen dituzun PDFak deskargen karpetan eta nabigatzailearen deskarga-zerrendan geratzen dira (Chrome eta Edge: <kbd>Ctrl</kbd>+<kbd>J</kbd>). Ezabatu bi lekuetatik. Leiho pribatu batean, deskarga-zerrenda hustu egiten da leihoa ixtean, baina fitxategia karpetan geratzen da zuk ezabatu arte.",
       "<strong>Deiak:</strong> Espainian saltzen diren mugikor askotan, 016 zenbakira egindako deiak ez dira dei-erregistroan gordetzen. Hala ere, begiratu historia eta ezabatu deia agertzen bada.",
       "Ahal baduzu, erabili erasotzaileak sarbiderik ez duen gailu bat (konfiantzako pertsona batena, liburutegikoa…)."
     ],
@@ -393,7 +397,7 @@ window.XL_TEXTOS = {
       info: "Informazioa",
       bring: "Zer eraman",
       yes: "Bai",
-      done: "PDFa sortu da. Bilatu deskargen karpetan; mugikorrak zuzenean ireki badu, gorde hortik. Ez da inora bidali.",
+      done: "PDFa sortu da. Bilatu deskargen karpetan; mugikorrak zuzenean ireki badu, gorde hortik. Ez da inora bidali. Behar ez duzunean, ezabatu deskargen karpetatik eta nabigatzailearen deskarga-zerrendatik.",
       fail: "Ezin izan da PDFa sortu nabigatzaile honetan. Probatu «Inprimatu» botoia eta aukeratu «Gorde PDF gisa».",
       confirmClear: "Formulario honetan idatzi duzun guztia ezabatu nahi duzu?",
       cleared: "Formularioko edukia ezabatu da."

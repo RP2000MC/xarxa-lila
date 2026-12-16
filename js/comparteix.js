@@ -19,12 +19,41 @@
   var EXT_PERMESES = /\.(pdf|png|jpe?g)$/i;
   var MIME_PERMESOS = ["application/pdf", "image/png", "image/jpeg"];
 
-  // The box is aria-live, so screen readers already announce it: it is only scrolled into view
-  // (moving focus as well made it be read twice).
-  function mostraEstat(tipus, html) {
-    estat.className = "estat-formulari " + tipus;
-    estat.innerHTML = html;
-    if (estat.scrollIntoView) estat.scrollIntoView({ block: "nearest" });
+  // The box is aria-live. It is emptied first and filled a moment later, because screen readers
+  // often skip a change made in the same tick. "enfoca" moves focus to it (used after a send).
+  var tempsEstat;
+  function buidaEstat() {
+    clearTimeout(tempsEstat);
+    estat.className = "estat-formulari";
+    estat.innerHTML = "";
+  }
+  function mostraEstat(tipus, html, enfoca) {
+    buidaEstat();
+    tempsEstat = setTimeout(function () {
+      estat.className = "estat-formulari " + tipus;
+      estat.innerHTML = html;
+      if (enfoca) {
+        estat.setAttribute("tabindex", "-1");
+        estat.focus();
+      }
+      if (estat.scrollIntoView) estat.scrollIntoView({ block: "nearest" });
+    }, 100);
+  }
+  // The server's own error text is never shown: every failed send gets the same localized message
+  function errorEnviament() {
+    return XL.esc(XL.f(F.sendError, { e: F.unknownError }));
+  }
+  // While sending: form marked busy and submit button disabled
+  function ocupat(si) {
+    boto.disabled = si;
+    boto.textContent = si ? F.sending : F.send;
+    if (si) form.setAttribute("aria-busy", "true");
+    else form.removeAttribute("aria-busy");
+  }
+  // A disabled button can lose focus; after a failed send, give it back so keyboard users aren't lost
+  function tornaFocus() {
+    var a = document.activeElement;
+    if (!a || a === document.body) boto.focus();
   }
   function errorCamp(camp, missatge) {
     var id = camp.id + "-error";
@@ -178,21 +207,28 @@
       body: JSON.stringify(cos),
       credentials: "omit",
       referrerPolicy: "no-referrer"
-    })).then(function (r) { return r.json(); }).then(function (j) { return { ok: !!j.success, error: j.message }; });
+    })).then(function (r) { return r.json(); }).then(function (j) { return { ok: !!j.success }; });
   }
 
-  function confirmacio() {
-    mostraEstat("ok", F.thanks);
+  function confirmacio(extra) {
+    mostraEstat("ok", F.thanks + (extra || ""), true);
     form.reset();
     obert = Date.now();
   }
 
+  // True from the click until the send ends: validation reads the file first, so a double click
+  // must be ignored before aria-busy is set
+  var enviant = false;
+  function allibera() { enviant = false; }
+
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
-    estat.className = "estat-formulari";
-    estat.textContent = "";
+    if (enviant) return; // already checking or sending
+    enviant = true;
+    buidaEstat();
 
-    valida().then(function (errors) {
+    // Promise.resolve first, so an unexpected error in valida() still reaches allibera
+    Promise.resolve().then(valida).then(function (errors) {
       if (errors.length) {
         mostraEstat("error", XL.esc(F.fixFields));
         errors[0].focus();
@@ -214,29 +250,32 @@
         return;
       }
 
-      boto.disabled = true;
-      boto.textContent = F.sending;
+      ocupat(true);
+      var enviat = false;
       var f = campFitxer && campFitxer.files && campFitxer.files[0];
       var preparat = Promise.resolve();
       if (f && servei === "apps-script") {
         preparat = aBase64(f).then(function (b64) { dades.fitxer = { nom: f.name, tipus: f.type, base64: b64 }; });
       }
-      preparat
+      return preparat
         .then(function () { return servei === "web3forms" ? enviaWeb3forms(dades) : enviaAppsScript(dades); })
         .then(function (r) {
           if (r && r.ok) {
-            confirmacio();
-            if (f && servei === "web3forms") {
-              estat.innerHTML += "<br><em>" + XL.esc(F.textOnly) + "</em>";
-            }
+            enviat = true;
+            confirmacio(f && servei === "web3forms" ? "<br><em>" + XL.esc(F.textOnly) + "</em>" : "");
           } else {
-            mostraEstat("error", XL.esc(XL.f(F.sendError, { e: (r && r.error) || F.unknownError })));
+            // r.codi ("limit", "mida", "tipus", "dades", "error") is not shown; the generic message
+            // already says to try again later, which also fits "limit"
+            mostraEstat("error", errorEnviament());
           }
         })
         .catch(function () {
           mostraEstat("error", XL.esc(F.networkError));
         })
-        .then(function () { boto.disabled = false; boto.textContent = F.send; });
-    });
+        .then(function () {
+          ocupat(false);
+          if (!enviat) tornaFocus();
+        });
+    }).then(allibera, allibera);
   });
 })();

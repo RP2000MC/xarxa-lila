@@ -5,12 +5,13 @@
      (format PDF 1.4, font Helvetica estàndard, codificació WinAnsi, que inclou
      tots els accents del català, la ç i la l·l).
    - No envia ni desa res. Les dades només viuen a la memòria de la pàgina.
+   - The file is always named document-YYYY-MM-DD.pdf. The old data-fulleto-fitxer
+     attribute is no longer used for the name (a topic in the name would show in Downloads).
 
    Ús a l'HTML:
      <form data-fulleto
            data-fulleto-titol="Resum per a la denúncia"
            data-fulleto-subtitol="Preparat per la persona que denuncia"
-           data-fulleto-fitxer="resum-denuncia.pdf"
            data-fulleto-llista="victima"      ← clau de DADES.fulletons (llista «què cal portar»)
            autocomplete="off">
        <fieldset> <legend>Secció</legend>
@@ -28,18 +29,40 @@
   function P() { return T().pdf || {}; }
   function fmt(s, v) { return String(s || "").replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }); }
 
-  /* ---------------- Amplades de Helvetica (1/1000 em) per partir línies ---------------- */
-  var AMPLADES = {
-    32: 278, 33: 278, 34: 355, 35: 556, 36: 556, 37: 889, 38: 667, 39: 191, 40: 333, 41: 333, 42: 389, 43: 584,
-    44: 278, 45: 333, 46: 278, 47: 278, 48: 556, 49: 556, 50: 556, 51: 556, 52: 556, 53: 556, 54: 556, 55: 556,
-    56: 556, 57: 556, 58: 278, 59: 278, 60: 584, 61: 584, 62: 584, 63: 556, 64: 1015, 65: 667, 66: 667, 67: 722,
-    68: 722, 69: 667, 70: 611, 71: 778, 72: 722, 73: 278, 74: 500, 75: 667, 76: 556, 77: 833, 78: 722, 79: 778,
-    80: 667, 81: 778, 82: 722, 83: 667, 84: 611, 85: 722, 86: 667, 87: 944, 88: 667, 89: 667, 90: 611, 91: 278,
-    92: 278, 93: 278, 94: 469, 95: 556, 96: 333, 97: 556, 98: 556, 99: 500, 100: 556, 101: 556, 102: 278,
-    103: 556, 104: 556, 105: 222, 106: 222, 107: 500, 108: 222, 109: 833, 110: 556, 111: 556, 112: 556, 113: 556,
-    114: 333, 115: 500, 116: 278, 117: 556, 118: 500, 119: 722, 120: 500, 121: 500, 122: 500, 123: 334, 124: 260,
-    125: 334, 126: 584
-  };
+  /* ---------------- Helvetica widths (1/1000 em) for line breaking ---------------- */
+  // From Adobe's AFM files for Helvetica and Helvetica-Bold. Index = WinAnsi byte - 32 (0 = byte not used).
+  var AMPLADES = [
+    278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278,
+    556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556,
+    1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+    667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556,
+    333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+    556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584, 0,
+    556, 0, 222, 556, 333, 1000, 556, 556, 333, 1000, 667, 333, 1000, 0, 611, 0,
+    0, 222, 222, 333, 333, 350, 556, 1000, 333, 1000, 500, 333, 944, 0, 500, 667,
+    278, 333, 556, 556, 556, 556, 260, 556, 333, 737, 370, 556, 584, 333, 737, 333,
+    400, 584, 333, 333, 333, 556, 537, 278, 333, 333, 365, 556, 834, 834, 834, 611,
+    667, 667, 667, 667, 667, 667, 1000, 722, 667, 667, 667, 667, 278, 278, 278, 278,
+    722, 722, 778, 778, 778, 778, 778, 584, 778, 722, 722, 722, 722, 667, 667, 611,
+    556, 556, 556, 556, 556, 556, 889, 500, 556, 556, 556, 556, 278, 278, 278, 278,
+    556, 556, 556, 556, 556, 556, 556, 584, 611, 556, 556, 556, 556, 500, 556, 500
+  ];
+  var AMPLADES_NEGRETA = [
+    278, 333, 474, 556, 556, 889, 722, 238, 333, 333, 389, 584, 278, 333, 278, 278,
+    556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 333, 333, 584, 584, 584, 611,
+    975, 722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778,
+    667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 333, 278, 333, 584, 556,
+    333, 556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611,
+    611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500, 389, 280, 389, 584, 0,
+    556, 0, 278, 556, 500, 1000, 556, 556, 333, 1000, 667, 333, 1000, 0, 611, 0,
+    0, 278, 278, 500, 500, 350, 556, 1000, 333, 1000, 556, 333, 944, 0, 500, 667,
+    278, 333, 556, 556, 556, 556, 280, 556, 333, 737, 370, 556, 584, 333, 737, 333,
+    400, 584, 333, 333, 333, 611, 556, 278, 333, 333, 365, 556, 834, 834, 834, 611,
+    722, 722, 722, 722, 722, 722, 1000, 722, 667, 667, 667, 667, 278, 278, 278, 278,
+    722, 722, 778, 778, 778, 778, 778, 584, 778, 722, 722, 722, 722, 667, 667, 611,
+    556, 556, 556, 556, 556, 556, 889, 556, 556, 556, 556, 556, 278, 278, 278, 278,
+    611, 611, 611, 611, 611, 611, 611, 584, 611, 611, 611, 611, 611, 556, 611, 556
+  ];
   // Caràcters Unicode que WinAnsi té a la franja 0x80–0x9F
   var ESPECIALS = {
     0x20AC: 0x80, 0x201A: 0x82, 0x0192: 0x83, 0x201E: 0x84, 0x2026: 0x85, 0x2020: 0x86, 0x2021: 0x87, 0x02C6: 0x88,
@@ -47,32 +70,90 @@
     0x201D: 0x94, 0x2022: 0x95, 0x2013: 0x96, 0x2014: 0x97, 0x02DC: 0x98, 0x2122: 0x99, 0x0161: 0x9A, 0x203A: 0x9B,
     0x0153: 0x9C, 0x017E: 0x9E, 0x0178: 0x9F
   };
+  // Characters WinAnsi lacks, written with ones it has ("" = drop it)
+  var EQUIVALENTS = {
+    0x2010: "-", 0x2011: "-", 0x2012: "-", 0x2043: "-", 0x2212: "-", 0x2015: "\u2014",
+    0x201B: "\u2018", 0x201F: "\u201C", 0x2032: "'", 0x2033: "\u201D", 0x2035: "'",
+    0x2023: "\u2022", 0x25AA: "\u2022", 0x25CF: "\u2022", 0x25E6: "\u2022", 0x2219: "\u00B7",
+    0x2027: "\u00B7", 0x22C5: "\u00B7", 0x2024: ".", 0x2025: "..", 0x2044: "/", 0x2215: "/",
+    0x2190: "<-", 0x2192: "->", 0x2264: "<=", 0x2265: ">=", 0x2248: "~", 0x2116: "No",
+    0x013F: "L\u00B7", 0x0140: "l\u00B7", 0x0141: "L", 0x0142: "l", 0x0110: "D", 0x0111: "d",
+    0x0126: "H", 0x0127: "h", 0x0131: "i", 0x0132: "IJ", 0x0133: "ij", 0x0149: "'n", 0x0166: "T", 0x0167: "t",
+    0x017F: "s", 0x1E9E: "SS",
+    0x2002: " ", 0x2003: " ", 0x2004: " ", 0x2005: " ", 0x2006: " ", 0x2007: " ", 0x2008: " ", 0x2009: " ",
+    0x200A: " ", 0x202F: " ", 0x205F: " ", 0x3000: " ",
+    0x200B: "", 0x200C: "", 0x200D: "", 0x2060: "", 0xFE0E: "", 0xFE0F: "", 0xFEFF: ""
+  };
+  // Combining accents, left over after NFD
+  var MARQUES = /[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff\u20d0-\u20ff\ufe20-\ufe2f]/g;
 
-  function ampladaCaracter(ch) {
-    var c = ch.charCodeAt(0);
-    if (AMPLADES[c]) return AMPLADES[c];
-    var base = ch.normalize ? ch.normalize("NFD").charAt(0) : ch;
-    return AMPLADES[base.charCodeAt(0)] || 556;
+  // WinAnsi byte for a UTF-16 code, or 0 if WinAnsi doesn't have it
+  function codiDirecte(c) {
+    if (c >= 32 && c < 127) return c;
+    if (c >= 0xA0 && c <= 0xFF) return c;
+    return ESPECIALS[c] || 0;
   }
+  // Bytes for a string whose characters are all in WinAnsi, or null
+  function codisDirectes(s) {
+    var r = [];
+    for (var i = 0; i < s.length; i++) {
+      var b = codiDirecte(s.charCodeAt(i));
+      if (!b) return null;
+      r.push(b);
+    }
+    return r;
+  }
+  // Bytes for one character. One WinAnsi lacks becomes a close one (ș → s, ł → l, ŀ → l·)
+  // and only becomes "?" when nothing fits (emoji, other alphabets).
+  function translitera(ch) {
+    var c = ch.charCodeAt(0), r = codisDirectes(ch);
+    if (r) return r;
+    if (ch.length === 1 && EQUIVALENTS.hasOwnProperty(c)) return codisDirectes(EQUIVALENTS[c]);
+    if (ch.length === 1 && c < 32) return [32];
+    if (ch.normalize) {
+      var d = ch.normalize("NFD"), base = d.replace(MARQUES, ""), marques = d.match(MARQUES) || [];
+      if (codisDirectes(base)) {
+        // keep an accent WinAnsi has (ǘ → ü), drop the others (ő → o)
+        for (var i = 0; i < marques.length; i++) {
+          r = codisDirectes((base + marques[i]).normalize("NFC"));
+          if (r) return r;
+        }
+        return codisDirectes(base);
+      }
+      r = codisDirectes(ch.normalize("NFKD").replace(MARQUES, "")); // ligatures, full-width letters…
+      if (r && r.length) return r;
+    }
+    return [63];
+  }
+  var CODIS = {}; // cache: character → bytes
+  // Converts Unicode text to the WinAnsi bytes that will be printed
+  function codisText(txt) {
+    // soft hyphen dropped: WinAnsi byte 0xAD prints as a visible hyphen mid-word
+    txt = String(txt).replace(/\t/g, "    ").replace(/\u00A0/g, " ").replace(/\u00AD/g, "");
+    if (txt.normalize) txt = txt.normalize("NFC"); // e + combining accent → é
+    var r = [];
+    for (var i = 0; i < txt.length; i++) {
+      var ch = txt.charAt(i), c = txt.charCodeAt(i);
+      // keep surrogate pairs (emoji…) together, so each one becomes a single "?"
+      if (c >= 0xD800 && c <= 0xDBFF && i + 1 < txt.length) { ch = txt.substr(i, 2); i++; }
+      if (!CODIS.hasOwnProperty(ch)) CODIS[ch] = translitera(ch);
+      Array.prototype.push.apply(r, CODIS[ch]);
+    }
+    return r;
+  }
+
   function amplada(txt, mida, negreta) {
-    var t = 0;
-    for (var i = 0; i < txt.length; i++) t += ampladaCaracter(txt.charAt(i));
-    return t * mida / 1000 * (negreta ? 1.07 : 1);
+    var taula = negreta ? AMPLADES_NEGRETA : AMPLADES, b = codisText(txt), t = 0;
+    for (var i = 0; i < b.length; i++) t += taula[b[i] - 32] || 556;
+    return t * mida / 1000;
   }
 
   // Converteix text Unicode a una cadena de bytes WinAnsi, escapada per a un string PDF
   function winAnsi(txt) {
-    var s = "";
-    txt = String(txt).replace(/\t/g, "    ").replace(/ /g, " ");
-    for (var i = 0; i < txt.length; i++) {
-      var c = txt.charCodeAt(i), b;
-      if (c >= 32 && c < 127) b = c;
-      else if (c >= 0xA0 && c <= 0xFF) b = c;
-      else if (ESPECIALS[c]) b = ESPECIALS[c];
-      else if (c === 0x2010 || c === 0x2011 || c === 0x2212) b = 45;
-      else b = 63; // «?» per als caràcters que la font no té (emojis, etc.)
-      if (b === 40 || b === 41 || b === 92) s += "\\" + String.fromCharCode(b);
-      else s += String.fromCharCode(b);
+    var b = codisText(txt), s = "";
+    for (var i = 0; i < b.length; i++) {
+      if (b[i] === 40 || b[i] === 41 || b[i] === 92) s += "\\" + String.fromCharCode(b[i]);
+      else s += String.fromCharCode(b[i]);
     }
     return s;
   }
@@ -177,12 +258,23 @@
     }
     this.y -= 3;
   };
+  // Title and subtitle wrap within the margins; the band grows by one line height per extra line
   DocumentPDF.prototype.capcalera = function (titol, subtitol) {
-    var h = 92;
+    var titols = parteix(titol, 19, true, this.amplaUtil), interTitol = 23;
+    var subs = subtitol ? parteix(subtitol, 10, false, this.amplaUtil) : [], interSub = 13;
+    var h = 92 + (titols.length - 1) * interTitol + Math.max(subs.length - 1, 0) * interSub;
     this.rectangle(0, this.alt - h, this.ample, h, [67, 32, 106]);
     this.rectangle(0, this.alt - h, this.ample, 4, [246, 196, 83]);
-    this.textA(titol, this.marge, this.alt - 44, 19, true, [255, 255, 255]);
-    if (subtitol) this.textA(subtitol, this.marge, this.alt - 66, 10, false, [239, 230, 249]);
+    var y = this.alt - 44, i;
+    for (i = 0; i < titols.length; i++) {
+      if (i) y -= interTitol;
+      this.textA(titols[i], this.marge, y, 19, true, [255, 255, 255]);
+    }
+    y -= 22;
+    for (i = 0; i < subs.length; i++) {
+      if (i) y -= interSub;
+      this.textA(subs[i], this.marge, y, 10, false, [239, 230, 249]);
+    }
     this.y = this.alt - h - 14;
   };
   DocumentPDF.prototype.caixaNota = function (txt) {
@@ -303,6 +395,12 @@
     return seccions;
   }
 
+  // Neutral file name (document-YYYY-MM-DD.pdf, local date), so the downloads list doesn't reveal the topic
+  function nomFitxer() {
+    var d = new Date();
+    return "document-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ".pdf";
+  }
+
   function avui() {
     var d = new Date();
     return ("0" + d.getDate()).slice(-2) + "/" + ("0" + (d.getMonth() + 1)).slice(-2) + "/" + d.getFullYear();
@@ -339,7 +437,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement("a");
     a.href = url;
-    a.download = conf.fitxer;
+    a.download = nomFitxer();
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -396,7 +494,6 @@
     return {
       titol: form.getAttribute("data-fulleto-titol") || dades.titol || "",
       subtitol: form.getAttribute("data-fulleto-subtitol") || dades.subtitol || "",
-      fitxer: form.getAttribute("data-fulleto-fitxer") || "resum.pdf",
       intro: dades.intro || "",
       titolLlista: dades.titolLlista || "",
       llista: dades.portar || [],
@@ -406,8 +503,15 @@
 
   /* ---------------- Connexió amb els formularis de la pàgina ---------------- */
   function connecta(form) {
-    var estat = form.querySelector("[data-estat-fulleto]");
-    function avisa(msg) { if (estat) { estat.className = "estat-formulari info"; estat.textContent = msg; } }
+    var estat = form.querySelector("[data-estat-fulleto]"), temps;
+    // The box is aria-live: empty it, then fill it a moment later, so screen readers notice the change
+    function avisa(msg) {
+      if (!estat) return;
+      clearTimeout(temps);
+      estat.className = "estat-formulari";
+      estat.textContent = "";
+      temps = setTimeout(function () { estat.className = "estat-formulari info"; estat.textContent = msg; }, 100);
+    }
     form.addEventListener("submit", function (ev) { ev.preventDefault(); });
     form.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-accio]");

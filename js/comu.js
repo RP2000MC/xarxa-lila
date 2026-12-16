@@ -2,7 +2,8 @@
    Xarxa Lila — shared code for every page
    - Quick exit (button + Esc key) using location.replace
    - Helpline strip, header, language switcher, menu, footer
-   - "Browse without leaving a trace" dialog
+   - "Browse without leaving a trace" dialog (with its own quick exit button)
+   - Links between pages of the site replace the history entry (see enllacosSenseRastre)
    - Content warning (if the page has <body data-avis-contingut>)
    - Small helpers to render data (XL.text, XL.enllac…)
    Interface text comes from js/i18n.js, chosen by <html lang="…">.
@@ -246,6 +247,8 @@
     var d = document.createElement("dialog");
     d.id = "dialeg-privadesa";
     d.setAttribute("aria-labelledby", "titol-privadesa");
+    // showModal() makes the rest of the page inert, fixed Quick exit button included,
+    // so the dialog has its own Quick exit button (sticky at the bottom).
     d.innerHTML =
       '<div class="dialeg-cos">' +
       '<button type="button" class="boto boto--secundari tanca" data-tanca-dialeg aria-label="' + esc(T.close) + '">' + icones.tanca + "</button>" +
@@ -254,8 +257,11 @@
       '<ul class="llista-si">' + (T.privacyItems || []).map(function (i) { return "<li>" + i + "</li>"; }).join("") + "</ul>" +
       '<p class="petit">' + esc(T.privacyNote) + "</p>" +
       '<div class="botons"><button type="button" class="boto" data-tanca-dialeg>' + esc(T.gotIt) + "</button></div>" +
-      "</div>";
+      "</div>" +
+      '<div class="dialeg-sortida"><button type="button" class="sortida-rapida" data-sortida-dialeg aria-label="' +
+        esc(T.exitLabel || "Quick exit") + '">' + icones.sortida + "<span>" + esc(T.exitText || "Quick exit") + "</span></button></div>";
     document.body.appendChild(d);
+    $("[data-sortida-dialeg]", d).addEventListener("click", sortidaRapida);
 
     document.addEventListener("click", function (ev) {
       if (ev.target.closest("[data-obre-privadesa]")) {
@@ -268,6 +274,30 @@
       }
     });
     d.addEventListener("click", function (ev) { if (ev.target === d && d.close) d.close(); });
+  }
+
+  /* ---------------- Links between pages ---------------- */
+  // Same-site links (#parts of a page too) use location.replace, so a whole visit is one history
+  // entry and the quick exit then replaces it: Back doesn't show earlier pages of this site.
+  function enllacosSenseRastre() {
+    var r = document.createElement("a");
+    r.href = arrel || "./";
+    var base = r.href.split(/[?#]/)[0]; // site root as an absolute URL
+    document.addEventListener("click", function (ev) {
+      if (ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+      var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+      if (!a || a.hasAttribute("download")) return;
+      var finestra = a.getAttribute("target");
+      if (finestra && finestra.toLowerCase() !== "_self") return;
+      var url = a.href;
+      if (typeof url !== "string" || url.indexOf(base) !== 0) return; // other sites, tel:, mailto:
+      var cami = url.split(/[?#]/)[0];
+      if (!/(\.html?|\/)$/i.test(cami)) return; // pages only, not PDFs or images
+      // A #link to a part of this same page also goes through replace(): the browser still
+      // scrolls there, moves the focus start and fires hashchange, but adds no Back step.
+      ev.preventDefault();
+      window.location.replace(url);
+    });
   }
 
   /* ---------------- Footer ---------------- */
@@ -313,6 +343,7 @@
     pintaDialegPrivadesa();
     pintaPeu();
     activaSelectorsIdioma();
+    enllacosSenseRastre();
     $$("[data-icona]").forEach(function (n) { if (icones[n.getAttribute("data-icona")]) n.innerHTML = icones[n.getAttribute("data-icona")]; });
     document.dispatchEvent(new CustomEvent("xl:llest"));
   }

@@ -4,6 +4,8 @@
    Qualsevol element amb data-pinta="…" s'omple sol. Exemples:
      <div data-pinta="contactes" data-etiqueta="victimes"></div>
      <ul  data-pinta="recursos" data-categoria="retirada"></ul>
+     <div data-pinta="recursos" data-categoria="comunitat" data-excloure="pandoras-aquarium"></div>
+       (data-excloure: resource ids to leave out, separated by commas or spaces)
      <div data-pinta="faq" data-grup="victimes"></div>
      <div data-pinta="infografies"></div>        (amb filtres per categoria)
      <div data-pinta="glossari"></div>  <ol data-pinta="fonts"></ol>
@@ -155,6 +157,9 @@
 
     recursos: function (el) {
       var ll = filtra(D.recursos, "categoria", el.getAttribute("data-categoria"));
+      // data-excloure="id1,id2" leaves those resources out (e.g. one already shown in the forum box)
+      var fora = (el.getAttribute("data-excloure") || "").split(/[\s,]+/);
+      ll = ll.filter(function (r) { return fora.indexOf(r.id) < 0; });
       if (!ll.length) return senseDades(el, "recursos");
       var graella = el.hasAttribute("data-graella");
       el.innerHTML = '<ul class="recursos' + (graella ? " recursos--graella" : "") + '">' + ll.map(function (r) {
@@ -279,7 +284,7 @@
 
     forum: function (el) {
       var f = (D.lloc || {}).forum || {};
-      el.innerHTML = '<div class="caixa caixa--lila"><h3 style="margin-top:0">' + X.text(f.nom || T.forumDefault) + "</h3>" +
+      el.innerHTML = '<div class="caixa caixa--lila"><h3 style="margin-top:0">' + X.text(f.nom || T.forumDefault) + marcaVerificar(f) + "</h3>" +
         "<p>" + enLinia(f.descripcio || "") + "</p>" +
         '<p class="petit">' + X.esc(T.forumNote) + '</p>' +
         (X.esUrlValida(f.url) ? '<a class="boto" href="' + X.esc(f.url) + '" rel="noopener noreferrer" target="_blank">' + X.esc(T.forumBtn) + X.novaPestanya + '</a>' : '<p><span class="placeholder">' + X.esc(f.url || "[URL_FORUM_MODERAT]") + "</span></p>") +
@@ -358,13 +363,22 @@
       pas.insertBefore(d, marca || null);
     });
   }
-  // A link to something inside a folded step (#…) opens that step first.
+  // A link to a step (#pas-2) or to something inside a folded step opens that step first.
+  // Runs after the steps are folded, on load and on every hash change.
   function obreDesti() {
-    var id = decodeURIComponent((location.hash || "").slice(1));
+    var id = (location.hash || "").slice(1);
+    // A malformed hash (#%) would make decodeURIComponent throw: then use it as it is.
+    try { id = decodeURIComponent(id); } catch (e) {}
     var desti = id && document.getElementById(id);
     if (!desti) return;
+    var obert = false;
+    // The target is the step itself: open its own "How to do it" part.
+    var propi = desti.matches("li.pas") && desti.querySelector(":scope > details.pas-detall");
+    if (propi && !propi.open) { propi.open = true; obert = true; }
     var d = desti.closest("details");
-    if (d && !d.open) { d.open = true; desti.scrollIntoView(); }
+    if (d && !d.open) { d.open = true; obert = true; }
+    // A step is scrolled to even if it was already open: the blocks above it may have grown.
+    if (obert || propi) desti.scrollIntoView();
   }
 
   function inicia() {

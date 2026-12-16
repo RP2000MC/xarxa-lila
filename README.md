@@ -97,6 +97,8 @@ The form **needs no server**. Two options; choose one in `dades/lloc.js` → `fo
 
 Accepts files: saves them in a **private** Google Drive folder, emails you, and can log every submission in a spreadsheet for peer review.
 
+> **Important: every time you change `Codi.gs`, deploy it again.** Paste the new code into the Apps Script editor, save, then **Deploy → Manage deployments → pencil (edit) → Version: New version → Deploy**. The URL stays the same, so the `lloc.js` files don't change. Until you do this, the website keeps using the old code.
+
 1. Sign in to the project's Gmail (`lilaxarxa@gmail.com`).
 2. In Google Drive, create a folder, e.g. "Xarxa Lila · Received resources". **Don't share it publicly.** Open it and copy the ID from the address: `https://drive.google.com/drive/folders/`**`THIS_PART`**.
 3. (Optional) Create a spreadsheet "Xarxa Lila · Review" and copy its ID: `https://docs.google.com/spreadsheets/d/`**`THIS_PART`**`/edit`.
@@ -112,15 +114,22 @@ Accepts files: saves them in a **private** Google Drive folder, emails you, and 
    - Who has access: **Anyone**. This is needed so the public website can send data to it; nobody can see the folder or the email.
    - **Deploy**, then copy the **Web app URL** (it ends in `/exec`).
 8. Paste it into `formulari.urlAppsScript` in `dades/lloc.js`, `es/dades/lloc.js`, `ca/dades/lloc.js` and `eu/dades/lloc.js`, and keep `servei: "apps-script"`.
-9. Test it: send a test resource (any PDF) and check that the email arrives and the file is in the folder.
+9. Test it: send a test resource (any PDF) and check that the email arrives and the file is in the folder (its name ends in `.revisar` and Drive shows no preview).
 
-**If you change `Codi.gs` later:** Deploy → Manage deployments → pencil → Version: **New version** → Deploy. The URL stays the same.
+**How received files are stored:**
+- Files are saved **without a preview**, so nobody sees an image by accident: Drive shows no thumbnail. The name has only the date, the time, the resource type and the real extension, plus `.revisar` at the end, e.g. `2026-12-16 1530 - document.pdf.revisar`. The sender's original file name is not kept (it could identify them).
+- **To check a file:** read the description in the email first. If it looks like a real resource, download the file and remove `.revisar` from the end of its name; then it opens normally. If it could be an intimate image or a deepfake, **delete it without opening it** (from Drive and from the bin).
+- If Drive ever recognises the file type anyway (so it could show a preview), the email ends with a warning: then don't preview it in Drive either.
+- The order is always: save the file → add a row to the spreadsheet → send the email. If anything fails before the email is sent, the file goes to the Drive bin and the row's "Estat" column says so, so no file sits in the folder without anyone knowing.
 
-Limits: a free Gmail account can send about 100 emails a day from Apps Script; the code also caps submissions at 30 per hour (`MAXIM_PER_HORA`).
+**Limits** (in `CONFIG`, all submissions together): 30 per hour (`MAXIM_PER_HORA`), 40 per day (`MAX_DIA`) and 150 MB of files per day (`MAX_MB_DIA`). A free Gmail account can send about 100 emails a day from Apps Script; if the daily email quota is used up, the submission is refused before anything is saved. When a limit is reached, the submission is refused and the website shows an error message.
+
+When something fails, the script answers with a short code instead of a sentence: `{ok: false, codi: "dades" | "mida" | "tipus" | "limit" | "error"}` (missing or invalid data, file too big, file type not allowed, a limit reached, anything else). The website shows its own message in each language.
 
 **Form safety:**
 - A hidden honeypot field, and submissions made in under 3 seconds are discarded (bots).
 - Only PDF, PNG or JPG up to 10 MB, checked by the file's first bytes (not its name), both on the website and in Apps Script. Images are only accepted as infographics.
+- Text that starts with `=`, `+`, `-` or `@` is saved in the spreadsheet as plain text, never as a formula.
 - A very visible warning: never upload intimate images or deepfakes. If one ever arrives: **don't open or forward it**, delete it from Drive and from the bin, and if a minor appears in it, report it to the police.
 
 ### Option B: Web3Forms (simpler, no files)

@@ -37,7 +37,8 @@ DADES.lloc = {
   forum: {
     nom: "Pandora's Aquarium (Pandora's Project)",
     url: "https://pandys.org/community/",
-    descripcio: "A free online forum and chat where survivors of any kind of sexual violence, and the people who support them, talk to each other. It's run entirely by volunteers who are survivors themselves, it's in English, and it's for people aged 16 and over."
+    descripcio: "A free online forum and chat where survivors of any kind of sexual violence, and the people who support them, talk to each other. It's run entirely by volunteers who are survivors themselves, it's in English, and it's for people aged 16 and over.",
+    verificar: true
   },
 
   // University support service

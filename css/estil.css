@@ -234,6 +234,9 @@ kbd {
 .selector-idioma li a[aria-current="true"] {
   font-weight: 700; color: var(--violet); background: var(--lilac-soft); box-shadow: inset 3px 0 0 var(--violet);
 }
+/* The list is light even inside the dark strip and footer, so its focus ring is dark again */
+.selector-idioma details ul { --anell: var(--violet); }
+.selector-idioma li a:focus-visible { outline-offset: -3px; }
 
 /* ---------- Header ---------- */
 .capcalera {
@@ -301,7 +304,11 @@ kbd {
 .sortida-rapida svg { width: 1.25rem; height: 1.25rem; flex: none; }
 .sortida-rapida:hover { background: var(--red-dark); }
 .sortida-rapida:active { transform: translateY(1px); }
-.sortida-rapida:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* Double ring: ink close to the button, white outside it, so it shows on light and dark sections */
+.sortida-rapida:focus-visible {
+  outline: 3px solid #fff; outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--ink), 0 8px 24px rgba(31, 20, 36, .25);
+}
 .sortida-rapida kbd {
   font-size: .75rem; font-weight: 600; background: rgba(255,255,255,.18); border: 0; color: #fff;
   border-radius: 3px; padding: .05rem .4rem;
@@ -764,10 +771,15 @@ legend { padding: 0 .5rem 0 0; font-family: var(--serif); font-size: 1.3rem; fon
 .boto svg { width: 1.15rem; height: 1.15rem; }
 
 .estat-formulari { border-radius: 0 var(--radi) var(--radi) 0; padding: 1rem 1.2rem; font-weight: 600; }
-.estat-formulari:empty { display: none; }
 .estat-formulari.ok { background: var(--green-soft); border-left: 4px solid var(--green); color: #143d2b; }
 .estat-formulari.error { background: var(--red-soft); border-left: 4px solid var(--red); color: #5c0f22; }
 .estat-formulari.info { background: var(--lilac-soft); border-left: 4px solid var(--violet); }
+/* Empty: takes no space but stays in the accessibility tree (display:none could make
+   screen readers miss the aria-live message when it is filled in). After the rules above.
+   position:absolute also takes it out of the form grid, so it adds no extra gap. */
+.estat-formulari:empty { position: absolute; padding: 0; margin: 0; border: 0; min-height: 0; }
+/* The thanks message gets focus after a send (tabindex=-1): show where the focus went */
+.estat-formulari:focus { outline: 3px solid var(--violet); outline-offset: 2px; }
 
 /* ---------- Privacy dialog ---------- */
 dialog {
@@ -779,6 +791,12 @@ dialog::backdrop { background: rgba(31, 20, 36, .55); }
 dialog .dialeg-cos { padding: 1.75rem 1.75rem 1.5rem; }
 dialog h2 { margin-top: 0; font-size: 1.75rem; padding-right: 3.75rem; }
 dialog .tanca { position: absolute; right: .9rem; top: .9rem; padding: .6rem; min-width: 48px; }
+/* The dialog's own Quick exit (the fixed one is inert while the dialog is open) */
+dialog .dialeg-sortida {
+  position: sticky; bottom: 0; display: flex; justify-content: flex-end;
+  padding: .75rem 1.75rem 1rem; background: var(--paper); border-top: 1px solid var(--rule);
+}
+dialog .sortida-rapida { position: static; box-shadow: none; }
 
 /* ---------- Footer ---------- */
 .peu { background: var(--ink); color: #cfc5d6; font-size: .97rem; padding-block: 3.5rem 7.5rem; margin-top: 0; }
