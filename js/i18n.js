@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Xarxa Lila — interface text in every language (en / es / ca)
+   Xarxa Lila — interface text in every language (en / es / ca / eu)
    --------------------------------------------------------------------------
    The page language comes from <html lang="…">. Page content lives in the
    HTML files and in each language's dades/ folder; this file only holds the
@@ -313,6 +313,111 @@ window.XL_TEXTOS = {
       unknownError: "error desconegut",
       networkError: "No s'ha pogut enviar (problema de connexió). Torna-ho a provar més tard o escriu-nos a l'adreça del peu de pàgina."
     }
+  },
+
+  eu: {
+    skip: "Joan edukira",
+    helplines: "Laguntza-telefonoak",
+    privacyBtn: "Nabigatu arrastorik utzi gabe",
+    menu: "Menua",
+    mainNav: "Atal nagusiak",
+    language: "Hizkuntza",
+    home: "Hasiera",
+    sections: {
+      victimes: "Zuri gertatu bazaizu",
+      testimonis: "Jaso baduzu",
+      informacio: "Ulertzeko",
+      comparteix: "Partekatu baliabide bat"
+    },
+    contentWarning: "<strong>Edukiari buruzko oharra:</strong> orri honek sexu-indarkeria digitalaz hitz egiten du. Irakurri zure erritmoan, eta egin atseden behar duzunean. Berehala irten nahi baduzu, sakatu <kbd>Esc</kbd>.",
+    exitText: "Irteera azkarra",
+    exitLabel: "Irteera azkarra: irten web honetatik oraintxe bertan (Esc teklarekin ere bai)",
+    close: "Itxi",
+    privacyTitle: "Nabigatu arrastorik utzi gabe",
+    privacyIntro: "Gailua beste norbaitekin partekatzen baduzu edo norbaitek begira dezakeela uste baduzu, aholku hauek zure burua babesten lagunduko dizute:",
+    privacyItems: [
+      "<strong>Erabili leiho pribatu bat.</strong> Chrome eta Edge: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Mugikorrean: nabigatzailearen menua → «Ezkutuko fitxa berria» edo «Fitxa pribatu berria».",
+      "<strong>Ezabatu historia</strong> leiho pribaturik erabili ez baduzu: <kbd>Ctrl</kbd>+<kbd>H</kbd> sakatuta, historia irekitzen da. Web honetako orriak bakarrik ezaba ditzakezu, dena ezabatu beharrean (dena ezabatzeak arreta erakar dezake).",
+      "<strong>Irteera azkarra:</strong> izkinako botoiak edo <kbd>Esc</kbd> teklak eguraldi-webgune batera eramaten zaitu. Orri hau ordeztu egiten da, eta «Atzera» botoiak ez zaitu hona itzuliko. Hala ere, lehenago ireki dituzun web honetako beste orriak historian geratzen dira.",
+      "<strong>Deiak:</strong> Espainian saltzen diren mugikor askotan, 016 zenbakira egindako deiak ez dira dei-erregistroan gordetzen. Hala ere, begiratu historia eta ezabatu deia agertzen bada.",
+      "Ahal baduzu, erabili erasotzaileak sarbiderik ez duen gailu bat (konfiantzako pertsona batena, liburutegikoa…)."
+    ],
+    privacyNote: "Web honek ez du erabiltzen ez cookierik, ez analitikarik, ez jarraitzailerik, eta ez du gordetzen idazten duzun ezer. Salaketa prestatzeko formularioek zure nabigatzailearen barruan funtzionatzen dute: ez dira inora bidaltzen.",
+    gotIt: "Ulertuta",
+    disclaimer: "Unibertsitateko proiektua. Ez ditu ordezten lege-, mediku- edo psikologia-aholkularitza profesionalak. Arriskuan bazaude, deitu 112 zenbakira.",
+    footerSections: "Atalak",
+    footerPrivacy: "Pribatutasuna",
+    footerPrivacyText: "Cookierik, analitikarik eta jarraitzailerik gabe. Ez dugu gordetzen idazten duzun ezer. «Partekatu baliabide bat» formularioak bakarrik bidaltzen dizkigu datuak, eta zuk jartzen dituzunak bakarrik.",
+    footerPrivacyLink: "Nola nabigatu arrastorik utzi gabe",
+    footerContact: "Kontaktua",
+    lastUpdated: "Azken eguneratzea:",
+    escHint: "Sakatu <kbd>Esc</kbd> edozein unetan azkar irteteko.",
+    newTab: "(fitxa berri batean irekitzen da)",
+    callPrefix: "Deitu: ",
+    website: "Webgunea",
+    /* Months in the genitive. dateFormat gives "2026ko abenduaren 10a", correct
+       for the current revision date. Check the suffixes by hand if the date's
+       year ends in 1 or 5 (needs "-eko") or the day is 11 or 31 (no "-a"). */
+    months: ["urtarrilaren", "otsailaren", "martxoaren", "apirilaren", "maiatzaren", "ekainaren", "uztailaren", "abuztuaren", "irailaren", "urriaren", "azaroaren", "abenduaren"],
+    dateFormat: "{y}ko {m} {d}a",
+    noData: "[Datu-fitxategi honek ez du edukirik oraindik.]",
+    dataError: "Ezin izan da orriaren zati hau kargatu. Saiatu berriro kargatzen.",
+    verify: "EGIAZTATU",
+    verifyTitle: "Argitaratu aurretik egiaztatu beharreko datua",
+    verifyLaw: "INDARREKO LEGEAREKIN EGIAZTATU",
+    status: "Egoera:",
+    officialText: "Testu ofiziala",
+    source: "Iturria:",
+    accessed: "Kontsulta-data:",
+    myth: "Mitoa",
+    fact: "Errealitatea",
+    copy: "Kopiatu mezua",
+    copied: "Kopiatuta!",
+    copyFail: "Hautatu testua eta kopiatu eskuz.",
+    all: "Guztiak",
+    filterBy: "Iragazi gaiaren arabera",
+    infographic: "infografia",
+    infographics: "infografia", // after a number Basque uses the bare noun: "3 infografia"
+    forumDefault: "Laguntza-komunitatea",
+    forumNote: "Kanpoko komunitate moderatu bat da; ez dugu guk kudeatzen. Ezer partekatu aurretik, irakurri bertako arauak, eta ez argitaratu inoiz irudirik.",
+    forumBtn: "Joan komunitatera",
+    uniWeb: "Zerbitzuaren webgunea",
+    progress: "{t} urratsetatik {n} eginda",
+    stepMore: "Nola egin",
+    stepLess: "Ezkutatu xehetasunak",
+    pdf: {
+      footer: "Zure nabigatzailean sortutako dokumentua. Ez da inora bidali, ezta inon gorde ere.",
+      page: "{n} orritik {i}. orria",
+      date: "Data:",
+      empty: "(Bete gabe)",
+      info: "Informazioa",
+      bring: "Zer eraman",
+      yes: "Bai",
+      done: "PDFa sortu da. Bilatu deskargen karpetan; mugikorrak zuzenean ireki badu, gorde hortik. Ez da inora bidali.",
+      fail: "Ezin izan da PDFa sortu nabigatzaile honetan. Probatu «Inprimatu» botoia eta aukeratu «Gorde PDF gisa».",
+      confirmClear: "Formulario honetan idatzi duzun guztia ezabatu nahi duzu?",
+      cleared: "Formularioko edukia ezabatu da."
+    },
+    form: {
+      sending: "Bidaltzen…",
+      send: "Bidali baliabidea",
+      fixFields: "Berrikusi gorriz markatutako eremuak.",
+      needDescription: "Idatzi baliabidearen deskribapen labur bat.",
+      badUrl: "Estekak https:// (edo http://) zatiarekin hasi behar du.",
+      needUrlOrFile: "Gehitu esteka bat edo erantsi fitxategi bat.",
+      badEmail: "Berrikusi helbide elektronikoa (edo utzi hutsik).",
+      needCheck: "Laukitxo hau markatu behar duzu bidaltzeko.",
+      tooBig: "Fitxategiak {mb} MB baino gehiago ditu. Txikitu tamaina edo bidali iezaguzu esteka bat.",
+      badType: "PDF, PNG edo JPG fitxategiak bakarrik onartzen ditugu (dokumentuak eta infografiak).",
+      badFile: "Fitxategi honek ez dirudi baliozko PDF, PNG edo JPG fitxategi bat.",
+      imagesOnlyInfographics: "Irudiak (PNG/JPG) infografia gisa bakarrik onartzen dira. Infografia bat bada, markatu hori «Baliabide mota» eremuan.",
+      notConfigured: "Formularioa ez dago oraindik konektatuta (<code>dades/lloc.js</code> fitxategiko konfigurazioa falta da; ikusi README fitxategia). Bitartean, idatzi iezaguzu orri-oineko kontaktu-helbidera.",
+      thanks: "<strong>Eskerrik asko! Zure baliabidea jaso dugu.</strong><br>Argitaratu aurretik, gutxienez taldeko bi pertsonak berrikusiko dute (parekideen berrikuspena). Zure helbide elektronikoa utzi badiguzu, argitaratu den ala ez esango dizugu. Aste batzuen buruan webgunean ikusten ez baduzu, agian ezin izan dugu egiaztatu.",
+      textOnly: "Oharra: formulario honek testua bakarrik bidaltzen du. Fitxategia garrantzitsua bada, bidali iezaguzu esteka bat.",
+      sendError: "Ezin izan da bidali: {e}. Saiatu berriro geroago.",
+      unknownError: "errore ezezaguna",
+      networkError: "Ezin izan da bidali (konexio-arazoa). Saiatu berriro geroago, edo idatzi iezaguzu orri-oineko helbidera."
+    }
   }
 };
 
@@ -322,5 +427,6 @@ window.XL_TEXTOS = {
 window.XL_IDIOMES = [
   { codi: "en", nom: "English", carpeta: "" },
   { codi: "es", nom: "Español", carpeta: "es/" },
-  { codi: "ca", nom: "Català", carpeta: "ca/" }
+  { codi: "ca", nom: "Català", carpeta: "ca/" },
+  { codi: "eu", nom: "Euskara", carpeta: "eu/" }
 ];

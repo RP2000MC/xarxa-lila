@@ -48,7 +48,8 @@
   //   between groups of 2 or 3 digits) -> tel:+34XXXXXXXXX, shown as written.
   // - Short numbers 112, 016, 017, 024, 062, 091, 088, 092 and 116 XXX (116 111…), only when they
   //   stand alone (not after "núm.", "art.", "no."…).
-  // - A number right after "WhatsApp" is left as text: those lines take messages, not calls.
+  // - A number in a "WhatsApp …" clause (or followed by "WhatsApp", as Basque writes it) is left
+  //   as text: those lines take messages, not calls. "Phone and WhatsApp" numbers keep the link.
   // - Not a phone: 3+3+3 groups joined by dots (money such as 600.000.000) and numbers
   //   with a foreign prefix (+33 …).
   // - https://, http:// and www. addresses -> external link in a new tab.
@@ -90,7 +91,9 @@
         // for…, 601…") takes messages, not calls. "Phone and WhatsApp 670…" still gets the call link.
         var context = desfaEsc(previTros + tot.slice(0, pos)).slice(-100);
         if (/whats ?app[^.;!?\u00b7\n]{0,80}$/i.test(context) &&
-            !/(?:phone|calls?|tel[\u00e8\u00e9e]f\w*|llamadas?|trucades?)\s+(?:and|or|y|o|i|\/)\s+whats ?app/i.test(context)) return m;
+            !/(?:phone|calls?|tel[\u00e8\u00e9e]f\w*|llamadas?|trucades?|deiak?)\s+(?:and|or|y|o|i|eta|edo|\/)\s+whats ?app/i.test(context)) return m;
+        // Basque puts the word after the number: "601 00 11 22 WhatsApp zenbakira"
+        if (/^[\s*)]{0,4}whats ?app/i.test(tot.slice(pos + m.length, pos + m.length + 16))) return m;
         if (tel) {
           var grups = tel.replace(/^\+34[ .]?/, "").split(/[ .]/);
           if (grups.length > 1 && !grups.every(function (g) { return g.length >= 2 && g.length <= 3; })) return m;

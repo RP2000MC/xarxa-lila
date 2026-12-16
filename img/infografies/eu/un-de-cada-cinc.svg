@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif">
+<title>Espainiako 5 gaztetik 1</title>
+<rect width="800" height="1000" fill="#4b2170"/>
+<text x="60" y="100" font-size="22" font-weight="700" fill="#cdb8ea" letter-spacing="3">DATUAK</text>
+<rect x="60" y="120" width="56" height="4" fill="#e6a23c"/>
+<text x="54" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="190" fill="#e6a23c">5etik 1</text>
+<text x="60" y="390" font-size="34" fill="#fff">Espainian, 18 eta 21 urte bitarteko</text><text x="60" y="434" font-size="34" fill="#fff">gazteen 5etik 1ek dio, adingabea zenean,</text><text x="60" y="478" font-size="34" fill="#fff">norbaitek AAz egindako haren biluzi</text><text x="60" y="522" font-size="34" fill="#fff">faltsuak zabaldu zituela baimenik gabe.</text>
+<text x="60" y="592" font-size="34" font-weight="700" fill="#fff">Ez da inoiz biktimaren errua.</text>
+<circle cx="110" cy="700" r="22" fill="#e6a23c" stroke="#e6a23c" stroke-width="4"/><path d="M70 805 v-28 a40 40 0 0 1 80 0 v28 z" fill="#e6a23c" stroke="#e6a23c" stroke-width="4" stroke-linejoin="round"/><circle cx="255" cy="700" r="22" fill="none" stroke="#cdb8ea" stroke-width="4"/><path d="M215 805 v-28 a40 40 0 0 1 80 0 v28 z" fill="none" stroke="#cdb8ea" stroke-width="4" stroke-linejoin="round"/><circle cx="400" cy="700" r="22" fill="none" stroke="#cdb8ea" stroke-width="4"/><path d="M360 805 v-28 a40 40 0 0 1 80 0 v28 z" fill="none" stroke="#cdb8ea" stroke-width="4" stroke-linejoin="round"/><circle cx="545" cy="700" r="22" fill="none" stroke="#cdb8ea" stroke-width="4"/><path d="M505 805 v-28 a40 40 0 0 1 80 0 v28 z" fill="none" stroke="#cdb8ea" stroke-width="4" stroke-linejoin="round"/><circle cx="690" cy="700" r="22" fill="none" stroke="#cdb8ea" stroke-width="4"/><path d="M650 805 v-28 a40 40 0 0 1 80 0 v28 z" fill="none" stroke="#cdb8ea" stroke-width="4" stroke-linejoin="round"/>
+<rect x="0" y="870" width="800" height="130" fill="#1f1424"/>
+<text x="60" y="918" font-size="22" fill="#cdb8ea">Iturria: Save the Children España, «Redes que atrapan», 2025.</text><text x="60" y="950" font-size="22" fill="#cdb8ea">1.008 gazteri egindako lineako inkesta; lagina ez da adierazgarria.</text>
+</svg>

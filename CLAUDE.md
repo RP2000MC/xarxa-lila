@@ -11,7 +11,7 @@ Read `README.md` first. It explains the folders, how to edit the data files, the
 ## How the site is built
 
 - Static HTML, CSS and JavaScript. There is no build step and nothing to install.
-- **Languages:** English at the root, Spanish in `es/`, Catalan in `ca/`, Basque in `eu/` (being added; see Status).
+- **Languages:** English at the root, Spanish in `es/`, Catalan in `ca/`, Basque in `eu/`.
   - Every language has the same 5 pages: `index`, `victimes`, `testimonis`, `informacio`, `comparteix`. Keep the file names identical, because the language switcher depends on it.
   - Each language has its own `dades/` folder.
 - **Content:** almost all text lives in the `dades/*.js` files of each language (`window.DADES = {...}`). `js/pinta.js` renders it into elements with `data-pinta`.
@@ -64,5 +64,5 @@ After changing anything, check the page in English, Spanish, Catalan and Basque,
   - whether Psicoxarxa (COPC) is free or reduced-cost
   - the Alia–Mossos guide
   - Pandora's Aquarium forum activity
-- **Basque (`eu/`):** being translated and reviewed. It goes live once it is checked.
+- **Basque (`eu/`):** translated, and its facts brought up to the 2026-12-15 review on 2026-12-16 (checked against `es/dades/` field by field). A native Basque speaker has not read it yet: worth a read before relying on its wording.
 - A printable A4 flyer with a QR code to the Catalan homepage exists outside this repo, in Roc's OneDrive.

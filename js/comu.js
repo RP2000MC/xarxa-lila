@@ -85,6 +85,13 @@
   function dataLlegible(iso) {
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
     if (!m) return iso || "";
+    if (lang === "eu") { // many browsers have no Basque date data and fall back to English, so build it here
+      var urtea = m[1], bi = urtea.slice(-2), eguna = parseInt(m[3], 10);
+      // "-eko" after numbers whose Basque word ends in a consonant (…1 bat, …5 bost, 10/30/50/70/90 hamar, 100 ehun)
+      var ko = (/[15]$/.test(bi) || /^[13579]0$/.test(bi) || (bi === "00" && urtea.slice(-3, -2) !== "0")) ? "eko" : "ko";
+      var a = (eguna === 11 || eguna === 31) ? "" : "a"; // hamaika already ends in -a: "abenduaren 11"
+      return urtea + ko + " " + ((T.months || [])[parseInt(m[2], 10) - 1] || m[2]) + " " + eguna + a;
+    }
     try { // Intl formats the date the way each language expects ("10 de desembre de 2026")
       return new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" })
         .format(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])));

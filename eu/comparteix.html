@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="eu" data-arrel="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partekatu baliabide bat · Xarxa Lila</title>
+  <meta name="description" content="Proposatu esteka, dokumentu, infografia edo erakunde erabilgarriak. Taldeak argitaratu aurretik berrikusten ditu.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1f1424">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/xl-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/xl-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/estil.css">
+  <script src="dades/lloc.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/comu.js" defer></script>
+  <script src="../js/comparteix.js" defer></script>
+</head>
+<body data-pagina="comparteix">
+  <a class="sortida-rapida" href="https://www.euskalmet.euskadi.eus/hasiera/" data-sortida-rapida aria-label="Irteera azkarra: irten web honetatik oraintxe bertan (Esc teklarekin ere bai)"><span>Irteera azkarra</span></a>
+  <noscript>
+    <p style="background:#fdf1cf;padding:.75rem 1rem;margin:0">
+      Web honek hobeto funtzionatzen du JavaScript aktibatuta dagoenean. Telefonoak: <strong>112</strong> (larrialdiak),
+      <strong>016</strong> (indarkeria matxista), <strong>017</strong> (zibersegurtasunean laguntza).
+      Atalak: <a href="victimes.html">Zuri gertatu bazaizu</a> · <a href="testimonis.html">Jaso baduzu</a> ·
+      <a href="informacio.html">Ulertzeko</a> · <a href="comparteix.html">Partekatu baliabide bat</a>
+    </p>
+  </noscript>
+  <main id="contingut" tabindex="-1">
+    <section class="heroi heroi--pagina" aria-labelledby="titol-pagina">
+      <div class="contenidor">
+        <span class="etiqueta">Partekatu baliabide bat</span>
+        <h1 id="titol-pagina">Lagun iezaguzu sarea handitzen</h1>
+        <p>Ezagutzen duzu norbaiti lagun diezaiokeen gida, erakunde, azterlan edo infografiaren bat? Bidali. Argitaratu aurretik, taldeak parekideen berrikuspena egingo dio.</p>
+      </div>
+    </section>
+
+    <section class="seccio" aria-labelledby="titol-form">
+      <div class="contenidor dues-columnes">
+        <div>
+          <div class="caixa caixa--avis" role="note" aria-labelledby="titol-avis-imatges">
+            <h2 id="titol-avis-imatges" style="font-size:1.35rem">Ez igo inoiz irudi intimorik edo deepfake-rik</h2>
+            <p><strong>Ez zureak, ez beste inorenak.</strong> Hemen dokumentuak eta infografiak bakarrik onartzen ditugu (PDF, PNG edo JPG). Zuri gertatzen ari bazaizu, joan <a href="victimes.html">«Zuri gertatu bazaizu»</a> atalera: frogak nola gorde eta modu seguruan non salatu azaltzen dizugu.</p>
+            <p class="sense-marge">Norbaitek eduki intimoa igotzen badu, ireki eta partekatu gabe ezabatuko dugu, eta adingabe bat agertzen bada, poliziari jakinaraziko diogu.</p>
+          </div>
+
+          <h2 id="titol-form">Bidali baliabide bat</h2>
+          <p class="petit">«Aukerakoa» gisa markatutako eremuak hutsik utz ditzakezu. Esteka bat edo fitxategi bat behar da.</p>
+
+          <form method="post" onsubmit="return false" id="form-recurs" class="formulari" novalidate autocomplete="off">
+            <div class="camp">
+              <label for="tipus">Baliabide mota</label>
+              <select id="tipus" name="tipus">
+                <option value="enllac">Web edo artikulu baterako esteka</option>
+                <option value="document">Dokumentua (PDF)</option>
+                <option value="infografia">Infografia (PDF, PNG edo JPG)</option>
+                <option value="organitzacio">Erakundea edo laguntza-zerbitzua</option>
+              </select>
+            </div>
+
+            <div class="camp">
+              <label for="url">Esteka <span class="opcional">(fitxategirik eransten ez baduzu)</span></label>
+              <input type="url" id="url" name="url" inputmode="url" placeholder="https://…" spellcheck="false">
+            </div>
+
+            <div class="camp">
+              <label for="descripcio">Deskribapen laburra</label>
+              <p class="ajuda" id="ajuda-descripcio">Zer den, nork argitaratzen duen eta zergatik iruditzen zaizun erabilgarria. Gehienez 1.000 karaktere.</p>
+              <textarea id="descripcio" name="descripcio" maxlength="1000" aria-describedby="ajuda-descripcio" required></textarea>
+            </div>
+
+            <div class="camp">
+              <label for="seccio">Non egokitzen dela uste duzu?</label>
+              <select id="seccio" name="seccio">
+                <option value="victimes">Zuri gertatu bazaizu (biktimak)</option>
+                <option value="testimonis">Jaso baduzu (lekukoak)</option>
+                <option value="informacio">Ulertzeko (informazioa)</option>
+                <option value="infografies">Infografien galeria</option>
+                <option value="no-ho-se">Ez dakit</option>
+              </select>
+            </div>
+
+            <div class="camp">
+              <label for="fitxer">Fitxategia <span class="opcional">(aukerakoa; PDF, PNG edo JPG, gehienez 10&nbsp;MB)</span></label>
+              <p class="ajuda" id="ajuda-fitxer">Dokumentuak eta infografiak bakarrik. Irudiak (PNG/JPG) infografiak badira bakarrik onartzen dira.</p>
+              <input type="file" id="fitxer" name="fitxer" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="ajuda-fitxer">
+            </div>
+
+            <fieldset>
+              <legend>Zure datuak <span class="opcional">(aukerakoak)</span></legend>
+              <div class="camp">
+                <label for="nom">Izena edo ezizena <span class="opcional">(aukerakoa)</span></label>
+                <input type="text" id="nom" name="nom" maxlength="120" autocomplete="off">
+              </div>
+              <div class="camp marge-dalt">
+                <label for="correu">Helbide elektronikoa <span class="opcional">(aukerakoa, argitaratu dugun ala ez esateko bakarrik)</span></label>
+                <input type="email" id="correu" name="correu" maxlength="200" autocomplete="off" spellcheck="false">
+              </div>
+            </fieldset>
+
+            <!-- Spamaren aurkako tranpa-eremua: pertsonentzat ikusezina; betetzen bada, ez da ezer bidaltzen. -->
+            <div class="mel" aria-hidden="true">
+              <label for="xl-trampa">Ez bete eremu hau</label>
+              <input type="text" id="xl-trampa" name="xl-trampa" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="camp">
+              <label class="opcio" for="no-intimes"><input type="checkbox" id="no-intimes" name="no-intimes" required>
+                <span>Baieztatzen dut bidaltzen dudanak <strong>ez duela inoren irudi intimorik edo deepfake-rik</strong>.</span></label>
+            </div>
+            <div class="camp">
+              <label class="opcio" for="consentiment"><input type="checkbox" id="consentiment" name="consentiment" required>
+                <span>Onartzen dut proiektuaren taldeak datu hauek jasotzea, baliabidea berrikusteko eta, onesten bada, argitaratzeko. Ez diegu beste erabilerarik emango, eta proiektua amaitzen denean ezabatuko ditugu.</span></label>
+            </div>
+
+            <div class="botons">
+              <button type="submit" class="boto">Bidali baliabidea</button>
+            </div>
+            <div id="estat-recurs" class="estat-formulari" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="columna-lateral" aria-labelledby="titol-revisio">
+          <div class="caixa caixa--lila">
+            <h2 id="titol-revisio" style="font-size:1.3rem;margin-top:0">Baliabideak nola berrikusten ditugun</h2>
+            <ol>
+              <li>Zure bidalketa jasotzen dugu (ez da ezer automatikoki argitaratzen).</li>
+              <li>Taldeko bi pertsonak berrikusten dute, bakoitzak bere aldetik: iturri fidagarria, informazio eguneratua, biktimekiko tonu errespetuzkoa, eta inor arriskuan jar dezakeen ezer ez.</li>
+              <li>Biak ados badaude, dagokion atalean gehitzen dugu, eta iturria eta data adierazten ditugu.</li>
+            </ol>
+            <p class="petit">Ez ditugu argitaratzen deepfake-ak sortzeko tresnak edo argibideak, ezta biktimei errua botatzen dieten edukiak ere.</p>
+          </div>
+          <div class="caixa marge-dalt">
+            <h2 style="font-size:1.1rem;margin-top:0">Pribatutasuna</h2>
+            <p class="petit sense-marge">Modu anonimoan bidal dezakezu. Zure helbide elektronikoa uzten badiguzu, erantzuteko bakarrik erabiliko dugu.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
