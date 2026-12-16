@@ -24,7 +24,7 @@ DADES.fonts = [
     titol: "Canal prioritario: retirada urgent de contingut sexual o violent publicat sense consentiment",
     any: "",
     url: "https://www.aepd.es/canalprioritario",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "aepd-canal-prioritari-menors",
@@ -43,12 +43,28 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "bcn-sara",
+    autor: "Ajuntament de Barcelona",
+    titol: "Servei d'Atenció, Recuperació i Acollida (SARA)",
+    any: "",
+    url: "https://ajuntament.barcelona.cat/dones/ca/serveis-i-programes/servei-atencio-recuperacio-i-acollida",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "bcn-triptic-serveis-2025",
+    autor: "Ajuntament de Barcelona",
+    titol: "Tríptic de serveis (fullet de serveis municipals, desembre de 2025)",
+    any: "2025",
+    url: "https://ajuntament.barcelona.cat/dones/sites/default/files/2025-12/2025_Triptic_serveis_cat_0.pdf",
+    consultat: "2026-12-15"
+  },
+  {
     id: "boe-lo-1-1982",
     autor: "Butlletí Oficial de l'Estat (BOE)",
     titol: "Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen (text consolidat)",
     any: "1982",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "boe-codi-penal",
@@ -56,7 +72,7 @@ DADES.fonts = [
     titol: "Ley Orgánica 10/1995, del Código Penal (text consolidat, última actualització 9 d'abril de 2026)",
     any: "1995",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "boe-llei-17-2020",
@@ -64,7 +80,7 @@ DADES.fonts = [
     titol: "Ley 17/2020, de 22 de diciembre, de modificación de la Ley 5/2008, del derecho de las mujeres a erradicar la violencia machista",
     any: "2020",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-464",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "boe-lo-10-2022",
@@ -72,7 +88,7 @@ DADES.fonts = [
     titol: "Ley Orgánica 10/2022, de garantía integral de la libertad sexual (text consolidat)",
     any: "2022",
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "boe-rd-806-2026",
@@ -80,7 +96,7 @@ DADES.fonts = [
     titol: "Reial decret 806/2026 (dissolució de les Corts Generals i convocatòria d'eleccions)",
     any: "2026",
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "boe-llei-1-1996",
@@ -107,6 +123,22 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "boe-lecrim",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal (text consolidat)",
+    any: "1882",
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "boe-stc-44-2024",
+    autor: "Butlletí Oficial de l'Estat (BOE)",
+    titol: "Sentencia 44/2024 del Tribunal Constitucional (recurs contra la Llei catalana 17/2020; BOE núm. 99, de 23 d'abril de 2024)",
+    any: "2024",
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-8187",
+    consultat: "2026-12-15"
+  },
+  {
     id: "ce-faq-article-50",
     autor: "Comissió Europea",
     titol: "Transparency obligations under Article 50 of the AI Act (preguntes freqüents)",
@@ -117,10 +149,10 @@ DADES.fonts = [
   {
     id: "congres-121-000052",
     autor: "Congrés dels Diputats",
-    titol: "Proyecto de Ley Orgánica de protección de las personas menores de edad en los entornos digitales (expedient 121/000052, caducat)",
+    titol: "Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales (expedient 121/000052, caducat)",
     any: "2025",
     url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000052",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "congres-121-000096",
@@ -128,7 +160,7 @@ DADES.fonts = [
     titol: "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial (expedient 121/000096, caducat)",
     any: "2026",
     url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000096",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "congres-121-000103",
@@ -136,7 +168,31 @@ DADES.fonts = [
     titol: "Projecte de reforma de la Llei orgànica 1/1982 (honor, intimitat i pròpia imatge), expedient 121/000103, caducat",
     any: "2026",
     url: "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121/000103",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "bocg-15-a-52-1",
+    autor: "Congrés dels Diputats",
+    titol: "Boletín Oficial de las Cortes Generales, Congreso, serie A, núm. 52-1: Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales (text del projecte tal com es va presentar, amb l'art. 173 bis proposat)",
+    any: "2025",
+    url: "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-1.PDF",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "bocg-15-a-104-1",
+    autor: "Congrés dels Diputats",
+    titol: "Boletín Oficial de las Cortes Generales, Congreso, serie A, núm. 104-1: Proyecto de Ley Orgánica de protección civil de los derechos al honor, a la intimidad personal y familiar y a la propia imagen (text del projecte tal com es va presentar)",
+    any: "2026",
+    url: "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-104-1.PDF",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "bocg-15-d-610",
+    autor: "Congrés dels Diputats",
+    titol: "Boletín Oficial de las Cortes Generales, Congreso, serie D, núm. 610, de 4 de noviembre de 2026 (iniciatives caducades per la dissolució de les Corts)",
+    any: "2026",
+    url: "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-610.PDF",
+    consultat: "2026-12-15"
   },
   {
     id: "cgpj-almendralejo",
@@ -144,7 +200,7 @@ DADES.fonts = [
     titol: "Imponen la medida de libertad vigilada durante un año a los 15 menores acusados de manipular y difundir imágenes de menores desnudas en Badajoz",
     any: "2024",
     url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Imponen-la-medida-de-libertad-vigilada-durante-un-ano-a-los-15-menores-acusados-de-manipular-y-difundir-imagenes-de-menores-desnudas-en-Badajoz",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "deeptrace-2019",
@@ -160,7 +216,7 @@ DADES.fonts = [
     titol: "Telèfon de l'Esperança",
     any: "",
     url: "https://esperancaenlinia.org/que-fem/telefon/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "esperanca-prevencio-suicidi",
@@ -168,7 +224,7 @@ DADES.fonts = [
     titol: "Telèfon de Prevenció del Suïcidi",
     any: "",
     url: "https://esperancaenlinia.org/que-fem/telefon-prevencio-suicidi/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "esperanca-xat-joves",
@@ -176,7 +232,7 @@ DADES.fonts = [
     titol: "Xat de Suport Emocional per a Adolescents i Joves",
     any: "",
     url: "https://esperancaenlinia.org/que-fem/xat-suport-emocional-joves/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "anar-memoria-2024",
@@ -192,7 +248,7 @@ DADES.fonts = [
     titol: "Teléfono/Chat ANAR de la Familia y los Centros Escolares (línia per a famílies i escoles)",
     any: "",
     url: "https://www.anar.org/telefono-anar-familia-y-centros-escolares/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "anar-acoso-escolar",
@@ -203,12 +259,44 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "anar-telefon-xat",
+    autor: "Fundació ANAR",
+    titol: "Teléfono/Chat ANAR (telèfon i xat per a infants i adolescents)",
+    any: "",
+    url: "https://www.anar.org/que-hacemos/telefono-chat-anar/",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "anar-caracteristiques-linies",
+    autor: "Fundació ANAR",
+    titol: "Características de las líneas de ayuda (característiques de les línies d'ajuda)",
+    any: "",
+    url: "https://www.anar.org/caracteristicas-lineas-de-ayuda/",
+    consultat: "2026-12-15"
+  },
+  {
     id: "fsyc-violencies-sexuals",
     autor: "Fundació Salut i Comunitat",
     titol: "Violències sexuals contra les dones: contacte",
     any: "",
     url: "https://www.violenciessexuals.org/contacte/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "gencat-112",
+    autor: "Generalitat de Catalunya",
+    titol: "112 Emergències",
+    any: "",
+    url: "https://112.gencat.cat",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "gencat-infancia-respon",
+    autor: "Generalitat de Catalunya",
+    titol: "totok.cat: Infància Respon, 116 111",
+    any: "",
+    url: "https://www.totok.cat/",
+    consultat: "2026-12-15"
   },
   {
     id: "gencat-usav",
@@ -240,7 +328,7 @@ DADES.fonts = [
     titol: "Línia d'atenció contra la violència masclista 900 900 120",
     any: "",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/violencies-masclistes/linia-datencio-contra-la-violencia-masclista-900-900-120-/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "gencat-sie-digital",
@@ -248,7 +336,7 @@ DADES.fonts = [
     titol: "SIE Digital: Servei d'Intervenció Especialitzada en Violències Masclistes Digitals",
     any: "",
     url: "https://siedigital.gencat.cat/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "gencat-sie",
@@ -264,7 +352,23 @@ DADES.fonts = [
     titol: "Xarxa SAI LGBTI",
     any: "2026",
     url: "https://igualtat.gencat.cat/ca/ambits-dactuacio/lgbti/xarxa-sai/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "mossos-violencies-digitals",
+    autor: "Generalitat de Catalunya, Mossos d'Esquadra",
+    titol: "Violències masclistes digitals",
+    any: "",
+    url: "https://mossos.gencat.cat/ca/consells_de_seguretat/persones/dones/violencies-masclistes-digitals/",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "mossos-violencies-sexuals",
+    autor: "Generalitat de Catalunya, Mossos d'Esquadra",
+    titol: "Consells per evitar les violències sexuals entre la gent jove",
+    any: "",
+    url: "https://mossos.gencat.cat/ca/consells_de_seguretat/persones/dones/violencies-sexuals/index.html",
+    consultat: "2026-12-15"
   },
   {
     id: "portaljuridic-llei-5-2008",
@@ -272,7 +376,15 @@ DADES.fonts = [
     titol: "Llei 5/2008, del 24 d'abril, del dret de les dones a erradicar la violència masclista (text consolidat)",
     any: "2008",
     url: "https://portaljuridic.gencat.cat/eli/es-ct/l/2008/04/24/5",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "seujudicial-oavd",
+    autor: "Generalitat de Catalunya, Seu judicial electrònica",
+    titol: "Oficines d'atenció a les víctimes del delicte",
+    any: "",
+    url: "https://seujudicial.gencat.cat/ca/que-cal-fer-si/soc-victima-de/soc-victima-dun-delicte/oficines-datencio-a-les-victimes-del-delicte",
+    consultat: "2026-12-15"
   },
   {
     id: "google-retirada-contingut-sexual",
@@ -288,7 +400,15 @@ DADES.fonts = [
     titol: "Informe técnico sobre la posible responsabilidad penal derivada de la generación y difusión de contenidos sexuales y pornografía infantil mediante IA en redes sociales",
     any: "2026",
     url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Documents/2026/170226-informe-delitos-redes-sociales.pdf",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "moncloa-nota-2026",
+    autor: "Govern d'Espanya (La Moncloa)",
+    titol: "El Gobierno solicita a la Fiscalía que investigue posibles delitos de pornografía infantil y trato degradante contra menores en redes sociales (nota de premsa, 17 de febrer de 2026)",
+    any: "2026",
+    url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/paginas/2026/170226-fiscalia-delitos-pornografia-infantil-redes.aspx",
+    consultat: "2026-12-15"
   },
   {
     id: "graphika-2023",
@@ -312,7 +432,7 @@ DADES.fonts = [
     titol: "Servei d'Orientació Jurídica: punts SOJ",
     any: "",
     url: "https://www.icab.cat/ca/serveis-al-ciutada/justicia-gratuita/servei-d-orientacio-juridica-punts-soj/index.html",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "eige-2025-violencia-digital",
@@ -336,7 +456,15 @@ DADES.fonts = [
     titol: "017, Tu Ayuda en Ciberseguridad",
     any: "",
     url: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "incibe-017-faq",
+    autor: "Institut Nacional de Ciberseguretat (INCIBE)",
+    titol: "017, Tu Ayuda en Ciberseguridad: preguntas frecuentes (preguntes freqüents)",
+    any: "",
+    url: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/faq",
+    consultat: "2026-12-15"
   },
   {
     id: "iwf-2025",
@@ -344,7 +472,23 @@ DADES.fonts = [
     titol: "Annual Data & Insights Report 2025 (resum executiu)",
     any: "2026",
     url: "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "iwf-ia-2025",
+    autor: "Internet Watch Foundation (IWF)",
+    titol: "AI-Generated Child Sexual Abuse Material (Annual Data & Insights Report 2025; material d'abús sexual infantil generat amb IA)",
+    any: "2026",
+    url: "https://www.iwf.org.uk/annual-data-insights-report-2025/emerging-and-persistent-harms/ai-generated-child-sexual-abuse-material/",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "iwf-noticia-2026",
+    autor: "Internet Watch Foundation (IWF)",
+    titol: "‘Dangerous’ AI child sexual abuse reaches record high as public backs clampdown on ‘uncensored’ tools (nota de premsa, 24 de març de 2026)",
+    any: "2026",
+    url: "https://www.iwf.org.uk/news-media/news/dangerous-ai-child-sexual-abuse-reaches-record-high-as-public-backs-clampdown-on-uncensored-tools/",
+    consultat: "2026-12-15"
   },
   {
     id: "malesurvivor-forum",
@@ -360,7 +504,15 @@ DADES.fonts = [
     titol: "016: servei d'atenció a les víctimes de totes les formes de violència contra les dones",
     any: "",
     url: "https://violenciagenero.igualdad.gob.es/informacion-3/recursos/telefono016/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
+  },
+  {
+    id: "sanidad-024",
+    autor: "Ministeri de Sanitat (Govern d'Espanya)",
+    titol: "024. Línea de atención a la conducta suicida (línia d'atenció a la conducta suïcida)",
+    any: "",
+    url: "https://www.sanidad.gob.es/ca/linea024/home.htm",
+    consultat: "2026-12-15"
   },
   {
     id: "ncmec-take-it-down",
@@ -373,10 +525,10 @@ DADES.fonts = [
   {
     id: "pandoras-project",
     autor: "Pandora's Project (Pandora's Aquarium, Inc.)",
-    titol: "Pandora's Aquarium: Community, How to join and Terms of Service (comunitat, com unir-s'hi i normes)",
+    titol: "Pandora's Aquarium: Community, How to join, Community guidelines and Terms of Service (comunitat, com unir-s'hi, normes de la comunitat i condicions d'ús)",
     any: "",
     url: "https://pandys.org/community/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "pe-omnibus-ia",
@@ -413,12 +565,20 @@ DADES.fonts = [
     verificar: false
   },
   {
+    id: "save-the-children-nota-2026",
+    autor: "Save the Children Espanya",
+    titol: "Las denuncias por abusos sexuales digitales contra niños y niñas aumentan un 13% en dos años (nota de premsa, 29 de gener de 2026)",
+    any: "2026",
+    url: "https://www.savethechildren.es/notasprensa/las-denuncias-por-abusos-sexuales-digitales-contra-ninos-y-ninas-aumentan-un-13-en-dos",
+    consultat: "2026-12-15"
+  },
+  {
     id: "security-hero-2023",
     autor: "Security Hero",
     titol: "2023 State of Deepfakes",
     any: "2023",
     url: "https://www.securityhero.io/state-of-deepfakes/",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "stopncii",
@@ -442,7 +602,7 @@ DADES.fonts = [
     titol: "Reglament (UE) 2016/679, general de protecció de dades (RGPD)",
     any: "2016",
     url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "eurlex-dsa",
@@ -450,7 +610,7 @@ DADES.fonts = [
     titol: "Reglament (UE) 2022/2065, de serveis digitals (DSA)",
     any: "2022",
     url: "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "eurlex-directiva-2024-1385",
@@ -458,7 +618,7 @@ DADES.fonts = [
     titol: "Directiva (UE) 2024/1385, sobre la lluita contra la violència envers les dones i la violència domèstica",
     any: "2024",
     url: "https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "eurlex-reglament-ia",
@@ -466,15 +626,39 @@ DADES.fonts = [
     titol: "Reglament (UE) 2024/1689, d'intel·ligència artificial (AI Act)",
     any: "2024",
     url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
-    consultat: "2026-12-10"
+    consultat: "2026-12-15"
   },
   {
     id: "eurlex-omnibus-ia",
     autor: "Unió Europea (EUR-Lex)",
     titol: "Reglament (UE) 2026/1744, de 8 de juliol de 2026 (Òmnibus digital sobre IA), que modifica el Reglament d'IA (DO L, 24 de juliol de 2026)",
     any: "2026",
-    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
-    consultat: "2026-12-10",
+    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+    consultat: "2026-12-15",
     verificar: false
+  },
+  {
+    id: "ub-igualtat",
+    autor: "Universitat de Barcelona (UB), Unitat d'Igualtat",
+    titol: "Igualtat (pàgina de la Unitat d'Igualtat: contactes i adreça)",
+    any: "",
+    url: "https://web.ub.edu/ca/web/igualtat",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "ub-igualtat-protocol",
+    autor: "Universitat de Barcelona (UB), Unitat d'Igualtat",
+    titol: "Protocol (pàgina sobre el protocol contra les violències masclistes i LGTBIQ+fòbiques)",
+    any: "",
+    url: "https://web.ub.edu/ca/web/igualtat/protocol",
+    consultat: "2026-12-15"
+  },
+  {
+    id: "ub-protocol-pdf",
+    autor: "Universitat de Barcelona (UB), Unitat d'Igualtat",
+    titol: "Protocol contra les violències masclistes i LGTBIQ+fòbiques (PDF; aprovat pel Consell de Govern de la UB el 21 d'octubre de 2025)",
+    any: "2025",
+    url: "https://seu.ub.edu/seupro/documentPublic/download/819685",
+    consultat: "2026-12-15"
   }
 ];

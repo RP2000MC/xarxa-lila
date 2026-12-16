@@ -25,7 +25,7 @@ Read `README.md` first. It explains the folders, how to edit the data files, the
 
 1. **When a fact changes, change it in all four languages:** `dades/`, `es/dades/`, `ca/dades/`, `eu/dades/`. Facts include phone numbers, links, laws and opening hours.
 2. **Never invent statistics, laws, phone numbers or services.** Every figure needs a source and a date in `fonts.js`. If something can't be confirmed, mark it `verificar: true` (the VERIFY badge), or write `[VERIFY: …]` in the text.
-3. **Law items always show "VERIFY AGAINST CURRENT LAW".** That is intentional.
+3. **Laws show their review date and the official link.** Each law's `estat` starts with its status (In force, Lapsed…) and ends with "Reviewed on YYYY-MM-DD." in each language, and `url` points to the official text (BOE, DOGC/Portal Jurídic, EUR-Lex). The "VERIFY AGAINST CURRENT LAW" label appears only on a law with `verificar: true`: set it when a law changes or can't be confirmed. The general disclaimer in the footer stays.
 4. **Placeholders are written `[IN BRACKETS]` and the site highlights them.** Only the owner can fill these:
    - group name
    - Apps Script URL
@@ -54,13 +54,15 @@ After changing anything, check the page in English, Spanish, Catalan and Basque,
 - For bigger changes, work on a branch and push that branch. GitHub Pages only serves `main`.
 - **Commit identity:** `Roc <339130218+RP2000MC@users.noreply.github.com>`. Never use a personal email, because the repo is public.
 
-## Status (2026-12-14)
+## Status (2026-12-16)
 
 - The redesign and the second research pass are live.
-- **Still to confirm:**
-  - Noctámbulas opening hours
-  - whether Psicoxarxa is free or reduced-cost
+- All 15 laws, the phone numbers and the FAQ statistics were checked against official sources on 2026-12-15.
+- Bare phone numbers and web addresses in data text are linked automatically by `enLinia` in `js/pinta.js` (9-digit Spanish numbers; 112, 016, 017, 024, 062, 091, 088, 092 and 116 XXX when they stand alone). A number in a "WhatsApp …" clause is not linked as a call, unless the text says "phone and WhatsApp".
+- **Still to confirm** (marked `verificar: true`):
+  - Noctàmbul@s opening hours
+  - whether Psicoxarxa (COPC) is free or reduced-cost
   - the Alia–Mossos guide
-  - the statistics in the FAQ "Why do you call it gender-based violence?"
+  - Pandora's Aquarium forum activity
 - **Basque (`eu/`):** being translated and reviewed. It goes live once it is checked.
 - A printable A4 flyer with a QR code to the Catalan homepage exists outside this repo, in Roc's OneDrive.

@@ -363,7 +363,7 @@ DADES.recursos = [
     categoria: "ajuda-legal",
     nom: "Observatori Noctàmbul@s: assessorament jurídic en violències sexuals",
     url: "https://www.violenciessexuals.org/",
-    descripcio: "Assessorament jurídic gratuït, anònim i confidencial sobre violències sexuals, per telèfon o WhatsApp al 608 871 237 o per [correu](mailto:violencies.sexuals@fsyc.org). Et poden explicar les teves opcions, els passos per denunciar i què passa després. Consideren violència sexual publicar o difondre imatges íntimes sense permís.",
+    descripcio: "Assessorament jurídic gratuït, anònim i confidencial sobre violències sexuals, per telèfon o WhatsApp al 608 871 237 o per [correu](mailto:violencies.sexuals@fsyc.org). Et donen assessorament jurídic i informació. El web també explica on i com denunciar. Consideren violència sexual publicar o difondre imatges íntimes sense permís.",
     notes: "El gestiona la Fundació Salut i Comunitat. Consulta l'horari actual al seu web abans de trucar. [VERIFICAR: horari]",
     verificar: true
   },
@@ -458,7 +458,7 @@ DADES.recursos = [
     nom: "Pandora's Aquarium (en anglès)",
     url: "https://pandys.org/community/",
     descripcio: "Fòrum i xat gratuïts de suport entre iguals per a supervivents de qualsevol tipus de violència sexual i les persones que les acompanyen, en anglès. No és específic de l'abús amb imatges, però hi trobaràs gent que ho entén.",
-    notes: "El gestiona Pandora's Project des de 1999, i el modera un grup de supervivents voluntàries. Has de tenir 16 anys o més (amb 16 o 17, amb permís de la teva mare, pare o tutor). T'hi registres amb un nom d'usuari (no cal el teu nom real) i un correu que pots fer visible només per a l'equip de moderació, i una persona moderadora aprova el teu compte, normalment en un dia. El xat s'obre després d'una setmana i deu missatges. Les normes prohibeixen compartir res que t'identifiqui a tu o a una altra persona: no hi pengis mai imatges, noms ni enllaços al contingut.",
+    notes: "El gestiona Pandora's Project des de 1999, i el modera un grup de supervivents voluntàries. Has de tenir 16 anys o més (amb 16 o 17, amb permís de la teva mare, pare o tutor). T'hi registres amb un nom d'usuari (no cal el teu nom real) i un correu que pots fer visible només per a l'equip de moderació. Una persona moderadora aprova el teu compte en les 24 hores següents a la confirmació del correu (tens tres dies per fer clic a l'enllaç), normalment abans. Si hi vas per acompanyar algú, t'hi registres com a «Secondary Survivor» i pots fer servir els fòrums públics i la secció Healing Together. Després d'una setmana, deu missatges i haver llegit les normes del xat, pots demanar accés al xat. Les normes demanen no compartir la teva adreça, el teu telèfon ni el teu nom complet, no compartir mai les dades d'altres persones del fòrum i no penjar fotos ni el nom complet de la persona que t'ha agredit. Per la teva pròpia seguretat, no hi pengis mai les imatges, noms ni enllaços al contingut.",
     verificar: true
   },
   {

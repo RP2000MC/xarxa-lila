@@ -51,7 +51,7 @@ DADES.xifres = [
   },
   {
     xifra: "70 %",
-    text: "of the victims of digital sexual offences against minors reported in Spain are **girls**, and these reports have risen by 13 % in two years (this covers all digital sexual offences, not only deepfakes). Between 1 January 2025 and 12 February 2026, INCIBE’s 017 helpline received 1,112 enquiries of this kind.",
+    text: "of the victims of digital sexual offences against minors reported in Spain are **girls** (68.6 % in Ministry of the Interior data cited by Save the Children), and these reports have risen by 13 % in two years, from 954 in 2022 to 1,078 in 2024 (this covers all digital sexual offences, not only deepfakes). In a section on the use of AI in offences against minors, the report adds that between 1 January 2025 and 12 February 2026 INCIBE’s 017 helpline received 1,112 enquiries; about 40 % could be criminal and involve serious harm to minors’ sexual freedom.",
     font: "Gobierno de España (La Moncloa), “Informe técnico sobre la posible responsabilidad penal derivada de la generación y difusión de contenidos sexuales y pornografía infantil mediante IA en redes sociales” (technical report on possible criminal liability for generating and sharing sexual content and child sexual abuse material with AI on social media)",
     any: "2026",
     url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Documents/2026/170226-informe-delitos-redes-sociales.pdf",
@@ -59,7 +59,7 @@ DADES.xifres = [
   },
   {
     xifra: "97 %",
-    text: "of the AI-generated child sexual abuse images analysed by the Internet Watch Foundation (United Kingdom) in 2025 showed **girls** (in images not made with AI, the figure was 77 %). That year it found 8,029 realistic images and videos, 14 % more than the year before.",
+    text: "of the AI-generated child sexual abuse images analysed by the Internet Watch Foundation (United Kingdom) in 2025 showed **girls** (in images not made with AI, the figure was 77 %). That year it found 8,029 realistic AI-generated images and videos of child sexual abuse, 14 % more than the year before.",
     font: "Internet Watch Foundation (IWF), “Annual Data & Insights Report 2025”",
     any: "2026",
     url: "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/",

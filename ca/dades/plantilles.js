@@ -44,7 +44,7 @@ DADES.plantilles = [
     grup: "victima",
     titol: "Per donar suport",
     quan: "Si ja ho sap. No li demanis detalls ni que t'ensenyi res.",
-    text: "Estic aquí per a tu. El que t'han fet és violència i no és culpa teva. No cal que em responguis ara. Quan vulguis, t'ajudo a denunciar-ho o a buscar ajuda. El 016 és gratuït i no surt a la factura."
+    text: "Estic aquí per a tu. El que t'han fet és violència i no és culpa teva. No cal que em responguis ara. Quan vulguis, t'ajudo a denunciar-ho o a buscar ajuda. El 016 és gratuït i confidencial."
   },
   {
     grup: "adult",

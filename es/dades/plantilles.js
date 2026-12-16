@@ -45,7 +45,7 @@ DADES.plantilles = [
     grup: "victima",
     titol: "Para dar apoyo",
     quan: "Si ya lo sabe. No le pidas detalles ni que te enseñe nada.",
-    text: "Estoy aquí para ti. Lo que te han hecho es violencia y no es culpa tuya. No hace falta que me respondas ahora. Cuando quieras, te ayudo a denunciarlo o a buscar ayuda. El 016 es gratuito y no aparece en la factura."
+    text: "Estoy aquí para ti. Lo que te han hecho es violencia y no es culpa tuya. No hace falta que me respondas ahora. Cuando quieras, te ayudo a denunciarlo o a buscar ayuda. El 016 es gratuito y confidencial."
   },
   {
     grup: "adult",

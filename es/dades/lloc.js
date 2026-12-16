@@ -17,7 +17,7 @@ DADES.lloc = {
   correuContacte: "lilaxarxa@gmail.com",
 
   // Fecha de la última revisión del contenido (AAAA-MM-DD). Cámbiala cada vez que actualicéis la web.
-  darreraActualitzacio: "2026-12-10",
+  darreraActualitzacio: "2026-12-16",
 
   // Proyecto universitario (aparece en el pie)
   projecte: "Proyecto universitario: Informática, Universidad de Barcelona, curso 2026-27",
@@ -46,7 +46,7 @@ DADES.lloc = {
     telefon: "934 031 382",
     correu: "igualtat@ub.edu",
     url: "https://web.ub.edu/ca/web/igualtat/protocol",
-    descripcio: "Si estudias en la UB, la Unidad de Igualdad te escucha de forma confidencial y puede activar el protocolo contra las violencias machistas y LGTBIQ+fóbicas (aprobado el 21-10-2025), que incluye expresamente la violencia digital. También puede ayudarte a pedir adaptaciones académicas. Teléfono del protocolo: 690 052 987. Dirección: c/ Balmes 7, Barcelona. También hay un buzón en línea en la web. El horario de atención no está publicado. [VERIFICAR]"
+    descripcio: "Si estudias en la UB, la Unidad de Igualdad te escucha de forma confidencial y puede activar el protocolo contra las violencias machistas y LGTBIQ+fóbicas (aprobado el 21-10-2025), que incluye expresamente la violencia digital. También puede ayudarte a pedir adaptaciones académicas. Teléfono del protocolo: 690 052 987; correo del protocolo: protocol.igualtat@ub.edu. Dirección: c/ Balmes 7, 08007 Barcelona. También hay un buzón en línea en la web. Si la persona responsable no forma parte de la UB, la Unidad te puede asesorar y acompañar igualmente, aunque quizá no se pueda aplicar el procedimiento formal de queja. El horario de atención no está publicado en la web: llama o escribe antes de ir en persona."
   },
 
   // Formulario «Comparte un recurso». Ved README.md, apartado «Formulari → Gmail».

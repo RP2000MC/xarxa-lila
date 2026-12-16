@@ -39,7 +39,70 @@
     });
     h = h.replace(/\[([^\]<]{1,200})\](?!\()/g, '<span class="placeholder">[$1]</span>');
     h = h.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-    return h;
+    return enllacaNus(h);
+  }
+
+  // Bare phone numbers and web addresses in already-escaped text become links.
+  // Existing links, placeholders and the inside of tags are left alone.
+  // - Spanish 9-digit numbers (starting 6, 7, 8 or 9; optional +34; spaces or dots
+  //   between groups of 2 or 3 digits) -> tel:+34XXXXXXXXX, shown as written.
+  // - Short numbers 112, 016, 017, 024, 062, 091, 088, 092 and 116 XXX (116 111…), only when they
+  //   stand alone (not after "núm.", "art.", "no."…).
+  // - A number right after "WhatsApp" is left as text: those lines take messages, not calls.
+  // - Not a phone: 3+3+3 groups joined by dots (money such as 600.000.000) and numbers
+  //   with a foreign prefix (+33 …).
+  // - https://, http:// and www. addresses -> external link in a new tab.
+  // No lookbehind, so older Safari versions can run it.
+  var CURTS = /^(?:112|016|017|024|062|091|088|092|116 ?\d{3})$/;
+  function desfaEsc(s) {
+    return s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  }
+  function enllacaNus(h) {
+    var textAnterior = ""; // plain text of the earlier pieces, to see what comes before a number
+    return h.split(/(<a\b[\s\S]*?<\/a>|<span class="placeholder">[\s\S]*?<\/span>|<[^>]*>)/).map(function (tros, i) {
+      if (i % 2) { textAnterior += tros.replace(/<[^>]*>/g, ""); return tros; } // a tag, a link or a placeholder: leave it
+      var previTros = textAnterior;
+      textAnterior += tros;
+      return tros.replace(/(https?:\/\/[^\s<]+|www\.[^\s<]+)|((?:\+34[ .]?)?[6789](?:[ .]?\d){8})|(116 ?\d{3}|\d{3})/gi, function (m, url, tel, curt, pos, tot) {
+        var abans = tot.charAt(pos - 1), abans2 = tot.charAt(pos - 2);
+        var despres = tot.charAt(pos + m.length), despres2 = tot.charAt(pos + m.length + 1);
+        if (url) {
+          if (/[\w\/.@-]/.test(abans)) return m;
+          var cua = "", fi;
+          // Punctuation at the end belongs to the sentence, not to the address
+          while ((fi = /(?:[.,;:!?\]\u00bb\u201d\u2019]|\)|&quot;|&#39;|&gt;)$/.exec(url))) {
+            if (fi[0] === ")" && url.split("(").length >= url.split(")").length) break;
+            cua = fi[0] + cua;
+            url = url.slice(0, url.length - fi[0].length);
+          }
+          if (!/[\w\/)]$/.test(url) || /^www\.$/i.test(url)) return m;
+          var href = (/^www\./i.test(url) ? "https://" : "") + desfaEsc(url);
+          return '<a href="' + X.esc(href) + '" class="extern" rel="noopener noreferrer" target="_blank">' + url + X.novaPestanya + "</a>" + cua;
+        }
+        // A number counts only when it is not glued to letters, other digits or code-like signs
+        // (years, file numbers such as 2016/679, IDs such as 20.500.14007, 016-online@…).
+        if (/[\w#&+\/@-]/.test(abans) || /[\w\/@-]/.test(despres)) return m;
+        if (/[.,]/.test(abans) && /\d/.test(abans2)) return m;
+        if (/[.,:]/.test(despres) && /\d/.test(despres2)) return m;
+        var previ = tot.slice(Math.max(0, pos - 14), pos);
+        if (/\+\d{1,3}[ .]?$/.test(previ)) return m; // foreign prefix: not a Spanish number
+        // A number given as a WhatsApp line in the same clause ("WhatsApp **601…", "their WhatsApp line
+        // for…, 601…") takes messages, not calls. "Phone and WhatsApp 670…" still gets the call link.
+        var context = desfaEsc(previTros + tot.slice(0, pos)).slice(-100);
+        if (/whats ?app[^.;!?\u00b7\n]{0,80}$/i.test(context) &&
+            !/(?:phone|calls?|tel[\u00e8\u00e9e]f\w*|llamadas?|trucades?)\s+(?:and|or|y|o|i|\/)\s+whats ?app/i.test(context)) return m;
+        if (tel) {
+          var grups = tel.replace(/^\+34[ .]?/, "").split(/[ .]/);
+          if (grups.length > 1 && !grups.every(function (g) { return g.length >= 2 && g.length <= 3; })) return m;
+          if (/\d{3}\.\d{3}\.\d{3}/.test(tel)) return m; // 600.000.000 is an amount, not a phone
+          if (/^\s?(?:€|eur\b|euros?\b|m€|millones|milions|million)/i.test(tot.slice(pos + m.length, pos + m.length + 12))) return m;
+          return '<a href="tel:+34' + tel.replace(/^\+34/, "").replace(/\D/g, "") + '">' + m + "</a>";
+        }
+        if (/(?:n[úu]m|no|n\.?º|arts?|article|art[íi]culo|expedient|expediente|boe|dogc|bocg|doue)\.?\s$/i.test(previ)) return m; // an ID, not a phone
+        if (CURTS.test(curt)) return '<a href="tel:' + curt.replace(/\D/g, "") + '">' + m + "</a>";
+        return m;
+      });
+    }).join("");
   }
   function md(s) {
     if (!s) return "";
@@ -154,7 +217,7 @@
       if (!ll.length) return senseDades(el, "normes");
       el.innerHTML = '<div class="lleis">' + ll.map(function (l) {
         return '<article class="llei"><h4>' + X.text(l.norma) + (l.article ? " · " + X.text(l.article) : "") +
-          ' <span class="verificar">' + X.esc(T.verifyLaw) + '</span></h4>' + md(l.resum) +
+          (l.verificar ? ' <span class="verificar">' + X.esc(T.verifyLaw) + '</span>' : "") + "</h4>" + md(l.resum) +
           (l.estat ? '<p class="petit"><strong>' + X.esc(T.status) + '</strong> ' + enLinia(l.estat) + "</p>" : "") +
           (l.url ? '<p class="petit sense-marge">' + X.enllac(l.url, T.officialText) + "</p>" : "") + "</article>";
       }).join("") + "</div>";
@@ -214,7 +277,7 @@
     forum: function (el) {
       var f = (D.lloc || {}).forum || {};
       el.innerHTML = '<div class="caixa caixa--lila"><h3 style="margin-top:0">' + X.text(f.nom || T.forumDefault) + "</h3>" +
-        "<p>" + X.text(f.descripcio || "") + "</p>" +
+        "<p>" + enLinia(f.descripcio || "") + "</p>" +
         '<p class="petit">' + X.esc(T.forumNote) + '</p>' +
         (X.esUrlValida(f.url) ? '<a class="boto" href="' + X.esc(f.url) + '" rel="noopener noreferrer" target="_blank">' + X.esc(T.forumBtn) + X.novaPestanya + '</a>' : '<p><span class="placeholder">' + X.esc(f.url || "[URL_FORUM_MODERAT]") + "</span></p>") +
         "</div>";
@@ -227,7 +290,7 @@
       if (u.correu) parts.push(X.esPlaceholder(u.correu) ? X.text(u.correu) : '<a href="mailto:' + X.esc(u.correu) + '">' + X.esc(u.correu) + "</a>");
       if (u.url) parts.push(X.enllac(u.url, T.uniWeb));
       el.innerHTML = '<div class="contacte" style="grid-template-columns:1fr"><span class="nom">' + X.text(u.nom || "") + "</span>" +
-        '<p class="detall">' + X.text(u.descripcio || "") + "<br>" + parts.join(" · ") + "</p></div>";
+        '<p class="detall">' + enLinia(u.descripcio || "") + "<br>" + parts.join(" · ") + "</p></div>";
     }
   };
 

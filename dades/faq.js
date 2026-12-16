@@ -75,7 +75,7 @@ DADES.faq = [
   {
     grup: "victimes",
     pregunta: "If I ask for help, will my family or school find out?",
-    resposta: "You decide who you tell. Support services such as **SIE Digital**, **017**, **016** or **900 900 120** are **confidential**, and you can call them first just to get information.\n\nCalls to 016 don’t appear on the phone bill, but they may stay in your phone’s call log: if that worries you, delete the call from the log afterwards. If you are under 18, the Fundación ANAR line (**900 20 20 10**) is also confidential. If you are a minor and are worried about what will happen if you report it, ask ANAR or 017 first; 017 also helps minors and families.\n\nThat said, telling someone you trust often helps a lot: you don’t have to carry all of this on your own. If you like, [the printable summary](victimes.html#fulleto) can help you explain it.",
+    resposta: "You decide who you tell. Support services such as **SIE Digital**, **017**, **016** or **900 900 120** are **confidential**, and you can call them first just to get information.\n\nOn many smartphones sold in Spain, calls to 016 are not saved in the call log. Even so, check your call history afterwards and delete the call if it appears. If you are under 18, the Fundación ANAR line (**900 20 20 10**) is also confidential. If you are a minor and are worried about what will happen if you report it, ask ANAR or 017 first; 017 also helps minors and families.\n\nThat said, telling someone you trust often helps a lot: you don’t have to carry all of this on your own. If you like, [the printable summary](victimes.html#fulleto) can help you explain it.",
     verificar: false
   },
   {
@@ -149,8 +149,8 @@ DADES.faq = [
   {
     grup: "informacio",
     pregunta: "Why do you call it gender-based violence?",
-    resposta: "Because it almost always affects women and girls, and it is used to humiliate them, control them or blackmail them.\n\n- 99% of the people who appear in pornographic deepfakes are women (Security Hero, 2023).\n- 97% of AI-generated child sexual abuse images show girls (Internet Watch Foundation, 2025).\n- In Spain, 70% of the victims of digital sexual offences against minors are girls (Government of Spain, 2026).\n\nSince a 2020 reform, the Catalan law on gender-based violence includes digital violence, including the non-consensual sharing of intimate content. And the EU requires sexual deepfakes to be punished under its Directive on violence against women. More in [gender-based violence](informacio.html#violencia-de-genere) and [the data](informacio.html#dades).",
-    verificar: true
+    resposta: "Because it almost always affects women and girls, and it is used to humiliate them, control them or blackmail them.\n\n- 99% of the people who appear in pornographic deepfakes are women (Security Hero, 2023).\n- 97% of the AI-generated child sexual abuse images that the Internet Watch Foundation assessed in 2025 showed girls (Internet Watch Foundation, 2026).\n- In Spain, about 7 in 10 (68.6%) of the minors who are victims in reported digital sexual offences are girls (Ministry of the Interior data, cited by Save the Children and by the Government of Spain, 2026).\n\nSince a 2020 reform, the Catalan law on gender-based violence includes digital violence, including the non-consensual sharing of intimate content. And EU Directive 2024/1385 requires EU countries, by 14 June 2027, to make it a crime to create or manipulate sexual deepfakes of a person without consent and make them public when this is likely to cause serious harm. More in [gender-based violence](informacio.html#violencia-de-genere) and [the data](informacio.html#dades).",
+    verificar: false
   },
   {
     grup: "informacio",

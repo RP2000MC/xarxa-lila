@@ -33,7 +33,7 @@ window.XL_TEXTOS = {
       "<strong>Use a private window.</strong> Chrome and Edge: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>. On a phone: browser menu → “New incognito tab” or “private tab”.",
       "<strong>Clear your history</strong> if you didn't use a private window: <kbd>Ctrl</kbd>+<kbd>H</kbd> opens the history; you can delete just this website's pages instead of everything (clearing everything can draw attention).",
       "<strong>Quick exit:</strong> the corner button or the <kbd>Esc</kbd> key take you to a weather website. This page is replaced and the Back button won't return to it, but other pages of this site you opened earlier do stay in the history.",
-      "<strong>Calls:</strong> calls to 016 don't appear on the phone bill, but they do appear in the phone's call log. You can delete the call from the log afterwards.",
+      "<strong>Calls:</strong> on many smartphones sold in Spain, calls to 016 are not saved in the call log. Check your call history anyway and delete the call if it appears.",
       "If you can, use a device the abuser can't access (a trusted person's, the library's…)."
     ],
     privacyNote: "This website uses no cookies, analytics or trackers, and doesn't save anything you type. The forms that help you prepare a police report work inside your browser: nothing is sent anywhere.",
@@ -135,7 +135,7 @@ window.XL_TEXTOS = {
       "<strong>Usa una ventana privada.</strong> Chrome y Edge: <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Mayús</kbd>+<kbd>N</kbd>. En el móvil: menú del navegador → «Nueva pestaña de incógnito» o «privada».",
       "<strong>Borra el historial</strong> si no has usado una ventana privada: <kbd>Ctrl</kbd>+<kbd>H</kbd> abre el historial; puedes borrar solo las páginas de esta web en lugar de todo (borrarlo todo puede llamar la atención).",
       "<strong>Salida rápida:</strong> el botón de la esquina o la tecla <kbd>Esc</kbd> te llevan a una web del tiempo. Esta página se sustituye y el botón «Atrás» no vuelve a ella, pero las otras páginas de esta web que hayas abierto antes sí quedan en el historial.",
-      "<strong>Llamadas:</strong> el 016 no aparece en la factura, pero sí en el registro de llamadas del teléfono. Puedes borrar la llamada del registro después.",
+      "<strong>Llamadas:</strong> en muchos móviles vendidos en España, las llamadas al 016 no quedan en el registro de llamadas. Aun así, revisa el historial y bórrala si aparece.",
       "Si puedes, usa un dispositivo al que el agresor no tenga acceso (el de una persona de confianza, el de la biblioteca…)."
     ],
     privacyNote: "Esta web no usa cookies, ni analítica, ni rastreadores, y no guarda nada de lo que escribes. Los formularios para preparar la denuncia funcionan dentro de tu navegador: no se envían a ningún sitio.",
@@ -237,7 +237,7 @@ window.XL_TEXTOS = {
       "<strong>Fes servir una finestra privada.</strong> Chrome i Edge: <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>N</kbd>. Firefox: <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>P</kbd>. Safari (Mac): <kbd>⌘</kbd>+<kbd>Maj</kbd>+<kbd>N</kbd>. Al mòbil: menú del navegador → «Nova pestanya d'incògnit» o «privada».",
       "<strong>Esborra l'historial</strong> si no has fet servir una finestra privada: <kbd>Ctrl</kbd>+<kbd>H</kbd> obre l'historial; pots esborrar només les pàgines d'aquesta web en lloc de tot (esborrar-ho tot pot cridar l'atenció).",
       "<strong>Sortida ràpida:</strong> el botó de la cantonada o la tecla <kbd>Esc</kbd> et porten a una web del temps. Aquesta pàgina se substitueix i el botó «Enrere» no hi torna, però les altres pàgines d'aquesta web que hagis obert abans sí que queden a l'historial.",
-      "<strong>Trucades:</strong> el 016 no apareix a la factura, però sí al registre de trucades del telèfon. Pots esborrar-la del registre després.",
+      "<strong>Trucades:</strong> en molts mòbils venuts a Espanya, les trucades al 016 no queden al registre de trucades. Tot i així, revisa l'historial i esborra-la si hi apareix.",
       "Si pots, fes servir un dispositiu que l'agressor no tingui a l'abast (el d'una persona de confiança, el de la biblioteca…)."
     ],
     privacyNote: "Aquesta web no fa servir cookies, ni analítica, ni rastrejadors, i no desa res del que escrius. Els formularis per preparar la denúncia funcionen dins del teu navegador: no s'envien enlloc.",

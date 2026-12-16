@@ -51,7 +51,7 @@ DADES.xifres = [
   },
   {
     xifra: "70 %",
-    text: "de les víctimes de delictes sexuals digitals contra menors denunciats a Espanya són **nenes**, i aquestes denúncies han augmentat un 13 % en dos anys (inclou tots els delictes sexuals digitals, no només deepfakes). Entre l'1 de gener de 2025 i el 12 de febrer de 2026, la línia 017 d'INCIBE va rebre 1.112 consultes d'aquest tipus.",
+    text: "de les víctimes de delictes sexuals digitals contra menors denunciats a Espanya són **nenes** (el 68,6 % segons dades del Ministeri de l'Interior citades per Save the Children), i aquestes denúncies han augmentat un 13 % en dos anys, de 954 el 2022 a 1.078 el 2024 (inclou tots els delictes sexuals digitals, no només deepfakes). En un apartat sobre l'ús de la IA en delictes contra menors, l'informe afegeix que entre l'1 de gener de 2025 i el 12 de febrer de 2026 la línia 017 d'INCIBE va rebre 1.112 consultes; prop del 40 % podrien ser delictives i impliquen una afectació greu de la llibertat sexual dels menors.",
     font: "Govern d'Espanya (La Moncloa), «Informe técnico sobre la posible responsabilidad penal derivada de la generación y difusión de contenidos sexuales y pornografía infantil mediante IA en redes sociales»",
     any: "2026",
     url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Documents/2026/170226-informe-delitos-redes-sociales.pdf",
@@ -59,7 +59,7 @@ DADES.xifres = [
   },
   {
     xifra: "97 %",
-    text: "de les imatges d'abús sexual infantil generades amb IA que va analitzar la Internet Watch Foundation (Regne Unit) el 2025 mostraven **nenes** (en les imatges no fetes amb IA, el 77 %). Aquell any en va detectar 8.029 imatges i vídeos realistes, un 14 % més que l'any anterior.",
+    text: "de les imatges d'abús sexual infantil generades amb IA que va analitzar la Internet Watch Foundation (Regne Unit) el 2025 mostraven **nenes** (en les imatges no fetes amb IA, el 77 %). Aquell any en va detectar 8.029 imatges i vídeos realistes d'abús sexual infantil generats amb IA, un 14 % més que l'any anterior.",
     font: "Internet Watch Foundation (IWF), «Annual Data & Insights Report 2025»",
     any: "2026",
     url: "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/",
