@@ -74,7 +74,7 @@ DADES.faq = [
   {
     grup: "victimes",
     pregunta: "Si demano ajuda, se n'assabentarà la meva família o l'escola?",
-    resposta: "Tu decideixes a qui ho expliques. Els serveis d'ajuda com el **SIE Digital**, el **017**, el **016** o el **900 900 120** són **confidencials**, i els pots trucar primer només per informar-te.\n\nEl 016 no apareix a la factura del telèfon, però pot quedar a l'historial de trucades del mòbil: si et preocupa, esborra-la de l'historial després de trucar. Si tens menys de 18 anys, la línia de la Fundació ANAR (**900 20 20 10**) també és confidencial. Si ets menor i et preocupa què passarà si denuncies, pregunta-ho abans a ANAR o al 017, que també atén menors i famílies.\n\nDit això, explicar-ho a una persona de confiança sovint ajuda molt: no ho has de portar tot tu. Si vols, [el fulletó](victimes.html#fulleto) et pot ajudar a explicar-ho.",
+    resposta: "Tu decideixes a qui ho expliques. Els serveis d'ajuda com el **SIE Digital**, el **017**, el **016** o el **900 900 120** són **confidencials**, i els pots trucar primer només per informar-te.\n\nEn molts mòbils venuts a Espanya, les trucades al 016 no queden al registre de trucades. Tot i així, revisa l'historial després de trucar i esborra-la si hi apareix. Si tens menys de 18 anys, la línia de la Fundació ANAR (**900 20 20 10**) també és confidencial. Si ets menor i et preocupa què passarà si denuncies, pregunta-ho abans a ANAR o al 017, que també atén menors i famílies.\n\nDit això, explicar-ho a una persona de confiança sovint ajuda molt: no ho has de portar tot tu. Si vols, [el fulletó](victimes.html#fulleto) et pot ajudar a explicar-ho.",
     verificar: false
   },
   {
@@ -148,8 +148,8 @@ DADES.faq = [
   {
     grup: "informacio",
     pregunta: "Per què en dieu violència de gènere?",
-    resposta: "Perquè gairebé sempre afecta dones i noies, i serveix per humiliar-les, controlar-les o fer-los xantatge.\n\n- El 99% de les persones que surten en deepfakes pornogràfics són dones (Security Hero, 2023).\n- El 97% de les imatges d'abús sexual infantil generades amb IA mostren nenes (Internet Watch Foundation, 2025).\n- A Espanya, el 70% de les víctimes de delictes sexuals digitals contra menors són nenes (Govern d'Espanya, 2026).\n\nDes d'una reforma del 2020, la llei catalana de violència masclista inclou la violència digital, també la difusió no consentida de contingut íntim. I la UE obliga a castigar els deepfakes sexuals dins la seva Directiva sobre violència contra les dones. Més a [violència de gènere](informacio.html#violencia-de-genere) i a [les dades](informacio.html#dades).",
-    verificar: true
+    resposta: "Perquè gairebé sempre afecta dones i noies, i serveix per humiliar-les, controlar-les o fer-los xantatge.\n\n- El 99% de les persones que surten en deepfakes pornogràfics són dones (Security Hero, 2023).\n- El 97% de les imatges d'abús sexual infantil generades amb IA que va analitzar la Internet Watch Foundation el 2025 mostraven nenes (Internet Watch Foundation, 2026).\n- A Espanya, gairebé 7 de cada 10 (el 68,6%) dels menors víctimes de delictes sexuals digitals denunciats són nenes (dades del Ministeri de l'Interior citades per Save the Children i pel Govern d'Espanya, 2026).\n\nDes d'una reforma del 2020, la llei catalana de violència masclista inclou la violència digital, també la difusió no consentida de contingut íntim. I la Directiva europea 2024/1385 obliga els països de la UE a castigar com a delicte, abans del 14 de juny de 2027, crear o manipular deepfakes sexuals d'una persona sense el seu consentiment i fer-los públics quan això li pugui causar un dany greu. Més a [violència de gènere](informacio.html#violencia-de-genere) i a [les dades](informacio.html#dades).",
+    verificar: false
   },
   {
     grup: "informacio",

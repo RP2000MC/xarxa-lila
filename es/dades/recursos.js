@@ -363,7 +363,7 @@ DADES.recursos = [
     categoria: "ajuda-legal",
     nom: "Observatorio Noctámbul@s: asesoramiento jurídico en violencias sexuales",
     url: "https://www.violenciessexuals.org/",
-    descripcio: "Asesoramiento jurídico gratuito, anónimo y confidencial sobre violencias sexuales, por teléfono o WhatsApp en el 608 871 237 o por [correo](mailto:violencies.sexuals@fsyc.org). Te pueden explicar tus opciones, los pasos para denunciar y qué pasa después. Consideran violencia sexual publicar o difundir imágenes íntimas sin permiso.",
+    descripcio: "Asesoramiento jurídico gratuito, anónimo y confidencial sobre violencias sexuales, por teléfono o WhatsApp en el 608 871 237 o por [correo](mailto:violencies.sexuals@fsyc.org). Te dan asesoramiento jurídico e información. La web también explica dónde y cómo denunciar. Consideran violencia sexual publicar o difundir imágenes íntimas sin permiso.",
     notes: "Lo gestiona la Fundación Salud y Comunidad. Consulta el horario actual en su web antes de llamar. [VERIFICAR: horario]",
     verificar: true
   },
@@ -458,7 +458,7 @@ DADES.recursos = [
     nom: "Pandora's Aquarium (en inglés)",
     url: "https://pandys.org/community/",
     descripcio: "Foro y chat gratuitos de apoyo entre iguales para supervivientes de cualquier tipo de violencia sexual y las personas que las acompañan, en inglés. No es específico del abuso con imágenes, pero estarás entre gente que lo entiende.",
-    notes: "Lo gestiona Pandora's Project desde 1999, y lo modera un grupo de supervivientes voluntarias. Tienes que tener 16 años o más (con 16 o 17, con permiso de tu madre, padre o tutor). Te registras con un nombre de usuario (no hace falta tu nombre real) y un correo que puedes hacer visible solo para el equipo de moderación, y una persona moderadora aprueba tu cuenta, normalmente en un día. El chat se abre después de una semana y diez mensajes. Las normas prohíben compartir nada que te identifique a ti o a otra persona: no publiques nunca imágenes, nombres ni enlaces al contenido.",
+    notes: "Lo gestiona Pandora's Project desde 1999, y lo modera un grupo de supervivientes voluntarias. Tienes que tener 16 años o más (con 16 o 17, con permiso de tu madre, padre o tutor). Te registras con un nombre de usuario (no hace falta tu nombre real) y un correo que puedes hacer visible solo para el equipo de moderación. Una persona moderadora aprueba tu cuenta en las 24 horas siguientes a la confirmación de tu correo (tienes tres días para hacer clic en el enlace), normalmente antes. Si vas para acompañar a alguien, te registras como «Secondary Survivor» y puedes usar los foros públicos y la sección Healing Together. Después de una semana, diez mensajes y haber leído las normas del chat, puedes pedir acceso al chat. Las normas piden no compartir tu dirección, tu teléfono ni tu nombre completo, no compartir nunca los datos de otras personas del foro y no publicar fotos ni el nombre completo de la persona que te agredió. Por tu propia seguridad, no publiques nunca las imágenes, nombres ni enlaces al contenido.",
     verificar: true
   },
   {

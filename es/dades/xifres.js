@@ -51,7 +51,7 @@ DADES.xifres = [
   },
   {
     xifra: "70 %",
-    text: "de las víctimas de delitos sexuales digitales contra menores denunciados en España son **niñas**, y estas denuncias han aumentado un 13 % en dos años (incluye todos los delitos sexuales digitales, no solo deepfakes). Entre el 1 de enero de 2025 y el 12 de febrero de 2026, la línea 017 de INCIBE recibió 1.112 consultas de este tipo.",
+    text: "de las víctimas de delitos sexuales digitales contra menores denunciados en España son **niñas** (el 68,6 % según datos del Ministerio del Interior citados por Save the Children), y estas denuncias han aumentado un 13 % en dos años, de 954 en 2022 a 1.078 en 2024 (incluye todos los delitos sexuales digitales, no solo deepfakes). En un apartado sobre el uso de la IA en delitos contra menores, el informe añade que entre el 1 de enero de 2025 y el 12 de febrero de 2026 la línea 017 de INCIBE recibió 1.112 consultas; cerca del 40 % podrían ser delictivas e implican una grave afectación a la libertad sexual de los menores.",
     font: "Gobierno de España (La Moncloa), «Informe técnico sobre la posible responsabilidad penal derivada de la generación y difusión de contenidos sexuales y pornografía infantil mediante IA en redes sociales»",
     any: "2026",
     url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Documents/2026/170226-informe-delitos-redes-sociales.pdf",
@@ -59,7 +59,7 @@ DADES.xifres = [
   },
   {
     xifra: "97 %",
-    text: "de las imágenes de abuso sexual infantil generadas con IA que analizó la Internet Watch Foundation (Reino Unido) en 2025 mostraban a **niñas** (en las imágenes no hechas con IA, el 77 %). Ese año detectó 8.029 imágenes y vídeos realistas, un 14 % más que el año anterior.",
+    text: "de las imágenes de abuso sexual infantil generadas con IA que analizó la Internet Watch Foundation (Reino Unido) en 2025 mostraban a **niñas** (en las imágenes no hechas con IA, el 77 %). Ese año detectó 8.029 imágenes y vídeos realistas de abuso sexual infantil generados con IA, un 14 % más que el año anterior.",
     font: "Internet Watch Foundation (IWF), «Annual Data & Insights Report 2025»",
     any: "2026",
     url: "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/",

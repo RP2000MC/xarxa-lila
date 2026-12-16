@@ -44,7 +44,7 @@ DADES.plantilles = [
     grup: "victima",
     titol: "To offer support",
     quan: "If she already knows. Don’t ask her for details or to show you anything.",
-    text: "I’m here for you. What they’ve done to you is violence and it’s not your fault. You don’t need to reply now. Whenever you want, I’ll help you report it or find support. 016 is free and doesn’t show up on the phone bill."
+    text: "I’m here for you. What they’ve done to you is violence and it’s not your fault. You don’t need to reply now. Whenever you want, I’ll help you report it or find support. 016 is free and confidential."
   },
   {
     grup: "adult",

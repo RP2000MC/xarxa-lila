@@ -75,7 +75,7 @@ DADES.faq = [
   {
     grup: "victimes",
     pregunta: "Si pido ayuda, ¿se enterará mi familia o el instituto?",
-    resposta: "Tú decides a quién se lo cuentas. Los servicios de ayuda como el **SIE Digital**, el **017**, el **016** o el **900 900 120** son **confidenciales**, y puedes llamarlos primero solo para informarte.\n\nEl 016 no aparece en la factura del teléfono, pero puede quedar en el historial de llamadas del móvil: si te preocupa, bórrala del historial después de llamar. Si tienes menos de 18 años, la línea de la Fundación ANAR (**900 20 20 10**) también es confidencial. Si eres menor y te preocupa qué pasará si denuncias, pregúntalo antes a ANAR o al 017, que también atiende a menores y familias.\n\nDicho esto, contárselo a una persona de confianza a menudo ayuda mucho: no tienes que cargar con todo tú. Si quieres, [el folleto](victimes.html#fulleto) te puede ayudar a explicarlo.",
+    resposta: "Tú decides a quién se lo cuentas. Los servicios de ayuda como el **SIE Digital**, el **017**, el **016** o el **900 900 120** son **confidenciales**, y puedes llamarlos primero solo para informarte.\n\nEn muchos móviles vendidos en España, las llamadas al 016 no quedan en el registro de llamadas. Aun así, revisa el historial después de llamar y bórrala si aparece. Si tienes menos de 18 años, la línea de la Fundación ANAR (**900 20 20 10**) también es confidencial. Si eres menor y te preocupa qué pasará si denuncias, pregúntalo antes a ANAR o al 017, que también atiende a menores y familias.\n\nDicho esto, contárselo a una persona de confianza a menudo ayuda mucho: no tienes que cargar con todo tú. Si quieres, [el folleto](victimes.html#fulleto) te puede ayudar a explicarlo.",
     verificar: false
   },
   {
@@ -149,8 +149,8 @@ DADES.faq = [
   {
     grup: "informacio",
     pregunta: "¿Por qué lo llamáis violencia de género?",
-    resposta: "Porque casi siempre afecta a mujeres y chicas, y sirve para humillarlas, controlarlas o hacerles chantaje.\n\n- El 99% de las personas que aparecen en deepfakes pornográficos son mujeres (Security Hero, 2023).\n- El 97% de las imágenes de abuso sexual infantil generadas con IA muestran a niñas (Internet Watch Foundation, 2025).\n- En España, el 70% de las víctimas de delitos sexuales digitales contra menores son niñas (Gobierno de España, 2026).\n\nDesde una reforma de 2020, la ley catalana de violencia machista incluye la violencia digital, también la difusión no consentida de contenido íntimo. Y la UE obliga a castigar los deepfakes sexuales dentro de su Directiva sobre violencia contra las mujeres. Más en [violencia de género](informacio.html#violencia-de-genere) y en [los datos](informacio.html#dades).",
-    verificar: true
+    resposta: "Porque casi siempre afecta a mujeres y chicas, y sirve para humillarlas, controlarlas o hacerles chantaje.\n\n- El 99% de las personas que aparecen en deepfakes pornográficos son mujeres (Security Hero, 2023).\n- El 97% de las imágenes de abuso sexual infantil generadas con IA que analizó la Internet Watch Foundation en 2025 mostraban a niñas (Internet Watch Foundation, 2026).\n- En España, cerca de 7 de cada 10 (el 68,6%) de los menores víctimas de delitos sexuales digitales denunciados son niñas (datos del Ministerio del Interior citados por Save the Children y por el Gobierno de España, 2026).\n\nDesde una reforma de 2020, la ley catalana de violencia machista incluye la violencia digital, también la difusión no consentida de contenido íntimo. Y la Directiva europea 2024/1385 obliga a los países de la UE a castigar como delito, antes del 14 de junio de 2027, crear o manipular deepfakes sexuales de una persona sin su consentimiento y hacerlos públicos cuando esto pueda causarle un daño grave. Más en [violencia de género](informacio.html#violencia-de-genere) y en [los datos](informacio.html#dades).",
+    verificar: false
   },
   {
     grup: "informacio",

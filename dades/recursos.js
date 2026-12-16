@@ -363,7 +363,7 @@ DADES.recursos = [
     categoria: "ajuda-legal",
     nom: "Observatori Noctàmbul@s: legal advice on sexual violence",
     url: "https://www.violenciessexuals.org/",
-    descripcio: "Free, anonymous and confidential legal guidance on sexual violence, by phone or WhatsApp on 608 871 237 or by [email](mailto:violencies.sexuals@fsyc.org). They can explain your options, the steps to report it and what happens next. They count publishing or spreading intimate images without permission as sexual violence.",
+    descripcio: "Free, anonymous and confidential legal guidance on sexual violence, by phone or WhatsApp on 608 871 237 or by [email](mailto:violencies.sexuals@fsyc.org). They give legal advice and information. The website also explains where and how to report. They count publishing or spreading intimate images without permission as sexual violence.",
     notes: "Run by Fundació Salut i Comunitat. Check the current opening hours on their website before you call. [VERIFY: opening hours]",
     verificar: true
   },
@@ -458,7 +458,7 @@ DADES.recursos = [
     nom: "Pandora's Aquarium",
     url: "https://pandys.org/community/",
     descripcio: "Free peer support forum and chat for survivors of any kind of sexual violence and the people supporting them, in English. It's not specific to image-based abuse, but you'll be among people who get it.",
-    notes: "Run by Pandora's Project since 1999, and moderated by volunteer survivors. You need to be 16 or older (at 16 or 17, with permission from a parent or guardian). You sign up with a username (no real name needed) and an email address that you can make visible only to the moderators, and a moderator approves your account, usually within a day. The chat opens after a week and ten posts. The rules forbid sharing anything that identifies you or anyone else, so never post images, names or links to the content.",
+    notes: "Run by Pandora's Project since 1999, and moderated by volunteer survivors. You need to be 16 or older (at 16 or 17, with permission from a parent or guardian). You sign up with a username (no real name needed) and an email address that you can make visible only to the moderators. A moderator approves your account within 24 hours of you confirming your email (you have three days to click the link), usually sooner. If you're there to support someone, you join as a “Secondary Survivor” and can use the public forums and the Healing Together section. After a week, ten posts and reading the chat rules, you can ask for access to the chat. The rules say not to share your address, phone number or full name, never to share other members' details, and not to post photos or the full name of the person who abused you. For your own safety, never post the images, names or links to the content.",
     verificar: true
   },
   {

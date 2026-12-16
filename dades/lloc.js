@@ -17,10 +17,10 @@ DADES.lloc = {
   correuContacte: "lilaxarxa@gmail.com",
 
   // Date of the last content review (YYYY-MM-DD). Change it every time you update the website.
-  darreraActualitzacio: "2026-12-10",
+  darreraActualitzacio: "2026-12-16",
 
   // University project (shown in the footer)
-  projecte: "University project: [COURSE], [UNIVERSITY], academic year 2026-27",
+  projecte: "University project: Computer Science, University of Barcelona, academic year 2026-27",
 
   // Neutral website the “Quick exit” button (and the Esc key) takes you to.
   // It must be a website that doesn't draw attention: weather, news, cooking…
@@ -46,7 +46,7 @@ DADES.lloc = {
     telefon: "934 031 382",
     correu: "igualtat@ub.edu",
     url: "https://web.ub.edu/ca/web/igualtat/protocol",
-    descripcio: "If you study at the UB, the Equality Unit will listen to you confidentially and can activate the protocol against gender-based and LGBTIQ+-phobic violence (approved on 21-10-2025), which expressly includes digital violence. It can also help you ask for academic adjustments. Protocol phone number: 690 052 987. Address: c/ Balmes 7, Barcelona. There is also an online mailbox on the website. Opening hours are not published. [VERIFY]"
+    descripcio: "If you study at the UB, the Equality Unit will listen to you confidentially and can activate the protocol against gender-based and LGBTIQ+-phobic violence (approved on 21-10-2025), which expressly includes digital violence. It can also help you ask for academic adjustments. Protocol phone number: 690 052 987; protocol email: protocol.igualtat@ub.edu. Address: c/ Balmes 7, 08007 Barcelona. There is also an online mailbox on the website. If the person responsible is not part of the UB, the Unit can still advise and support you, although the formal complaint procedure may not apply. Opening hours are not published on the website: call or email before going in person."
   },
 
   // “Share a resource” form. See README.md, section “Formulari → Gmail”.
