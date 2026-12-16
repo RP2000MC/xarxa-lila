@@ -14,7 +14,7 @@ DADES.lloc = {
   lema: "Support against sexual deepfakes",
 
   // Contact email shown in the footer (and where submitted resources arrive)
-  correuContacte: "[web-email@gmail.com]",
+  correuContacte: "lilaxarxa@gmail.com",
 
   // Date of the last content review (YYYY-MM-DD). Change it every time you update the website.
   darreraActualitzacio: "2026-12-10",
@@ -54,7 +54,7 @@ DADES.lloc = {
     // "apps-script"  → recommended: saves the file to Google Drive and sends you an email (accepts files)
     // "web3forms"    → simple alternative (the free plan does NOT accept files: only the text is sent)
     servei: "apps-script",
-    urlAppsScript: "[URL_APPS_SCRIPT]",
+    urlAppsScript: "https://script.google.com/macros/s/AKfycbxqRR9yNOKePTJq-SwTS3IN9485nxdE54qMraWViDo9SeEZkAKJpfu66Rk9CBWkNk4h/exec",
     clauWeb3forms: "[CLAU_WEB3FORMS]",
     midaMaximaMB: 10
   },

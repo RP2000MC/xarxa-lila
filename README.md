@@ -95,7 +95,7 @@ The form **needs no server**. Two options; choose one in `dades/lloc.js` → `fo
 
 Accepts files: saves them in a **private** Google Drive folder, emails you, and can log every submission in a spreadsheet for peer review.
 
-1. Sign in to the project's Gmail (`[web-email@gmail.com]`).
+1. Sign in to the project's Gmail (`lilaxarxa@gmail.com`).
 2. In Google Drive, create a folder, e.g. "Xarxa Lila · Received resources". **Don't share it publicly.** Open it and copy the ID from the address: `https://drive.google.com/drive/folders/`**`THIS_PART`**.
 3. (Optional) Create a spreadsheet "Xarxa Lila · Review" and copy its ID: `https://docs.google.com/spreadsheets/d/`**`THIS_PART`**`/edit`.
 4. Go to <https://script.google.com> → **New project**. Delete what's there and paste the whole content of `apps-script/Codi.gs`.

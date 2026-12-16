@@ -14,7 +14,7 @@ DADES.lloc = {
   lema: "Suport davant els deepfakes sexuals",
 
   // Correu de contacte que surt al peu de pàgina (i on arriben els recursos enviats)
-  correuContacte: "[web-email@gmail.com]",
+  correuContacte: "lilaxarxa@gmail.com",
 
   // Data de la darrera revisió del contingut (AAAA-MM-DD). Canvia-la cada cop que actualitzeu la web.
   darreraActualitzacio: "2026-12-10",
@@ -54,7 +54,7 @@ DADES.lloc = {
     // "apps-script"  → recomanat: desa el fitxer a Google Drive i us envia un correu (accepta fitxers)
     // "web3forms"    → alternativa senzilla (el pla gratuït NO accepta fitxers: només s'envien els textos)
     servei: "apps-script",
-    urlAppsScript: "[URL_APPS_SCRIPT]",
+    urlAppsScript: "https://script.google.com/macros/s/AKfycbxqRR9yNOKePTJq-SwTS3IN9485nxdE54qMraWViDo9SeEZkAKJpfu66Rk9CBWkNk4h/exec",
     clauWeb3forms: "[CLAU_WEB3FORMS]",
     midaMaximaMB: 10
   },

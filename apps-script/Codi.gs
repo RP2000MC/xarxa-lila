@@ -11,15 +11,15 @@
 
 const CONFIG = {
   // Correu on arriben els avisos (el Gmail del projecte)
-  CORREU_DESTI: '[web-email@gmail.com]',
+  CORREU_DESTI: 'lilaxarxa@gmail.com',
 
   // ID de la carpeta de Google Drive on es desen els fitxers.
   // És el tros final de l'adreça de la carpeta: https://drive.google.com/drive/folders/AQUEST_TROS
-  CARPETA_DRIVE_ID: '[ID_CARPETA_DRIVE]',
+  CARPETA_DRIVE_ID: '1TXwrwDwKaz26lEnBrycAjwVGRnI9IX5S',
 
   // (Opcional) ID d'un full de càlcul per portar el registre de revisió.
   // És el tros de l'adreça: https://docs.google.com/spreadsheets/d/AQUEST_TROS/edit  — deixeu-ho buit per no fer-lo servir.
-  FULL_CALCUL_ID: '',
+  FULL_CALCUL_ID: '1Egz2zrId6lKZaHmePFc2eZ7P9k-AyoHIZg8zjHYt1Oc',
 
   MIDA_MAXIMA_MB: 10,
   ASSUMPTE: '[Xarxa Lila] Nou recurs per revisar',
