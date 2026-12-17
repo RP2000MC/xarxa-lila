@@ -33,14 +33,6 @@ DADES.lloc = {
     { numero: "017", text: "Ajuda en ciberseguretat" }
   ],
 
-  // Fòrum o comunitat de suport moderada (existent, no és nostra)
-  forum: {
-    nom: "Pandora's Aquarium (Pandora's Project, en anglès)",
-    url: "https://pandys.org/community/",
-    descripcio: "Un fòrum i un xat en línia gratuïts on supervivents de qualsevol tipus de violència sexual, i les persones que les acompanyen, parlen entre elles. El gestionen del tot persones voluntàries que també són supervivents, és en anglès i és per a persones de 16 anys o més.",
-    verificar: true
-  },
-
   // Servei de suport de la universitat
   serveiUniversitat: {
     nom: "Unitat d'Igualtat de la Universitat de Barcelona (UB)",

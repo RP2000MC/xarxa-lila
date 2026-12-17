@@ -4,7 +4,7 @@
    Qualsevol element amb data-pinta="…" s'omple sol. Exemples:
      <div data-pinta="contactes" data-etiqueta="victimes"></div>
      <ul  data-pinta="recursos" data-categoria="retirada"></ul>
-     <div data-pinta="recursos" data-categoria="comunitat" data-excloure="pandoras-aquarium"></div>
+     <div data-pinta="recursos" data-categoria="comunitat"></div>
        (data-excloure: resource ids to leave out, separated by commas or spaces)
      <div data-pinta="faq" data-grup="victimes"></div>
      <div data-pinta="infografies"></div>        (amb filtres per categoria)

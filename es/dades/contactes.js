@@ -199,10 +199,10 @@ DADES.contactes = [
     nom: "Observatorio Noctámbul@s · Asesoramiento jurídico en violencias sexuales",
     numero: "608 871 237",
     descripcio: "Consultori sobre violències sexuals (consultorio sobre violencias sexuales): asesoramiento gratuito, anónimo y confidencial sobre violencias sexuales, también jurídico (Fundación Salud y Comunidad).",
-    horari: "Gratuito, anónimo y confidencial. El horario puede cambiar: consúltalo en la web antes de llamar. [VERIFICAR: horario actual]",
+    horari: "Gratuito, anónimo y confidencial. Consulta el horario en la web antes de llamar.",
     altres: "También por [WhatsApp](https://wa.me/34608871237) en el mismo número · [correo](mailto:violencies.sexuals@fsyc.org) · Fundación Salud y Comunidad: 93 380 47 12",
     url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
-    verificar: true
+    verificar: false
   }
 ];

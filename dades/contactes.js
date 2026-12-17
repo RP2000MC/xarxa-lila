@@ -199,10 +199,10 @@ DADES.contactes = [
     nom: "Observatori Noctàmbul@s · Legal advice on sexual violence",
     numero: "608 871 237",
     descripcio: "Consultori sobre violències sexuals (sexual violence advice line): free, anonymous and confidential advice on sexual violence, including legal advice (Fundació Salut i Comunitat).",
-    horari: "Free, anonymous and confidential. Opening hours may change: check them on the website before you call. [VERIFY: current opening hours]",
+    horari: "Free, anonymous and confidential. Check the opening hours on the website before you call.",
     altres: "Also by [WhatsApp](https://wa.me/34608871237) on the same number · [email](mailto:violencies.sexuals@fsyc.org) · Fundació Salut i Comunitat: 93 380 47 12",
     url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
-    verificar: true
+    verificar: false
   }
 ];

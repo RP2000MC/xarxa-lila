@@ -325,9 +325,9 @@ DADES.recursos = [
     categoria: "salut-mental",
     nom: "Col·legi Oficial de Psicologia de Catalunya (COPC, the Official College of Psychologists of Catalonia)",
     url: "https://www.copc.cat/",
-    descripcio: "If you are looking for a private psychologist, check that they are registered with the College. The College has a solidarity psychological care programme (Psicoxarxa Solidària) for people on low incomes, through social organisations.",
+    descripcio: "If you are looking for a private psychologist, check that they are registered with the College.",
     notes: "If you can't pay for therapy, the public services (SIE Digital, SIAD, PIAD, SARA) also offer psychological support.",
-    verificar: true
+    verificar: false
   },
 
   /* ---------- 6. Legal advice ---------- */
@@ -364,8 +364,8 @@ DADES.recursos = [
     nom: "Observatori Noctàmbul@s: legal advice on sexual violence",
     url: "https://www.violenciessexuals.org/",
     descripcio: "Free, anonymous and confidential legal guidance on sexual violence, by phone or WhatsApp on 608 871 237 or by [email](mailto:violencies.sexuals@fsyc.org). They give legal advice and information. The website also explains where and how to report. They count publishing or spreading intimate images without permission as sexual violence.",
-    notes: "Run by Fundació Salut i Comunitat. Check the current opening hours on their website before you call. [VERIFY: opening hours]",
-    verificar: true
+    notes: "Run by Fundació Salut i Comunitat. Check the current opening hours on their website before you call.",
+    verificar: false
   },
 
   /* ---------- 7. Organisations ---------- */
@@ -453,13 +453,13 @@ DADES.recursos = [
 
   /* ---------- 8. Support communities ---------- */
   {
-    id: "pandoras-aquarium",
+    id: "comunitat-propera",
     categoria: "comunitat",
-    nom: "Pandora's Aquarium",
-    url: "https://pandys.org/community/",
-    descripcio: "Free peer support forum and chat for survivors of any kind of sexual violence and the people supporting them, in English. It's not specific to image-based abuse, but you'll be among people who get it.",
-    notes: "Run by Pandora's Project since 1999, and moderated by volunteer survivors. You need to be 16 or older (at 16 or 17, with permission from a parent or guardian). You sign up with a username (no real name needed) and an email address that you can make visible only to the moderators. A moderator approves your account within 24 hours of you confirming your email (you have three days to click the link), usually sooner. If you're there to support someone, you join as a “Secondary Survivor” and can use the public forums and the Healing Together section. After a week, ten posts and reading the chat rules, you can ask for access to the chat. The rules say not to share your address, phone number or full name, never to share other members' details, and not to post photos or the full name of the person who abused you. For your own safety, never post the images, names or links to the content.",
-    verificar: true
+    nom: "Support groups near you",
+    url: "https://siedigital.gencat.cat/contacte/",
+    descripcio: "We haven't found any moderated online community in Catalan or Spanish specifically for people who have suffered sexual deepfakes or other image-based abuse, nor any official list of support groups. If you'd like to share your experience with others, ask SIE Digital (670 70 70 90), your local SIE or the SIAD in your town whether they know of any group near you.",
+    notes: "Avoid unmoderated groups: they can do you more harm than good.",
+    verificar: false
   },
   {
     id: "malesurvivor",
@@ -468,15 +468,6 @@ DADES.recursos = [
     url: "https://forum.malesurvivor.org/",
     descripcio: "A moderated peer support forum for men who have survived sexual abuse, with a separate space for family and friends. Basic access is free.",
     notes: "Only for people aged 18 or over. You need to register, and new accounts are approved by the team. It's not specific to image-based abuse.",
-    verificar: false
-  },
-  {
-    id: "comunitat-propera",
-    categoria: "comunitat",
-    nom: "Support groups near you",
-    url: "https://siedigital.gencat.cat/contacte/",
-    descripcio: "We haven't found any moderated online community in Catalan or Spanish specifically for people who have suffered sexual deepfakes or other image-based abuse, nor any official list of support groups. If you'd like to share your experience with others, ask SIE Digital (670 70 70 90), your local SIE or the SIAD in your town whether they know of any group near you.",
-    notes: "Avoid unmoderated groups: they can do you more harm than good.",
     verificar: false
   },
 
@@ -554,15 +545,6 @@ DADES.recursos = [
     descripcio: "Survey of 1,008 young people aged 18 to 21: **1 in 5** say that, when they were under 18, someone used AI to create fake nude images of them that were shared without consent. Useful for opening up the topic in class or at home.",
     notes: "In Spanish (PDF).",
     verificar: false
-  },
-  {
-    id: "guia-alia-mossos",
-    categoria: "educacio",
-    nom: "Guide “Violències masclistes digitals: quines són i què hi podem fer?” (Digital gender-based violence: what is it and what can we do?)",
-    url: "https://dsp.interior.gencat.cat/handle/20.500.14007/3392",
-    descripcio: "Guide in Catalan by the Alia association with the Mossos d'Esquadra (Generalitat, December 2020).",
-    notes: "",
-    verificar: true
   },
   {
     id: "fembloc-docs",

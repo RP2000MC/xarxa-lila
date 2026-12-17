@@ -61,11 +61,7 @@ After changing anything, check the page in English, Spanish, Catalan and Basque,
 - The redesign and the second research pass are live.
 - All 15 laws, the phone numbers and the FAQ statistics were checked against official sources on 2026-12-15.
 - Bare phone numbers and web addresses in data text are linked automatically by `enLinia` in `js/pinta.js` (9-digit Spanish numbers; 112, 016, 017, 024, 062, 091, 088, 092 and 116 XXX when they stand alone). A number in a "WhatsApp …" clause is not linked as a call, unless the text says "phone and WhatsApp".
-- **Still to confirm** (marked `verificar: true`):
-  - Noctàmbul@s opening hours
-  - whether Psicoxarxa (COPC) is free or reduced-cost
-  - the Alia–Mossos guide
-  - Pandora's Aquarium forum activity
+- **Nothing is marked `verificar: true` any more (2026-12-17).** What could not be confirmed was taken out instead: the Pandora's Aquarium forum (the forum box on victimes.html, lloc.forum, its resource and its source), the Alia–Mossos guide, the Psicoxarxa sentence in the COPC resource and the VERIFY tag on the Noctàmbul@s hours.
 - **Audit fixes (2026-12-16):** form hardening in `apps-script/Codi.gs` (daily caps, mail-quota check, files stored as `.revisar` without preview and without the sender's file name, sheet formula guard, error codes), quick exit inside the privacy dialog, no Back-history trail, neutral PDF names, 404 page, community resources shown, forum VERIFY badge, steps open from home-page links. **Codi.gs must be pasted into the Apps Script editor and redeployed as a new version for the form changes to take effect.**
 - Still open from the audit: a privacy notice (GDPR) for the form, resources outside Catalonia (Basque Country above all), male victims, families and schools.
 - **Basque (`eu/`):** translated, and its facts brought up to the 2026-12-15 review on 2026-12-16 (checked against `es/dades/` field by field). A native Basque speaker has not read it yet: worth a read before relying on its wording.

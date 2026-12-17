@@ -199,10 +199,10 @@ DADES.contactes = [
     nom: "Observatorio Noctámbul@s · Sexu-indarkeriei buruzko aholkularitza juridikoa",
     numero: "608 871 237",
     descripcio: "Consultori sobre violències sexuals (sexu-indarkeriei buruzko kontsultategia): sexu-indarkeriei buruzko doako aholkularitza anonimoa eta konfidentziala, baita juridikoa ere (Fundación Salud y Comunidad).",
-    horari: "Doakoa, anonimoa eta konfidentziala. Ordutegia alda daiteke: begiratu webgunean deitu aurretik. [EGIAZTATU: egungo ordutegia]",
+    horari: "Doakoa, anonimoa eta konfidentziala. Begiratu ordutegia webgunean deitu aurretik.",
     altres: "[WhatsApp](https://wa.me/34608871237) bidez ere bai, zenbaki berean · [posta elektronikoa](mailto:violencies.sexuals@fsyc.org) · Fundación Salud y Comunidad: 93 380 47 12",
     url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
-    verificar: true
+    verificar: false
   }
 ];

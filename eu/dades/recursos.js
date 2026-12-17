@@ -325,9 +325,9 @@ DADES.recursos = [
     categoria: "salut-mental",
     nom: "Kataluniako Psikologiaren Elkargo Ofiziala (COPC)",
     url: "https://www.copc.cat/",
-    descripcio: "Psikologo pribatu bat bilatzen ari bazara, egiaztatu elkargokidea dela. Elkargoak arreta psikologiko solidarioko programa bat du (Psicoxarxa Solidària) diru-sarrera gutxiko pertsonentzat, gizarte-erakundeen bidez.",
+    descripcio: "Psikologo pribatu bat bilatzen ari bazara, egiaztatu elkargokidea dela.",
     notes: "Terapia bat ordaindu ezin baduzu, zerbitzu publikoek (SIE Digital, SIAD, PIAD, SARA) ere arreta psikologikoa eskaintzen dute.",
-    verificar: true
+    verificar: false
   },
 
   /* ---------- 6. Lege-aholkularitza ---------- */
@@ -364,8 +364,8 @@ DADES.recursos = [
     nom: "Observatorio Noctámbul@s: aholkularitza juridikoa sexu-indarkerietan",
     url: "https://www.violenciessexuals.org/",
     descripcio: "Sexu-indarkeriei buruzko doako aholkularitza juridiko anonimo eta konfidentziala, telefonoz edo WhatsApp bidez 608 871 237 zenbakian, edo [posta elektronikoz](mailto:violencies.sexuals@fsyc.org). Aholkularitza juridikoa eta informazioa ematen dizute. Webguneak non eta nola salatu ere azaltzen du. Irudi intimoak baimenik gabe argitaratzea edo zabaltzea sexu-indarkeriatzat hartzen dute.",
-    notes: "Fundación Salud y Comunidad erakundeak kudeatzen du. Deitu aurretik, begiratu egungo ordutegia haren webgunean. [EGIAZTATU: ordutegia]",
-    verificar: true
+    notes: "Fundación Salud y Comunidad erakundeak kudeatzen du. Deitu aurretik, begiratu egungo ordutegia haren webgunean.",
+    verificar: false
   },
 
   /* ---------- 7. Erakundeak ---------- */
@@ -453,13 +453,13 @@ DADES.recursos = [
 
   /* ---------- 8. Laguntza-komunitateak ---------- */
   {
-    id: "pandoras-aquarium",
+    id: "comunitat-propera",
     categoria: "comunitat",
-    nom: "Pandora's Aquarium (ingelesez)",
-    url: "https://pandys.org/community/",
-    descripcio: "Berdinen arteko laguntzarako doako foroa eta txata, edozein motatako sexu-indarkeriaren bizirauleentzat eta haiei laguntzen dieten pertsonentzat, ingelesez. Ez da irudien bidezko abusurako berariazkoa, baina ulertzen duen jendearen artean egongo zara.",
-    notes: "Pandora's Projectek kudeatzen du 1999tik, eta biziraule boluntarioen talde batek moderatzen du. 16 urte edo gehiago izan behar dituzu (16 edo 17 urterekin, zure amaren, aitaren edo tutorearen baimenarekin). Erabiltzaile-izen batekin erregistratzen zara (ez da zure benetako izena behar) eta helbide elektroniko batekin, moderazio-taldeak bakarrik ikusteko moduan jar dezakezuna. Moderatzaile batek zure kontua onartzen du zure helbide elektronikoa berresten duzunetik 24 orduko epean (hiru egun dituzu estekan klik egiteko), normalean lehenago. Norbaiti laguntzeko bazoaz, «Secondary Survivor» gisa erregistratzen zara, eta foro publikoak eta Healing Together atala erabil ditzakezu. Astebete igaro, hamar mezu idatzi eta txataren arauak irakurri ondoren, txatera sartzeko baimena eska dezakezu. Arauek eskatzen dute zure helbidea, telefonoa eta izen osoa ez partekatzeko, foroko beste pertsonen daturik inoiz ez partekatzeko, eta eraso zizun pertsonaren argazkirik edo izen osorik ez argitaratzeko. Zure segurtasunerako, ez argitaratu inoiz irudirik, izenik edo edukirako estekarik.",
-    verificar: true
+    nom: "Laguntza-taldeak zure inguruan",
+    url: "https://siedigital.gencat.cat/contacte/",
+    descripcio: "Ez dugu aurkitu deepfake sexualak edo irudien bidezko beste abusu batzuk jasan dituzten pertsonentzako lineako komunitate moderaturik, katalanez edo gaztelaniaz, ezta laguntza-taldeen zerrenda ofizialik ere. Zure esperientzia beste pertsona batzuekin partekatu nahi baduzu, galdetu SIE Digitalean (670 70 70 90), zure eremuko SIEan edo zure udalerriko SIADean ea zure inguruko talderen bat ezagutzen duten.",
+    notes: "Saihestu moderaziorik gabeko taldeak: onura baino kalte gehiago egin diezazukete.",
+    verificar: false
   },
   {
     id: "malesurvivor",
@@ -468,15 +468,6 @@ DADES.recursos = [
     url: "https://forum.malesurvivor.org/",
     descripcio: "Berdinen arteko laguntzarako foro moderatua, sexu-abusuetatik bizirik atera diren gizonentzat, senideentzako eta lagunentzako aparteko gune batekin. Oinarrizko sarbidea doakoa da.",
     notes: "18 urtetik gorakoentzat bakarrik. Erregistratu egin behar da, eta taldeak onartzen ditu kontu berriak. Ez da irudien bidezko abusurako berariazkoa.",
-    verificar: false
-  },
-  {
-    id: "comunitat-propera",
-    categoria: "comunitat",
-    nom: "Laguntza-taldeak zure inguruan",
-    url: "https://siedigital.gencat.cat/contacte/",
-    descripcio: "Ez dugu aurkitu deepfake sexualak edo irudien bidezko beste abusu batzuk jasan dituzten pertsonentzako lineako komunitate moderaturik, katalanez edo gaztelaniaz, ezta laguntza-taldeen zerrenda ofizialik ere. Zure esperientzia beste pertsona batzuekin partekatu nahi baduzu, galdetu SIE Digitalean (670 70 70 90), zure eremuko SIEan edo zure udalerriko SIADean ea zure inguruko talderen bat ezagutzen duten.",
-    notes: "Saihestu moderaziorik gabeko taldeak: onura baino kalte gehiago egin diezazukete.",
     verificar: false
   },
 
@@ -554,15 +545,6 @@ DADES.recursos = [
     descripcio: "18 eta 21 urte bitarteko 1.008 gazteri egindako inkesta: **5etik 1ek** dio adingabea zela AAz egindako biluzi-irudi faltsuak sortu zizkiotela, eta adostasunik gabe zabaldu zirela. Erabilgarria gaia klasean edo etxean ateratzeko.",
     notes: "Gaztelaniaz (PDF).",
     verificar: false
-  },
-  {
-    id: "guia-alia-mossos",
-    categoria: "educacio",
-    nom: "«Violències masclistes digitals: quines són i què hi podem fer?» gida (Indarkeria matxista digitalak: zer dira eta zer egin dezakegu?)",
-    url: "https://dsp.interior.gencat.cat/handle/20.500.14007/3392",
-    descripcio: "Alia elkarteak Mossos d'Esquadrarekin egindako gida, katalanez (Generalitat, 2020ko abendua).",
-    notes: "",
-    verificar: true
   },
   {
     id: "fembloc-docs",

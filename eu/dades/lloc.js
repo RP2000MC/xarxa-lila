@@ -33,14 +33,6 @@ DADES.lloc = {
     { numero: "017", text: "Ziber­segurtasunean laguntza" }
   ],
 
-  // Foro edo laguntza-komunitate moderatua (lehendik dagoena, ez da gurea)
-  forum: {
-    nom: "Pandora's Aquarium (Pandora's Project, ingelesez)",
-    url: "https://pandys.org/community/",
-    descripcio: "Doako lineako foro eta txat bat da. Bertan, edozein sexu-indarkeria motaren biziraulek eta haiei laguntzen dieten pertsonek elkarrekin hitz egiten dute. Biziraule diren boluntarioek kudeatzen dute osorik, ingelesez dago eta 16 urtetik gorakoentzat da.",
-    verificar: true
-  },
-
   // Unibertsitateko laguntza-zerbitzua
   serveiUniversitat: {
     nom: "Universitat de Barcelonako (UB) Berdintasun Unitatea",

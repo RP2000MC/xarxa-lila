@@ -325,9 +325,9 @@ DADES.recursos = [
     categoria: "salut-mental",
     nom: "Col·legi Oficial de Psicologia de Catalunya (COPC)",
     url: "https://www.copc.cat/",
-    descripcio: "Si busques una psicòloga privada, comprova que estigui col·legiada. El Col·legi té un programa d'atenció psicològica solidària (Psicoxarxa Solidària) per a persones amb pocs ingressos, a través d'entitats socials.",
+    descripcio: "Si busques una psicòloga privada, comprova que estigui col·legiada.",
     notes: "Si no pots pagar una teràpia, els serveis públics (SIE Digital, SIAD, PIAD, SARA) també ofereixen atenció psicològica.",
-    verificar: true
+    verificar: false
   },
 
   /* ---------- 6. Assessorament legal ---------- */
@@ -364,8 +364,8 @@ DADES.recursos = [
     nom: "Observatori Noctàmbul@s: assessorament jurídic en violències sexuals",
     url: "https://www.violenciessexuals.org/",
     descripcio: "Assessorament jurídic gratuït, anònim i confidencial sobre violències sexuals, per telèfon o WhatsApp al 608 871 237 o per [correu](mailto:violencies.sexuals@fsyc.org). Et donen assessorament jurídic i informació. El web també explica on i com denunciar. Consideren violència sexual publicar o difondre imatges íntimes sense permís.",
-    notes: "El gestiona la Fundació Salut i Comunitat. Consulta l'horari actual al seu web abans de trucar. [VERIFICAR: horari]",
-    verificar: true
+    notes: "El gestiona la Fundació Salut i Comunitat. Consulta l'horari actual al seu web abans de trucar.",
+    verificar: false
   },
 
   /* ---------- 7. Organitzacions ---------- */
@@ -453,13 +453,13 @@ DADES.recursos = [
 
   /* ---------- 8. Comunitats de suport ---------- */
   {
-    id: "pandoras-aquarium",
+    id: "comunitat-propera",
     categoria: "comunitat",
-    nom: "Pandora's Aquarium (en anglès)",
-    url: "https://pandys.org/community/",
-    descripcio: "Fòrum i xat gratuïts de suport entre iguals per a supervivents de qualsevol tipus de violència sexual i les persones que les acompanyen, en anglès. No és específic de l'abús amb imatges, però hi trobaràs gent que ho entén.",
-    notes: "El gestiona Pandora's Project des de 1999, i el modera un grup de supervivents voluntàries. Has de tenir 16 anys o més (amb 16 o 17, amb permís de la teva mare, pare o tutor). T'hi registres amb un nom d'usuari (no cal el teu nom real) i un correu que pots fer visible només per a l'equip de moderació. Una persona moderadora aprova el teu compte en les 24 hores següents a la confirmació del correu (tens tres dies per fer clic a l'enllaç), normalment abans. Si hi vas per acompanyar algú, t'hi registres com a «Secondary Survivor» i pots fer servir els fòrums públics i la secció Healing Together. Després d'una setmana, deu missatges i haver llegit les normes del xat, pots demanar accés al xat. Les normes demanen no compartir la teva adreça, el teu telèfon ni el teu nom complet, no compartir mai les dades d'altres persones del fòrum i no penjar fotos ni el nom complet de la persona que t'ha agredit. Per la teva pròpia seguretat, no hi pengis mai les imatges, noms ni enllaços al contingut.",
-    verificar: true
+    nom: "Grups de suport a prop teu",
+    url: "https://siedigital.gencat.cat/contacte/",
+    descripcio: "No hem trobat cap comunitat en línia moderada, en català o castellà, específica per a persones que han patit deepfakes sexuals o altres abusos amb imatges, ni cap llista oficial de grups de suport. Si vols compartir la teva experiència amb altres persones, pregunta al SIE Digital (670 70 70 90), al SIE de la teva zona o al SIAD del teu municipi si coneixen algun grup a prop teu.",
+    notes: "Evita els grups sense moderació: et poden fer més mal que bé.",
+    verificar: false
   },
   {
     id: "malesurvivor",
@@ -468,15 +468,6 @@ DADES.recursos = [
     url: "https://forum.malesurvivor.org/",
     descripcio: "Fòrum moderat de suport entre iguals per a homes que han sobreviscut a abusos sexuals, amb un espai a part per a familiars i amistats. L'accés bàsic és gratuït.",
     notes: "Només per a persones de 18 anys o més. Cal registrar-se, i l'equip aprova els comptes nous. No és específic de l'abús amb imatges.",
-    verificar: false
-  },
-  {
-    id: "comunitat-propera",
-    categoria: "comunitat",
-    nom: "Grups de suport a prop teu",
-    url: "https://siedigital.gencat.cat/contacte/",
-    descripcio: "No hem trobat cap comunitat en línia moderada, en català o castellà, específica per a persones que han patit deepfakes sexuals o altres abusos amb imatges, ni cap llista oficial de grups de suport. Si vols compartir la teva experiència amb altres persones, pregunta al SIE Digital (670 70 70 90), al SIE de la teva zona o al SIAD del teu municipi si coneixen algun grup a prop teu.",
-    notes: "Evita els grups sense moderació: et poden fer més mal que bé.",
     verificar: false
   },
 
@@ -554,15 +545,6 @@ DADES.recursos = [
     descripcio: "Enquesta a 1.008 joves de 18 a 21 anys: **1 de cada 5** diu que, quan era menor, li van crear amb IA imatges de nu falses que es van difondre sense consentiment. Útil per obrir el tema a classe o a casa.",
     notes: "En castellà (PDF).",
     verificar: false
-  },
-  {
-    id: "guia-alia-mossos",
-    categoria: "educacio",
-    nom: "Guia «Violències masclistes digitals: quines són i què hi podem fer?»",
-    url: "https://dsp.interior.gencat.cat/handle/20.500.14007/3392",
-    descripcio: "Guia en català de l'associació Alia amb els Mossos d'Esquadra (Generalitat, desembre de 2020).",
-    notes: "",
-    verificar: true
   },
   {
     id: "fembloc-docs",

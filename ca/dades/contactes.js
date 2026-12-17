@@ -199,10 +199,10 @@ DADES.contactes = [
     nom: "Observatori Noctàmbul@s · Assessorament jurídic en violències sexuals",
     numero: "608 871 237",
     descripcio: "Consultori sobre violències sexuals: assessorament gratuït, anònim i confidencial sobre violències sexuals, també jurídic (Fundació Salut i Comunitat).",
-    horari: "Gratuït, anònim i confidencial. L'horari pot canviar: consulta'l al web abans de trucar. [VERIFICAR: horari actual]",
+    horari: "Gratuït, anònim i confidencial. Consulta l'horari al web abans de trucar.",
     altres: "També per [WhatsApp](https://wa.me/34608871237) al mateix número · [correu](mailto:violencies.sexuals@fsyc.org) · Fundació Salut i Comunitat: 93 380 47 12",
     url: "https://www.violenciessexuals.org/",
     etiquetes: ["victimes"],
-    verificar: true
+    verificar: false
   }
 ];
