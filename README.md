@@ -48,7 +48,7 @@ Everything that changes often is in the `dades/` folder of each language (`dades
 
 | File | What's in it |
 |---|---|
-| `lloc.js` | Name, contact email, last-updated date, numbers in the top strip, forum, university service, form settings, quick-exit website |
+| `lloc.js` | Name, contact email, last-updated date, numbers in the top strip, university service, form settings, quick-exit website |
 | `contactes.js` | Emergency and support phone numbers and services |
 | `recursos.js` | Platform reporting links, search-engine removal, StopNCII/Take It Down/AEPD, police, organisations, mental health, legal help… |
 | `faq.js` | Frequently asked questions for each section |
@@ -73,7 +73,7 @@ Everything that changes often is in the `dades/` folder of each language (`dades
 - Anything in `[SQUARE BRACKETS]` is a **placeholder**. On the site it is highlighted in yellow so you don't miss it. Fill it in before publishing.
 - Items with `verificar: true` show a yellow **VERIFY** badge. Once someone has checked them against the official source, change it to `verificar: false`.
 - Each law shows its status and review date (`estat` ends with "Reviewed on YYYY-MM-DD.") and a link to the official text. The **VERIFY AGAINST CURRENT LAW** label appears only on a law with `verificar: true`.
-- The facts (phone numbers, links, laws, statistics) were researched on 2026-12-10 and each one was double-checked by a second, independent check. The 15 laws, the phone numbers and the FAQ statistics were checked again against official sources on 2026-12-15. Items that could not be confirmed carry the VERIFY badge.
+- The facts (phone numbers, links, laws, statistics) were researched on 2026-12-10 and each one was double-checked by a second, independent check. The 15 laws, the phone numbers and the FAQ statistics were checked again against official sources on 2026-12-15. Items that could not be confirmed were taken out on 2026-12-17 instead of being kept with the badge, so no item is marked `verificar: true` now.
 
 To list the remaining placeholders, run this in the project folder:
 
