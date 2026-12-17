@@ -584,6 +584,14 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "pandoras-project",
+    autor: "Pandora's Project (Pandora's Aquarium, Inc.)",
+    titol: "Pandora's Aquarium: Community, How to join, Community guidelines and Terms of Service",
+    any: "",
+    url: "https://pandys.org/community/",
+    consultat: "2026-12-15"
+  },
+  {
     id: "policia-ovd",
     autor: "Policía Nacional (Spanish National Police)",
     titol: "Oficina Virtual de Denuncias (online report office)",

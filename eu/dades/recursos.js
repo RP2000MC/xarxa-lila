@@ -453,6 +453,15 @@ DADES.recursos = [
 
   /* ---------- 8. Laguntza-komunitateak ---------- */
   {
+    id: "pandoras-aquarium",
+    categoria: "comunitat",
+    nom: "Pandora's Aquarium (ingelesez)",
+    url: "https://pandys.org/community/",
+    descripcio: "Berdinen arteko laguntzarako doako foroa eta txata, edozein motatako sexu-indarkeriaren bizirauleentzat eta haiei laguntzen dieten pertsonentzat, ingelesez. Ez da irudien bidezko abusurako berariazkoa, baina ulertzen duen jendearen artean egongo zara.",
+    notes: "Pandora's Projectek kudeatzen du 1999tik, eta biziraule boluntarioen talde batek moderatzen du. 16 urte edo gehiago izan behar dituzu (16 edo 17 urterekin, zure amaren, aitaren edo tutorearen baimenarekin). Erabiltzaile-izen batekin erregistratzen zara (ez da zure benetako izena behar) eta helbide elektroniko batekin, moderazio-taldeak bakarrik ikusteko moduan jar dezakezuna. Moderatzaile batek zure kontua onartzen du zure helbide elektronikoa berresten duzunetik 24 orduko epean (hiru egun dituzu estekan klik egiteko), normalean lehenago. Norbaiti laguntzeko bazoaz, «Secondary Survivor» gisa erregistratzen zara, eta foro publikoak eta Healing Together atala erabil ditzakezu. Astebete igaro, hamar mezu idatzi eta txataren arauak irakurri ondoren, txatera sartzeko baimena eska dezakezu. Arauek eskatzen dute zure helbidea, telefonoa eta izen osoa ez partekatzeko, foroko beste pertsonen daturik inoiz ez partekatzeko, eta eraso zizun pertsonaren argazkirik edo izen osorik ez argitaratzeko. Zure segurtasunerako, ez argitaratu inoiz irudirik, izenik edo edukirako estekarik.",
+    verificar: false
+  },
+  {
     id: "comunitat-propera",
     categoria: "comunitat",
     nom: "Laguntza-taldeak zure inguruan",

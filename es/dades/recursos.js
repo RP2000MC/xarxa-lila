@@ -453,6 +453,15 @@ DADES.recursos = [
 
   /* ---------- 8. Comunidades de apoyo ---------- */
   {
+    id: "pandoras-aquarium",
+    categoria: "comunitat",
+    nom: "Pandora's Aquarium (en inglés)",
+    url: "https://pandys.org/community/",
+    descripcio: "Foro y chat gratuitos de apoyo entre iguales para supervivientes de cualquier tipo de violencia sexual y las personas que las acompañan, en inglés. No es específico del abuso con imágenes, pero estarás entre gente que lo entiende.",
+    notes: "Lo gestiona Pandora's Project desde 1999, y lo modera un grupo de supervivientes voluntarias. Tienes que tener 16 años o más (con 16 o 17, con permiso de tu madre, padre o tutor). Te registras con un nombre de usuario (no hace falta tu nombre real) y un correo que puedes hacer visible solo para el equipo de moderación. Una persona moderadora aprueba tu cuenta en las 24 horas siguientes a la confirmación de tu correo (tienes tres días para hacer clic en el enlace), normalmente antes. Si vas para acompañar a alguien, te registras como «Secondary Survivor» y puedes usar los foros públicos y la sección Healing Together. Después de una semana, diez mensajes y haber leído las normas del chat, puedes pedir acceso al chat. Las normas piden no compartir tu dirección, tu teléfono ni tu nombre completo, no compartir nunca los datos de otras personas del foro y no publicar fotos ni el nombre completo de la persona que te agredió. Por tu propia seguridad, no publiques nunca las imágenes, nombres ni enlaces al contenido.",
+    verificar: false
+  },
+  {
     id: "comunitat-propera",
     categoria: "comunitat",
     nom: "Grupos de apoyo cerca de ti",

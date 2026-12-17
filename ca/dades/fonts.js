@@ -523,6 +523,14 @@ DADES.fonts = [
     consultat: "2026-12-10"
   },
   {
+    id: "pandoras-project",
+    autor: "Pandora's Project (Pandora's Aquarium, Inc.)",
+    titol: "Pandora's Aquarium: Community, How to join, Community guidelines and Terms of Service (comunitat, com unir-s'hi, normes de la comunitat i condicions d'ús)",
+    any: "",
+    url: "https://pandys.org/community/",
+    consultat: "2026-12-15"
+  },
+  {
     id: "pe-omnibus-ia",
     autor: "Parlament Europeu",
     titol: "AI Act: EP approves simplification measures and “nudifier” app ban (nota de premsa del 16 de juny de 2026 sobre l'aprovació de l'Òmnibus d'IA i la prohibició de les aplicacions de «despullar»)",
